@@ -46,7 +46,7 @@ CONFIG = dict(
     hidden=0.05, joined_lines=0.04, label_smoothing=0.1, word_end_weight=0.5,
     beams=8, split_over=120, split_size=80,               # lines over 120 signs are read in parts of about 80
 )
-DEVICE = "cuda"
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 
 # ------------------------------------------------------------------ data
@@ -175,7 +175,7 @@ def new_model(vocabulary, c):
 
 
 def fast():
-    return torch.autocast("cuda", dtype=torch.bfloat16)
+    return torch.autocast(DEVICE, dtype=torch.bfloat16)
 
 
 # ------------------------------------------------------------------ training

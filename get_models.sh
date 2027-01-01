@@ -10,4 +10,4 @@ mkdir -p models/english
 FROM="${1%/}"
 get() { case "$FROM" in *:*) scp "$FROM/$1" "models/$1" ;; *) cp -lf "$FROM/$1" "models/$1" 2>/dev/null || cp "$FROM/$1" "models/$1" ;; esac; echo "copied $1"; }
 for f in reading.pt finder.pt signs_model.pt english/model.safetensors english/config.json english/generation_config.json; do get "$f"; done
-sha256sum -c models.sha256
+if command -v sha256sum >/dev/null; then sha256sum -c models.sha256; else shasum -a 256 -c models.sha256; fi

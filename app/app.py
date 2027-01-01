@@ -24,7 +24,7 @@ from known import Known
 from restore import Dater, Restorer
 import works
 
-VERSION = 12                                               # the page asks for this, to notice an old server
+VERSION = 16                                               # the page asks for this, to notice an old server
 PORT = int(os.environ.get("PORT", 8000))
 SURE = 0.90                                               # a word below this share of the 8 answers is marked
 LOCK = threading.Lock()
@@ -61,8 +61,10 @@ class Reader:
                 self.lines_with[w].append(i)
         self.weight = {w: math.log(1 + len(self.near) / len(l)) for w, l in self.lines_with.items()}
         m = json.load(open(HERE + "/meanings.json", encoding="utf-8"))
+        self.made = json.load(open(HERE + "/meanings_en.json", encoding="utf-8"))      # English for entries that had only German. Not from a scholar
         self.book, self.senses, self.senses_by_signs = m["book"], m["word"], m["signs"]
         self.evidence = Evidence(json.load(open(HERE + "/spellings.json", encoding="utf-8")))
+        self.one = json.load(open(HERE + "/joins.json", encoding="utf-8"))      # "nbt hwt" -> [nbt-hwt, how often joined, how often apart]
         self.names = Known(HERE + "/known_names.json")
         self.detector = Detector(HERE + "/detector.json", self.evidence)
         self.restorer = Restorer([l.split() for l in open(HERE + "/lines.txt", encoding="utf-8")], trust=4)
@@ -151,7 +153,8 @@ class Reader:
         out = []
         for number, n in first + [x for x in self.senses.get(word, []) if x[0] not in [f[0] for f in first]]:
             form, english, german, kind = self.book[number]
-            out.append(dict(form=form, text=english or german, language="" if english else "German", kind=kind.split("/")[0].split("_")[0]))
+            made = self.made.get(number, "") if not english else ""
+            out.append(dict(form=form, text=english or made or german, language="" if english or made else "German", made=bool(made), kind=kind.split("/")[0].split("_")[0]))
         return out[:4]
 
     def cards(self, words, signs):
@@ -226,10 +229,28 @@ class Reader:
             self._eyes = __import__("vision").Vision() if have else None
         return self._eyes
 
+    def joins(self, words):
+        """neighbouring words that may be one name or title: our texts mostly join them, or another answer of the model does.
+        Only offered, never done by itself: on 1,162 validation lines about 3 in 10 offers were right"""
+        out, text = [], [w["text"] for w in words]
+        for i in range(len(words)):
+            for b in range(i + 2, min(len(words), i + 6) + 1):
+                key = " ".join(text[i:b]).replace("-", " ")
+                found = {}
+                if key in self.one:
+                    found[self.one[key][0]] = self.one[key][1]
+                for w in words[i:b]:
+                    for t, _ in w["others"]:
+                        if "-" in t and t.replace("-", " ") == key:
+                            found.setdefault(t, 0)
+                out += [{"from": i, "to": b, "text": t, "seen": n} for t, n in found.items()]
+        return sorted(out, key=lambda j: -j["seen"])[:12]
+
     def recut(self, signs, translit):
         """the word cards for a reading that you typed"""
-        cards = self.cards([dict(text=t, share=1.0, sure=True, others=[]) for t in translit.split()], signs)
-        return dict(cards=cards, names=self.names.find([c["text"] for c in cards], signs, [(c["from_sign"], c["to_sign"]) for c in cards]))
+        words = [dict(text=t, share=1.0, sure=True, others=[]) for t in translit.split()]
+        cards = self.cards(words, signs)
+        return dict(cards=cards, joins=self.joins(words), names=self.names.find([c["text"] for c in cards], signs, [(c["from_sign"], c["to_sign"]) for c in cards]))
 
     def answer(self, typed, test=False):
         """everything the page shows for one line. '?' stands for a sign that is damaged or missing"""
@@ -249,7 +270,10 @@ class Reader:
         final = mine["translit"] if mine else scholar[0] if scholar else None
         if final:
             words = [dict(text=t, share=1.0, sure=True, others=[]) for t in final.split()]
-        cards = self.cards(words, signs)
+        cards, joins = self.cards(words, signs), [] if mine or scholar else self.joins(words)
+        for j in joins:                                          # such an answer replaces several words, so it is not a choice for one
+            for c in cards[j["from"]:j["to"]]:
+                c["other"] = [o for o in c["other"] if o["text"] != j["text"]]
         for c in cards:
             if mine:
                 c["level"], c["yours"] = "good", True
@@ -266,7 +290,7 @@ class Reader:
                         c["level"], c["softer"] = "check", True
         draft = self.translate(model) if model else ""
         chance, why = self.dater.date(typed)
-        return dict(cards=cards, names=names, translit=" ".join(w["text"] for w in words), model=model, draft=draft,
+        return dict(cards=cards, joins=joins, names=names, translit=" ".join(w["text"] for w in words), model=model, draft=draft,
                     english=mine["english"] if mine else scholar[1] if scholar else draft,
                     source="you" if mine else ("scholar" if scholar[2] == "human" else "scholar, German put into English by machine") if scholar else "model",
                     corrected=bool(mine), parallels=[k for k in self.parallels(signs) if not (scholar and k["same"] == 1)], gaps=gaps, signs=signs,
@@ -350,7 +374,10 @@ def handler(reader):
                     elif not eyes.have(str(q.get("id")), works.photo):
                         self.send(dict(error="The photo is gone. Please choose it again."))
                     elif self.path == "/photo/find":
-                        self.send(dict(signs=eyes.run(eyes.find, q["id"], q["region"])))
+                        signs = eyes.run(eyes.find, q["id"], q["region"])
+                        self.send(dict(signs=signs, left=eyes.run(eyes.look_left, eyes.photos[q["id"]], [(s["top"][0][0], s["box"]) for s in signs])))
+                    elif self.path == "/photo/facing":
+                        self.send(dict(left=eyes.run(eyes.look_left, eyes.photos[q["id"]], [(s[0], s[1]) for s in q["signs"]])))
                     elif self.path == "/photo/name":
                         self.send(dict(top=eyes.run(eyes.name, eyes.photos[q["id"]], [q["box"]])[0]))
                     else:

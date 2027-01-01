@@ -1,8 +1,8 @@
 """Reads the signs on a photo. Finder draws a box around every sign, Namer says which sign is in a box.
 Trained with sesh_vision/find_signs.py and train_signs.py. The photo stays on this computer."""
-import base64, io, json, os, time
+import base64, functools, io, json, os, time
 import numpy as np, torch, torch.nn.functional as F
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS = os.environ.get("SESH_MODELS", HERE)
@@ -120,6 +120,31 @@ class Vision:
         im = self.photos[key]; x0, y0, x1, y1 = [int(v) for v in region]; x0, y0, x1, y1 = max(0, x0), max(0, y0), min(im.width, x1), min(im.height, y1); part = im.crop((x0, y0, x1, y1))
         b, s = find(self.finder, part, self.limit); b = [[round(max(0, q[0]) + x0, 1), round(max(0, q[1]) + y0, 1), round(min(part.width, q[2]) + x0, 1), round(min(part.height, q[3]) + y0, 1)] for q in b.tolist()][:400]
         b = [q for q in b if q[2] - q[0] > 3 and q[3] - q[1] > 3]; return [dict(box=q, top=t) for q, t in zip(b, self.name(im, b))] if b else []
+
+    @functools.lru_cache(maxsize=None)
+    def glyph(self, code):
+        """patch features of the printed sign, which looks left, and of its mirror image"""
+        if not hasattr(self, "fonts"): self.fonts = [ImageFont.truetype(HERE + f, 200) for f in ("/signs.ttf", "/signs2.ttf")]; self.picture = json.load(open(HERE + "/keyboard.json"))["picture"]
+        def draw(font, ch): im = Image.new("L", (700, 420), 0); ImageDraw.Draw(im).text((150, 60), ch, font=font, fill=255); return im
+        ch = self.picture[code]; im = next((d for f in self.fonts for d in [draw(f, ch)] if d.getbbox() and d.tobytes() != draw(f, "\U0010FFFD").tobytes()), None)
+        if im is None: return None
+        im = ImageOps.invert(im.crop(im.getbbox())); return self.patches([im, ImageOps.mirror(im)])
+
+    @torch.no_grad()
+    def patches(self, ims):
+        x = torch.stack([square(i, self.size) for i in ims])[:, None].to(dev).float() / 255
+        h = self.namer.body(pixel_values=ready(x)).last_hidden_state[:, 1:].float(); return F.normalize(h, dim=-1)
+
+    def look_left(self, im, signs):
+        """True: the signs look left, so the line starts on the left. None: cannot tell. Compares the clearest signs with the printed sign and its mirror image"""
+        if not hasattr(self, "sides"): self.sides = json.load(open(HERE + "/facing.json"))
+        total = 0.
+        for code, box in sorted([s for s in signs if s[0] in self.sides], key=lambda s: -self.sides[s[0]])[:8]:
+            g = self.glyph(code)
+            if g is None: continue
+            g = g.to(dev); c = im.crop([int(round(q)) for q in box]).convert("L"); q = self.patches([c, ImageOps.mirror(c)])
+            total += ((q * g).sum(-1).mean(1).sum() - (q * g.flip(0)).sum(-1).mean(1).sum()).item() / 2
+        return None if abs(total) < .04 else total > 0
 
     def have(self, key, stored):
         """the photo is in memory, or comes back from your saved work"""

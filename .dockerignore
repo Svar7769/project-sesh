@@ -1,0 +1,6 @@
+.git
+models
+data
+training
+.venv
+**/__pycache__

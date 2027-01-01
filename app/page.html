@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Sesh</title>
+<style>
+@font-face { font-family: "Signs"; src: url("/signs.ttf") format("truetype"); }
+@font-face { font-family: "Signs2"; src: url("/signs2.ttf") format("truetype"); }
+:root { --ink: #1b1b1a; --soft: #62615b; --line: #e2e0d9; --page: #faf9f7; --paper: #fff; --act: #24507a; --pale: #eef3f8; --good: #2d7049; --check: #996a00; --doubt: #ab3a2a; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+header { background: var(--paper); border-bottom: 1px solid var(--line); }
+header > div, main { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header > div { display: flex; flex-wrap: wrap; align-items: center; gap: 0 30px; }
+h1 { font-size: 18px; margin: 14px 0; } .title { display: flex; align-items: center; gap: 12px; padding: 8px 0; } .title .sign { font-size: 40px; line-height: 1.1; } .title h1 { font-size: 20px; line-height: 1.2; margin: 0; } .title p { font-size: 13px; line-height: 1.3; margin: 2px 0 0; color: var(--soft); } .title i { font: italic 400 15px/1 "Noto Serif", "Times New Roman", Georgia, serif; } h2 { font-size: 15px; margin: 0 0 10px; } h3 { font-size: 14px; margin: 16px 0 6px; } p { margin: 0 0 8px; }
+nav { display: flex; gap: 4px; } nav button { border: 0; background: none; border-radius: 0; padding: 14px 12px; border-bottom: 3px solid transparent; } nav button[aria-selected=true] { border-color: var(--act); font-weight: 600; }
+main { padding-top: 22px; padding-bottom: 60px; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; min-width: 0; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { background: var(--paper); border: 1px solid #cfccc3; border-radius: 7px; padding: 7px 14px; cursor: pointer; } button:hover { border-color: var(--soft); }
+button.main { background: var(--act); border-color: var(--act); color: #fff; font-weight: 600; } button.main:hover { background: #1b3f61; }
+button.link { border: 0; background: none; color: var(--act); padding: 0; text-decoration: underline; text-align: left; }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 2px solid var(--act); outline-offset: 2px; }
+input, textarea, select { border: 1px solid #cfccc3; border-radius: 7px; padding: 7px 10px; background: var(--paper); max-width: 100%; } textarea { width: 100%; resize: vertical; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; } .push { margin-left: auto; }
+.soft { color: var(--soft); font-size: 14px; }
+.sign { font-family: "Signs", "Signs2", serif; line-height: 1.5; }
+.sign.none, .sign.gap { font: 600 11px/1 system-ui; display: inline-grid; place-items: center; min-width: 30px; height: 30px; padding: 0 4px; border: 1px dashed #a5a299; border-radius: 5px; color: var(--soft); vertical-align: middle; } .sign.gap { font-size: 17px; border-color: var(--act); color: var(--act); background: var(--pale); }
+.signs { display: flex; flex-wrap: wrap; align-items: center; } .faint .sign { color: #aeaca4; } .faint .on { color: var(--ink); }
+#line { min-height: 72px; display: flex; flex-wrap: wrap; align-items: center; font-size: 42px; margin-bottom: 12px; } #line button { border: 0; background: none; padding: 0 2px; border-radius: 4px; }
+#line .one:hover { background: #fbecea; } #line .place { width: 8px; height: 54px; } #line .place:hover { background: var(--line); } #line .place.here { background: var(--act); width: 2px; margin: 0 3px; } #line .soft { font-size: 16px; }
+#keyboard { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 16px; }
+.keys { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 6px; max-height: 262px; overflow-y: auto; margin-top: 12px; } .keys button { padding: 2px; font-size: 11px; color: var(--soft); border-color: var(--line); } .keys .sign { display: block; font-size: 28px; color: var(--ink); } .keys .none { margin: 8px auto; } .keys [aria-pressed=true] { background: var(--pale); border-color: var(--act); }
+.found button { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; width: 100%; border-color: var(--line); margin-top: 6px; } .found .sign { font-size: 25px; }
+.pick { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; } .pick > b { min-width: 92px; } .pick > b span { display: block; font-weight: 400; } #found .pick button { width: 58px; margin: 0; padding: 2px; display: block; font-size: 11px; color: var(--soft); text-align: center; } #found .pick .sign { display: block; font-size: 28px; color: var(--ink); } #found .pick .sign.none, #found .pick .sign.gap { display: grid; margin: 8px auto; } #found .pick [aria-pressed=true] { background: var(--pale); border-color: var(--act); } #found .go { width: auto; margin-top: 12px; }
+#result { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 0 18px; align-items: start; }
+#english { font-size: 25px; line-height: 1.35; margin: 0 0 8px; text-wrap: pretty; } .badge { display: inline-block; font-size: 13px; font-weight: 600; border-radius: 20px; padding: 2px 11px; background: #f1efe9; } .badge.scholar { background: #e6f1ea; color: var(--good); }
+#words { display: flex; flex-wrap: wrap; gap: 8px; } .word { padding: 8px 12px 9px; text-align: center; border-color: var(--line); border-top: 4px solid; display: flex; flex-direction: column; min-width: 84px; max-width: 270px; }
+.word .signs { justify-content: center; font-size: 31px; } .word b { font-size: 17px; overflow-wrap: anywhere; } .word .mean { font-size: 13px; line-height: 1.3; color: var(--soft); } .who { display: inline-block; align-self: center; font-size: 12px; font-weight: 600; border-radius: 20px; padding: 1px 9px; background: #e8ecf5; color: #2c4270; } #names { margin: 0 0 14px; } #names p { margin: 5px 0 0; }
+.word .who { margin-top: 5px; } .word .tag { font-size: 12px; margin-top: auto; padding-top: 5px; }
+.good { border-top-color: var(--good) !important; } .check { border-top-color: #d59a1a !important; } .doubt { border-top-color: var(--doubt) !important; } .check .tag, .tcheck { color: var(--check); } .doubt .tag, .tdoubt { color: var(--doubt); } .good .tag, .tgood { color: var(--good); } .word[aria-expanded=true] { background: var(--pale); }
+#detail { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; } ul { margin: 0; padding-left: 20px; }
+.choice { display: grid; grid-template-columns: minmax(70px, auto) 1fr auto; gap: 12px; width: 100%; text-align: left; margin-bottom: 6px; border-color: var(--line); }
+.known { border-top: 1px solid var(--line); padding: 12px 0; } .known:first-child { border-top: 0; padding-top: 0; } .known:last-child { padding-bottom: 0; } .known .signs { font-size: 25px; } .known p { margin: 0 0 2px; } .known mark { background: none; font-weight: 700; color: inherit; }
+.bar { display: grid; grid-template-columns: 58px 1fr 42px; gap: 10px; align-items: center; width: 100%; margin-bottom: 5px; font-size: 14px; } .bar i { display: block; height: 9px; border-radius: 5px; background: var(--act); min-width: 2px; } .bar > :last-child { text-align: right; } button.bar { border-color: var(--line); padding: 1px 10px; } button.bar[aria-pressed=true] { border-color: var(--act); background: var(--pale); } .bar .sign { font-size: 28px; }
+summary { cursor: pointer; font-weight: 600; font-size: 15px; } details[open] summary { margin-bottom: 12px; }
+.pair { display: grid; grid-template-columns: 76px 1fr; gap: 3px 14px; margin: 6px 0; } .pair > :nth-child(odd) { color: var(--soft); font-size: 14px; padding-top: 1px; } .bad { color: var(--doubt); font-weight: 700; }
+#signs { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px; align-items: start; } #signs .keys { max-height: 66vh; } #about { position: sticky; top: 16px; margin: 0; } .huge { font-size: 96px; line-height: 1.35; }
+.uses { display: grid; grid-template-columns: auto 1fr; gap: 0 12px; align-items: center; } .uses .signs, .example .signs { font-size: 26px; }
+.when { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; font-size: 12px; line-height: 1.3; align-items: end; } .when i { display: block; background: var(--act); border-radius: 3px 3px 0 0; margin: 0 14px 4px; } .when span { color: var(--soft); }
+#tip { position: fixed; z-index: 9; width: 320px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow: auto; background: var(--paper); border: 1px solid #bdbab1; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.15); padding: 12px 15px; font-size: 14px; line-height: 1.42; } #tip h3 { font-size: 12px; margin: 9px 0 1px; color: var(--act); } #tip .huge { font-size: 46px; line-height: 1.3; } #tip .uses .signs, #tip .example .signs { font-size: 23px; } .top { display: flex; gap: 14px; align-items: center; }
+.filebtn input { position: absolute; opacity: 0; width: 1px; } .filebtn span { display: inline-block; background: var(--act); color: #fff; font-weight: 600; border-radius: 7px; padding: 8px 14px; cursor: pointer; } .filebtn input:focus-visible + span { outline: 3px solid #9dbbd6; }
+#pwork { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 0 18px; align-items: start; margin-bottom: 18px; } #pwork[hidden] { display: none; } #pstage { position: relative; touch-action: none; user-select: none; cursor: crosshair; line-height: 0; } #pcan { width: 100%; border-radius: 10px; } #pover { position: absolute; inset: 0; line-height: 1.2; }
+.pbox { position: absolute; border: 2px solid var(--c); border-radius: 2px; cursor: pointer; padding: 0; background: none; box-shadow: 0 0 0 1px rgba(0,0,0,.45); } .pbox.good { --c: #35d08a; } .pbox.check { --c: #ffc53d; } .pbox.doubt { --c: #ff7a66; } .pbox.mine { --c: #6db7ff; } .pbox.on { border-width: 3px; box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(0,0,0,.5); z-index: 3; cursor: move; }
+.pbox .plab { position: absolute; left: -2px; bottom: 100%; white-space: nowrap; background: rgba(20,20,18,.82); color: #fff; font-size: 11px; line-height: 1; padding: 2px 4px; border-radius: 3px 3px 0 0; display: flex; gap: 4px; align-items: center; pointer-events: none; } .plab .sign { font-size: 27px; line-height: 1; } .pbox .plab.side { left: auto; right: 100%; bottom: auto; top: 50%; transform: translateY(-50%); border-radius: 3px 0 0 3px; } #pover.plain .plab { display: none; } .pbox .hand { position: absolute; width: 16px; height: 16px; right: -9px; bottom: -9px; background: #fff; border: 2px solid #222; border-radius: 50%; cursor: nwse-resize; } .pnew { position: absolute; border: 2px dashed #fff; box-shadow: 0 0 0 1px #000; pointer-events: none; }
+#pside { margin: 0; position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; } #pcrop { max-width: 100%; max-height: 150px; border-radius: 6px; display: block; margin: 0 auto 10px; } .pick5 { display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; width: 100%; align-items: center; text-align: left; padding: 3px 10px; margin-bottom: 5px; border-color: var(--line); } .pick5[aria-pressed=true] { border-color: var(--act); background: var(--pale); } .pick5 .sign { font-size: 34px; line-height: 1.2; text-align: center; } .pick5 small { display: block; color: var(--soft); } #pkeys { max-height: 230px; margin-top: 8px; }
+#porder { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; } #porder button { padding: 2px 8px; text-align: center; border-top: 3px solid var(--c); } #porder button { cursor: grab; touch-action: none; user-select: none; } #porder .drag { opacity: .35; } #porder .before { box-shadow: -5px 0 0 -1px var(--act); } #porder .after { box-shadow: 5px 0 0 -1px var(--act); } #porder .sign { font-size: 30px; line-height: 1.25; display: block; } #porder small { font-size: 11px; color: var(--soft); } #porder .good { --c: var(--good); } #porder .check { --c: #d59a1a; } #porder .doubt { --c: var(--doubt); } #porder .mine { --c: var(--act); } #porder [aria-pressed=true] { background: var(--pale); border-color: var(--act); }
+@media (max-width: 860px) { #pwork { grid-template-columns: minmax(0, 1fr); gap: 14px; } #pside { position: static; max-height: none; } }
+#old { background: #fdf3d8; border-bottom: 1px solid #e2c877; padding: 10px 20px; text-align: center; }
+@media (max-width: 860px) { #result, #signs { grid-template-columns: minmax(0, 1fr); } #about { position: static; } #signs .keys { max-height: 300px; } main, header > div { padding-left: 12px; padding-right: 12px; } .card { padding: 14px; } #english { font-size: 21px; } #line { font-size: 36px; } .push { margin-left: 0; } }
+
+/* ---- one workspace */
+#tab-set { max-width: 1120px; margin: 0 auto; }
+main { max-width: 1680px; } header > div { max-width: 1680px; } header .title .sign { font-size: 32px; } header .title h1 { font-size: 18px; } #where { margin-left: auto; display: flex; gap: 14px; align-items: center; } #wname { border-color: transparent; background: none; text-align: right; width: 230px; } #wname:hover, #wname:focus { border-color: #cfccc3; background: var(--paper); }
+#work { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; } #left, #text { min-width: 0; } #left > .row { margin-bottom: 10px; } .pill[aria-pressed=true], .pill[aria-expanded=true] { background: #e9eff5; border-color: var(--act); } .pill.add { border: 1px dashed var(--act); color: var(--act); background: none; }
+#stagebox { background: #ecebe6; border-radius: 10px; margin-bottom: 12px; max-height: 80vh; overflow: auto; } #stagebox.line { padding-top: 32px; } .pbox.check { --c: #ffd75e; } .pbox.doubt { --c: #ff9d8a; } #pcan { display: block; border-radius: 6px; }
+.pbox.good, .pbox.mine { --c: rgba(255,255,255,.85); border-width: 1px; } .pbox.check, .pbox.doubt { border-style: dashed; } .pbox.hot { --c: #2f7fd0; border: 3px solid var(--c); background: rgba(255,255,255,.18); } .pbox.region { --c: #2f7fd0; border: 3px solid var(--c); } .pbox.region.unread { border-style: dashed; } .pbox .num { position: absolute; left: 4px; top: 4px; background: #1c1d1f; color: #fff; font: 600 14px/1 system-ui; padding: 5px 9px; border-radius: 4px; }
+#menu { position: relative; } #menu summary { list-style: none; font-weight: 400; font-size: 16px; border: 1px solid #cfccc3; background: var(--paper); border-radius: 7px; padding: 7px 14px; } #menu summary::-webkit-details-marker { display: none; } #menu div { position: absolute; z-index: 8; top: 100%; left: 0; background: var(--paper); border: 1px solid #bdbab1; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.15); padding: 5px; display: grid; min-width: 190px; } #menu[open] summary { margin: 0; } #menu div button { border: 0; text-align: left; border-radius: 5px; } #menu div button:hover { background: var(--pale); }
+#porder button { border: 0; border-bottom: 3px solid var(--c); border-radius: 6px 6px 2px 2px; padding: 2px 6px; } #porder .good, #porder .mine { --c: #d5d3cb; } #porder .hot { background: #dfe9f3; }
+#text { padding: 0; } #text > .row { padding: 12px 20px; } #text h2 { margin: 0; font-size: 17px; } .tline { border-top: 1px solid #ebe9e3; padding: 12px 20px; } .tline.on { padding: 16px 20px 18px; } .thead { display: flex; gap: 12px; align-items: flex-start; } .dot { flex: none; width: 26px; height: 26px; border-radius: 13px; background: #e9e7e1; font-size: 13px; font-weight: 600; display: grid; place-items: center; } .on > .thead .dot { background: var(--act); color: #fff; } .thead .open { flex: 1; min-width: 0; border: 0; background: none; padding: 2px 0; text-align: left; } .on > .thead .open { font-size: 21px; line-height: 1.4; font-weight: 500; padding: 0; } .left { flex: none; font-size: 13px; font-weight: 600; color: var(--check); padding-top: 4px; }
+.src { display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: center; color: var(--soft); font-size: 14px; margin: 2px 0 12px 38px; } .src .link { padding: 6px 0; }
+.wline { display: flex; flex-wrap: wrap; gap: 6px; border-top: 1px solid #ebe9e3; padding-top: 12px; } .w { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; max-width: 210px; padding: 7px 10px; text-align: left; border-color: var(--line); border-radius: 8px; } .w .signs { font-size: 24px; } .w .sign { line-height: 1.3; } .w b { font: italic 500 17px/1.35 "Noto Serif", "Times New Roman", Georgia, serif; } .w small { color: var(--soft); font-size: 13px; line-height: 1.35; } .w .flag { font-weight: 600; font-size: 12px; } .flag.check { color: var(--check) !important; } .flag.doubt { color: var(--doubt) !important; } .flag.yours { color: var(--good) !important; } .w[aria-pressed=true] { background: #e9eff5; border-color: var(--act); }
+.facts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; } .facts button { border-radius: 20px; font-size: 14px; } .facts span { color: var(--soft); } .facts [aria-pressed=true] { background: #e9eff5; border-color: var(--act); }
+.panel { margin-top: 12px; border: 1px solid var(--line); background: #fbfaf8; border-radius: 10px; padding: 16px 18px; } .panel h2 { font-size: 18px; margin-bottom: 8px; } .panel h2 i { font: italic 500 22px/1.3 "Noto Serif", "Times New Roman", Georgia, serif; margin-right: 10px; } .panel h3 { margin: 14px 0 6px; } .panel details { margin-top: 6px; } .panel summary { font-weight: 400; color: var(--act); padding: 6px 0; } .panel details[open] summary { margin-bottom: 2px; } .meter { height: 8px; background: #e9e7e1; border-radius: 4px; margin: 5px 0 10px; } .meter i { display: block; height: 8px; border-radius: 4px; } .wide { display: flex; justify-content: space-between; font-size: 14px; } .opts { display: flex; flex-wrap: wrap; gap: 6px; } .opts i { font-family: "Noto Serif", "Times New Roman", Georgia, serif; } .opts input { width: 150px; }
+.five { display: grid; grid-template-columns: repeat(auto-fit, minmax(74px, 1fr)); gap: 7px; } .five button { padding: 4px; text-align: center; font-size: 13px; background: var(--paper); } .five .sign { display: block; font-size: 36px; line-height: 1.3; } .five [aria-pressed=true] { background: #e9eff5; border: 2px solid var(--act); } .five small { display: block; color: var(--soft); font-size: 11px; } .signtop { display: flex; gap: 14px; align-items: center; } .signtop canvas { max-width: 130px; max-height: 110px; border-radius: 6px; flex: none; } .signtop .sign { font-size: 54px; line-height: 1.2; } .panel .keys { max-height: 190px; margin-top: 8px; } .panel .keys button { background: var(--paper); }
+#home { max-width: 1120px; margin: 0 auto; } .starts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 14px 0 30px; } .start { display: block; text-align: left; padding: 20px 22px; border-radius: 10px; border: 1px solid #cfccc3; background: var(--paper); cursor: pointer; width: 100%; height: 100%; } .start b { display: block; font-size: 18px; } .start.first { background: var(--act); border-color: var(--act); color: #fff; } .start input { position: absolute; opacity: 0; width: 1px; } .start:focus-within { outline: 3px solid #9dbbd6; } .start span { font-size: 15px; } #home h1 { font-size: 23px; margin: 8px 0; } .item { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 12px 18px; border-top: 1px solid #ebe9e3; } .item:first-child { border: 0; } .item .thumb { flex: none; width: 76px; height: 56px; border-radius: 6px; background: #e9e7e1 center/cover; display: grid; place-items: center; font-size: 13px; color: var(--soft); } .item .go { flex: 1 1 300px; min-width: 0; border: 0; background: none; padding: 0; text-align: left; } .item .go b { display: block; } .item .go span { display: block; color: var(--soft); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .item > .soft { flex: 0 0 132px; } #works { padding: 0; }
+@media (max-width: 980px) { #work { grid-template-columns: minmax(0, 1fr); } #where { margin-left: 0; } .src { margin-left: 0; } .item > .soft { flex: 0 0 auto; } }
+@media (prefers-reduced-motion: no-preference) { .busy { animation: dim 1s ease-in-out infinite alternate; } @keyframes dim { from { opacity: 1; } to { opacity: .45; } } }
+</style>
+</head>
+<body>
+<div id="old" role="alert" hidden><b>The app was updated, but the old program is still running.</b> Stop it with Ctrl+C, start it again, and reload this page.</div>
+<header><div><div class="title"><span class="sign" lang="egy" aria-hidden="true">𓏞𓀀</span><div><h1>Project Sesh</h1><p><i lang="egy">sẖꜣw</i> (sesh), Egyptian for “scribe”</p></div></div><nav role="tablist"><button role="tab" data-tab="home">My work</button><button role="tab" data-tab="work">Workspace</button><button role="tab" data-tab="signs">Sign list</button><button role="tab" data-tab="set">Settings</button></nav><div id="where" hidden><input id="wname" aria-label="Name of this work" maxlength="80"><span class="soft" id="saving" role="status"></span></div></div></header>
+<main>
+<div id="tab-home"><div id="home"><h1>Start something new</h1><div class="starts"><label class="start first"><input type="file" id="pfile" accept="image/*"><b>Add a photo</b><span>Mark its lines, and the model finds the signs.</span></label><button class="start" id="ntyped"><b>Type or paste signs</b><span>Use the sign keyboard or Gardiner codes.</span></button><div class="start" style="cursor:default"><b><label for="tests">Open an example</label></b><select id="tests" style="width:100%;margin-top:4px"><option value="">Sentences with a scholar’s answer</option></select></div></div><div class="row" style="margin-bottom:10px"><h2 style="margin:0;font-size:18px">Your work</h2><input id="wsearch" class="push" size="28" placeholder="Search by name, king or word" aria-label="Search your work"></div><section class="card" id="works"></section><p class="soft">Everything is saved on the computer where the app runs, and nowhere else.</p></div></div>
+<div id="tab-work" hidden><div id="work"><div id="left">
+  <div class="row" id="ltabs"></div>
+  <div class="row" id="ltools"><button id="pplain"></button><details id="menu"><summary>More</summary><div><button id="pagain">Find the signs again</button><button id="lup">Move line up</button><button id="ldown">Move line down</button><button id="ldel">Delete this line</button></div></details><span class="soft" id="psay" role="status"></span></div>
+  <div id="stagebox"><div id="pstage"><canvas id="pcan"></canvas><div id="pover"></div></div></div>
+  <section class="card" id="typing"><div id="line" aria-label="Your signs"></div><div class="row"><button id="gap" title="Marks a sign that is broken or unreadable. The app suggests what it was.">+ Damaged sign</button><button id="back">Delete</button><button id="clear">Clear</button></div><div id="message" class="soft" role="status"></div><div id="keyboard"><div class="row"><input id="search" size="46" placeholder="Describe signs (flag water box bird), sound (nfr) or code (G17)" aria-label="Find a sign or a word" autocomplete="off" spellcheck="false"><select id="group" aria-label="Kind of sign"></select></div><div id="found" class="found"></div><div id="keys" class="keys"></div></div></section>
+  <section class="card" id="orderbox"><div class="row"><h2 style="margin:0" id="otitle"></h2><span class="soft">Drag to change</span><button id="pflip" class="push"></button><select id="players" aria-label="How the text is written"><option value="auto">Lines or columns: automatic</option><option value="rows">Written in lines</option><option value="cols">Written in columns</option></select></div><div id="porder"></div><div class="row" style="margin-top:10px"><button id="pearly">Move earlier</button><button id="plate">Move later</button><button id="pauto">Automatic order</button></div><p class="soft" style="margin:8px 0 0">People and animals usually look towards the start of the text. If they look left, read from the left.</p></section>
+</div><section class="card" id="text"></section></div></div>
+<div id="tab-signs" hidden><div id="signs"><section class="card" style="margin:0"><div class="row"><input id="search2" size="30" placeholder="Code, or what it shows (owl, star)" aria-label="Find a sign" autocomplete="off" spellcheck="false"><select id="group2" aria-label="Kind of sign"></select></div><div id="keys2" class="keys"></div></section><section class="card" id="about"></section></div></div>
+<div id="tab-set" hidden><section class="card"><h2>How good is it? Test it yourself</h2><p>The app reads sentences it has never seen. You compare its English with the scholar's. You don't need to know hieroglyphs.</p><p class="soft">In our own check of 72 new sentences, the English was right in 14, partly right in 26 and wrong in 32.</p><div class="row"><button class="main" id="test10">Test 10 sentences</button><button id="testall">Test all 89</button><button id="teststop" hidden>Stop</button><span class="soft" id="testnow" role="status"></span></div></section><section class="card" id="testbox" hidden><h2 id="testsum"></h2><p class="soft" id="testsum2"></p><div id="testlist"></div></section><details class="card" id="minebox" hidden><summary id="minetitle"></summary><div id="mine"></div></details></div>
+</main>
+<div id="tip" hidden></div>
+<script>
+const VERSION = 12, $ = id => document.getElementById(id);
+const make = (tag, text, cls) => { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; };
+const ask = async (path, body) => { const r = await fetch(path, body && { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); if (!r.ok) throw new Error("The server answered " + r.status); return r.json(); };
+const NAME = { good: "Looks right", check: "Check this", doubt: "Probably wrong" }, TIMES = [["Old", "before 2000 BC"], ["Middle", "2000 to 1550 BC"], ["New", "1550 to 1070 BC"], ["Late", "after 1070 BC"]];
+let kb, usable = new Map(), codeOf = new Map(), signs = [], place = 0, last = null, timer, turn = 0, chosen = null, testing = false;
+
+// ---------------- signs
+const picture = code => { const p = code === "?" ? null : kb.picture[code], e = make("span", p || code, "sign" + (code === "?" ? " gap" : p ? "" : " none")); if (code !== "?") e.dataset.code = code; return e; };
+const row = (list, on) => { const e = make("span", undefined, "signs" + (on ? " faint" : "")); list.forEach((s, i) => { const q = picture(s); if (on && on(s, i)) q.classList.add("on"); e.append(q); }); return e; };
+const groupOf = code => { const g = code.match(/^[A-Z][a-z]?/); return (kb.groups.find(x => x.code === (g && g[0])) || {}).name || ""; };
+const say = t => { $("message").textContent = t; };
+const info = code => kb.about[code] || { looks: "", kind: "", text: "", notes: [], words: [], n: 0 };
+const bars = when => { const g = make("div", undefined, "when"); TIMES.forEach(([t, y], i) => { const c = make("div"), b = make("i"); b.style.height = Math.max(2, 34 * when[i]) + "px"; c.append(b, make("b", t), make("br"), make("span", y)); g.append(c); }); return g; };
+
+function describe(box, code, small) {
+  const a = info(code), top = make("div", undefined, "top"), name = make("div"), pic = picture(code); pic.classList.add("huge"); delete pic.dataset.code;
+  name.append(make("b", a.looks || groupOf(code) || code), make("div", code + (groupOf(code) ? ", " + groupOf(code).toLowerCase() : ""), "soft")); top.append(pic, name); box.replaceChildren(top);
+  if (a.text || a.notes.length) { const p = make("p"); if (a.kind) p.append(make("b", a.kind + ". ")); p.append([a.text, ...a.notes].filter(Boolean).join(" ")); box.append(make("h3", "What it does"), p); }
+  if (a.words.length) { const g = make("div", undefined, "uses"); a.words.forEach(([w, m, s]) => g.append(row(s, x => x === code), make("span", small ? m : w + ", " + m))); box.append(make("h3", "Words that use it"), g); }
+  if (a.example) { const d = make("div", undefined, "example"), b = make("button", "Read this sentence", "link"); b.onclick = () => { $("tip").hidden = true; load(a.example[0]); }; d.append(row(a.example[0], x => x === code), make("p", "“" + a.example[1] + "”"), b); box.append(make("h3", "In a real sentence"), d); }
+  if (a.when) box.append(make("h3", "When it was common"), bars(a.when));
+  box.append(make("p", a.n ? "Seen " + a.n.toLocaleString("en") + (a.n === 1 ? " time" : " times") + " in our texts." : "Not in our texts from the TLA.", "soft")); box.lastChild.style.margin = "10px 0 0";
+}
+let hide;
+function tip(e) {
+  if (!kb || !e.target.closest) return; if (e.target.closest("#tip")) return clearTimeout(hide);
+  const at = e.target.closest("[data-code]"); clearTimeout(hide); if (!at || at.closest("#tab-signs, #text, #porder")) { hide = setTimeout(() => { $("tip").hidden = true; }, 250); return; }
+  clearTimeout(tip.wait); tip.wait = setTimeout(() => {
+    if (!at.isConnected) return; const box = $("tip"); describe(box, at.dataset.code, true); box.hidden = false; box.scrollTop = 0; const r = at.getBoundingClientRect(), h = box.offsetHeight, w = box.offsetWidth;
+    if (innerWidth > 700) { box.style.left = (r.left > innerWidth / 2 ? r.left - w - 6 : r.right + 6) + "px"; box.style.top = Math.max(8, Math.min(innerHeight - h - 8, r.top - 20)) + "px"; }
+    else { box.style.left = "8px"; box.style.top = (r.bottom + h + 10 < innerHeight ? r.bottom + 6 : r.top - h > 16 ? r.top - h - 6 : Math.max(8, innerHeight - h - 8)) + "px"; }
+  }, e.type === "focusin" ? 400 : 200);
+}
+
+const listOf = g => g === "common" ? kb.common : g === "sounds" ? kb.sounds.map(s => s[1]) : (kb.groups.find(x => x.code === g) || { signs: [] }).signs;
+function drawKeys(list) {
+  const g = $("group").value, sound = g === "sounds" && !list ? Object.fromEntries(kb.sounds.map(([t, s]) => [s, t])) : {};
+  $("keys").replaceChildren(...(list || listOf(g)).map(s => { const b = make("button"); b.append(picture(s), make("span", sound[s] || s)); b.dataset.code = s; b.setAttribute("aria-label", "Add " + s); b.onclick = () => add([s]); return b; })); $("keys").scrollTop = 0;
+}
+function pasted(text) {
+  const found = [...text].filter(c => c >= "\u{13000}" && c < "\u{143FB}" && !(c >= "\u{13430}" && c < "\u{13460}")); if (!found.length) return false;
+  const codes = found.map(c => codeOf.get(c)).filter(Boolean); add(codes); say(codes.length < found.length ? found.length - codes.length + " of the pasted signs are not known here and were left out." : ""); return true;
+}
+// ---------------- signs by everyday words: "flag water box quail basket"
+let names = {}, vocabulary = null, mine_ = {}; try { mine_ = JSON.parse(localStorage.getItem("words") || "{}"); } catch (e) { /* no storage: nothing is remembered */ }
+const EMPTY = new Set("a an the and like looks looking sign signs shape shaped thing something kind is it or".split(" ")), GLUE = new Set("with holding on in of over under inside".split(" "));
+const either = k => names[k] || mine_[k] ? k : k.split(" ").length === 2 && names[k.split(" ").reverse().join(" ")] ? k.split(" ").reverse().join(" ") : "";
+const one = w => names[w] ? w : w.endsWith("es") && names[w.slice(0, -2)] ? w.slice(0, -2) : w.endsWith("s") && names[w.slice(0, -1)] ? w.slice(0, -1) : w;
+const byUse = (x, y) => info(y).n - info(x).n;
+const inText = w => w.length < 3 ? [] : [...new Set(usable.values())].filter(s => new RegExp("\\b" + w + "s?\\b", "i").test(info(s).looks)).sort(byUse);
+const knownWord = w => !!names[one(w)] || inText(w).length > 0;
+function apart(a, b) {                                                     // how many letters differ; two swapped letters count once
+  const d = [...Array(a.length + 1)].map((_, i) => [i, ...Array(b.length).fill(0)]); for (let j = 0; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) { d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] !== b[j - 1])); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1); }
+  return d[a.length][b.length];
+}
+function spelled(w) {                                                      // the nearest known word, for "quilt" or "watr"
+  if (knownWord(w) || w.length < 4) return w;
+  vocabulary = vocabulary || [...new Set(Object.keys(names).flatMap(k => k.split(" ")))];
+  const mixed = [...w].sort().join(""), swap = vocabulary.find(v => [...v].sort().join("") === mixed); if (swap) return swap;
+  const long = vocabulary.filter(v => v.startsWith(w)).sort((a, b) => a.length - b.length)[0]; if (long) return long;
+  let best = [w.length > 4 ? 2.5 : 1.5, w]; for (const v of vocabulary) { const n = apart(w, v) + (v[0] === w[0] ? 0 : 1) + (v.slice(0, 2) === w.slice(0, 2) ? 0 : .4); if (v.length > 2 && n < best[0]) best = [n, v]; } return best[1];
+}
+const NUMBER = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9 };
+const single = w => w.endsWith("s") && names[w.slice(0, -1)] ? w.slice(0, -1) : w.endsWith("es") && names[w.slice(0, -2)] ? w.slice(0, -2) : w;
+const times = w => NUMBER[w] || (/^[1-9]$/.test(w) ? +w : 0), spoken = w => Object.keys(NUMBER).find(k => NUMBER[k] === +w) || w;
+function describedAs(words) {                                              // the signs for one description, best first
+  if (words.length === 1 && /^(\?|broken|damaged|missing)$/.test(words[0])) return { list: ["?"], read: words[0] };
+  const typed = words.join(" "), fixed = words.map(w => names[typed] || mine_[typed] ? w : spelled(w)), key = fixed.join(" "), sets = fixed.map(w => [...new Set([...(names[one(w)] || []), ...inText(w)])]);
+  const all = sets.length > 1 ? sets[0].filter(s => sets.every(x => x.includes(s))) : sets[0], list = [...new Set([...(mine_[typed] ? [mine_[typed]] : []), ...(names[typed] || names[key] || names[one(key)] || []), ...all, ...(sets.length > 1 && !all.length ? sets.flatMap(x => x.slice(0, 4)) : [])])].filter(s => usable.has(s.toLowerCase()));
+  return { list: list.slice(0, 12), read: key };
+}
+function parts(q) {                                                        // one description per sign; a comma always starts a new sign
+  const clean = t => t.toLowerCase().replace(/\b(\d+)\s*x\b|\bx\s*(\d+)\b/g, " $1$2 ").replace(/[^a-z0-9? -]/g, " ").replace(/-/g, " ").split(/\s+/).filter(w => w && !EMPTY.has(w));
+  if (/[,;]/.test(q)) return q.split(/[,;]/).flatMap(t => { const w = clean(t).filter(x => !GLUE.has(x)), n = w.length > 1 && times(w[0]); if (!n) return w.length ? [w] : []; const own = [spoken(w[0]), ...w.slice(1)]; return names[own.join(" ")] ? [own] : Array(n).fill([...w.slice(1, -1), single(w[w.length - 1])]); });
+  const w = clean(q.replace(/\bthen\b/gi, " ")), out = [];
+  for (let i = 0; i < w.length;) {
+    if (times(w[i]) && i + 1 < w.length) {                                   // "7 lines": the same sign seven times, unless one sign shows them all
+      const own = spoken(w[i]) + " " + w[i + 1]; if (names[own]) { out.push(own.split(" ")); i += 2; continue; }
+      for (let k = times(w[i]); k > 0; k--) out.push([single(w[i + 1])]); i += 2; continue; }
+    if (GLUE.has(w[i])) { i++; if (out.length && i < w.length) out[out.length - 1].push(w[i++]); continue; }
+    const n = [3, 2].find(k => i + k <= w.length && either(w.slice(i, i + k).join(" "))) || 1; out.push(n > 1 ? either(w.slice(i, i + n).join(" ")).split(" ") : [w[i]]); i += n;
+  } return out;
+}
+const remember = (typed, sign) => { if (sign === "?") return; mine_[typed] = sign; try { localStorage.setItem("words", JSON.stringify(mine_)); } catch (e) { /* not remembered */ } };
+function drawPicks(q) {
+  const p = [], amount = []; for (const x of parts(q)) if (p.length && p[p.length - 1].join(" ") === x.join(" ")) amount[amount.length - 1]++; else { p.push(x); amount.push(1); }
+  const found = p.map(describedAs), box = make("div"), choice = found.map(f => f.list[0]), many = p.length > 1 || amount[0] > 1, all = () => choice.flatMap((c, i) => c ? Array(amount[i]).fill(c) : []); let go;
+  if (!found.some(f => f.list.length)) return null;
+  const done = () => { $("search").value = ""; search(); $("search").focus(); }, count = () => { if (go) go.textContent = "Add these " + all().length + " signs"; };
+  p.forEach((words, i) => {
+    const typed = words.join(" "), f = found[i], r = make("div", undefined, "pick"), t = make("b", typed + (amount[i] > 1 ? " × " + amount[i] : "")); r.append(t); if (f.list.length && f.read !== typed && !mine_[typed]) t.append(make("span", "shown for " + f.read, "soft"));
+    if (!f.list.length) r.append(make("span", "No sign found. Try another word.", "soft"));
+    f.list.forEach(s => { const b = make("button"); b.append(picture(s), make("span", s === "?" ? "damaged" : s)); if (s !== "?") b.dataset.code = s; b.setAttribute("aria-label", "Choose " + s + " for " + typed); if (many) b.setAttribute("aria-pressed", s === choice[i]);
+      b.onclick = () => { remember(typed, s); if (!many) { add([s]); return done(); } choice[i] = s; [...r.querySelectorAll("button")].forEach(x => x.setAttribute("aria-pressed", x === b)); count(); }; r.append(b); });
+    box.append(r);
+  });
+  if (many) { go = make("button", "", "main go"); go.onclick = () => { add(all()); done(); }; count(); box.append(go); }
+  return box;
+}
+function search() {
+  const q = $("search").value.trim(); $("found").replaceChildren(); clearTimeout(timer); const mine = ++turn; if (pasted(q)) { $("search").value = ""; return drawKeys(); } if (!q) return drawKeys();
+  const low = q.toLowerCase(); if (/^[a-z]+\d/i.test(q)) return drawKeys([...usable.entries()].filter(([k]) => k.startsWith(low)).map(e => e[1]).sort((a, b) => a.length - b.length || (a < b ? -1 : 1)).slice(0, 80));
+  drawKeys([]); const picks = drawPicks(q); if (picks) $("found").append(picks); if (parts(q).length > 1) { if (!picks) $("found").append(make("p", "No sign found for these words. Try simpler ones, such as bird, snake or box.", "soft")); return; }
+  timer = setTimeout(async () => { try { const f = await ask("/find", { q: low }); if (mine !== turn) return;
+    $("found").replaceChildren(...(picks ? [picks] : []), ...(picks && f.length ? [make("p", "Words that sound like “" + q + "”", "soft")] : []), ...f.map(w => { const b = make("button"); b.append(make("b", w.word), row(w.spellings[0])); b.onclick = () => add(w.spellings[0]); return b; })); if (!f.length && !picks) $("found").append(make("p", "Nothing starts with “" + q + "”.", "soft")); } catch (e) { say(e.message); } }, 200);
+}
+
+const short = t => { const s = t.split(";")[0].replace(/\s*\([^)]*\)/g, "").trim() || t; return s.length > 40 ? s.slice(0, 38) + "…" : s; };
+const meaning = m => m.text + (m.language ? " (" + m.language + ")" : "");
+const brief = c => { const m = c.meanings[0], g = kb.gloss[c.text]; return g && (!m || m.language || m.text.startsWith("[")) ? g : m ? short(m.text) + (m.language ? " (German)" : "") : "no meaning found"; };
+const risk = c => c.wrong < .01 ? "under 1%" : Math.round(100 * c.wrong) + "%";
+const tagOf = c => c.yours ? "Your reading" : c.scholar ? "Read by scholars" : c.guess ? "Has a guessed sign" : NAME[c.level] + (c.softer ? ", known name" : c.wrong == null ? "" : ", " + risk(c) + " risk");
+const KIND = { king: "King", queen: "Queen", god: "God", wife: "God’s Wife" }, kindOf = h => h.by === "signs" ? "Maybe the name of a " + KIND[h.kind] : (h.sure ? "" : "Maybe a ") + (h.sure ? KIND[h.kind] : KIND[h.kind].toLowerCase());
+const nameAt = i => (last.names || []).find(h => i >= h.from && i < h.to);
+function sentence(k, on, words, end) {
+  const d = make("div", undefined, "known"), t = make("p", undefined, "soft"), o = make("button", "Read this one", "link"); o.onclick = () => load(k.signs); k.translit.split(" ").forEach(w => t.append(words.has(w) ? make("mark", w) : w, " "));
+  d.append(row(k.signs, on), make("p", k.english || "No English in our database."), t); const p = make("p", [...end, k.period, k.who && "English by a " + k.who].filter(Boolean).join(" · ") + "  ", "soft"); p.append(o); d.append(p); return d;
+}
+async function examples(box, list, word) {
+  box.replaceChildren(make("p", "Looking…", "soft")); try { const r = await ask("/examples", { signs: list, word }); box.replaceChildren(); if (!r.found.length) return box.append(make("p", "No translated sentence with this word in our database.", "soft"));
+    box.append(make("p", (r.found[0].other_signs ? "Never with these signs, but the word itself is in " : "In ") + r.total.toLocaleString("en") + (r.total === 1 ? " translated sentence." : " translated sentences."), "soft")); r.found.forEach(k => box.append(sentence(k, (_, i) => k.at >= 0 && i >= k.at && i < k.at + list.length, new Set([word]), []))); } catch (e) { box.replaceChildren(make("p", e.message, "soft")); }
+}
+// ---------------- your work: one photo or text, with its lines
+// work = { id, name, kind, lines }. line = { view, boxes, order, rtl, layout, signs, result, edited, stale, answer }
+let work = null, at = 0, whole = false, img = null, P = null, plain = false, saveTimer = 0, held = false; try { plain = localStorage.getItem("plain") === "1"; } catch (e) { /* labels are shown */ }
+const live = new WeakMap(), now = l => { if (!live.has(l)) live.set(l, { turn: 0, say: "", timer: 0 }); return live.get(l); };
+const here = () => work && work.lines[at], photoLine = l => l && !!l.view;
+const newLine = more => ({ view: null, boxes: [], order: null, rtl: true, layout: "auto", signs: [], result: null, edited: false, stale: false, answer: null, ...more });
+const pask = async (path, body) => { const r = await ask(path, body); if (r.error) throw new Error(r.error); return r; };
+const psay = t => { $("psay").textContent = t; };
+
+const packed = w => ({ ...w, lines: w.lines.map(l => ({ ...l, order: l.order && l.order.map(b => l.boxes.indexOf(b)).filter(i => i >= 0) })) });
+function touch() { if (!work) return; $("saving").textContent = "Saving…"; clearTimeout(saveTimer); saveTimer = setTimeout(store, 700); }
+async function store() {
+  clearTimeout(saveTimer); saveTimer = 0; const w = work; if (!w || w.kind === "typed" && !w.lines.some(l => l.signs.length)) { $("saving").textContent = ""; return; }
+  try { await pask("/work/save", { work: packed(w) }); if (w === work && !saveTimer) $("saving").textContent = "Saved"; } catch (e) { $("saving").textContent = "Not saved: " + e.message; }
+}
+async function openWork(w, picture) {
+  if (saveTimer) await store(); work = w; at = 0; whole = w.kind === "photo"; img = picture || null; P = null; last = null; $("wname").value = w.name; $("saving").textContent = ""; history.replaceState(null, "", "#" + w.id);
+  $("where").hidden = false; const first = w.lines.findIndex(l => l.result); if (w.lines.length) go(Math.max(0, first), whole); else drawAll(); tab("work"); scrollTo(0, 0);
+}
+async function openSaved(id) {
+  try { const w = await pask("/work/open", { id }); for (const l of w.lines) l.order = l.order && l.order.map(i => l.boxes[i]).filter(Boolean); let c = null;
+    if (w.kind === "photo") { const i = new Image(); i.src = "/work/" + w.id + ".jpg"; await i.decode(); c = make("canvas"); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext("2d").drawImage(i, 0, 0); }
+    await openWork(w, c); w.lines.forEach(l => { if (!l.result && signsOf(l).length) readLine(l); else if (photoLine(l) && !l.boxes.length && !l.looked) findLine(l); }); return true;
+  } catch (e) { history.replaceState(null, "", "/"); tab("home"); $("works").replaceChildren(make("p", "This work could not be opened. " + e.message, "soft")); return false; }
+}
+const newText = lines => openWork({ id: Date.now() + "000000", name: "Typed text, " + new Date().toLocaleDateString("en", { day: "numeric", month: "short" }), kind: "typed", lines: lines || [newLine()] });
+async function load(list, answer) { const l = newLine({ signs: [...list], answer: answer ? { english: answer.english, translit: answer.translit || answer.reading } : null }); await newText([l]); place = list.length; drawLine(); touch(); return readLine(l); }
+async function pload(file) {
+  if (!file) return; tab("home"); $("works").replaceChildren(make("p", "Opening the photo…", "soft")); $("works").firstChild.style.padding = "14px 18px";
+  try {
+    const bm = await createImageBitmap(file, { imageOrientation: "from-image" }), k = Math.min(1, 3200 / Math.max(bm.width, bm.height)), c = make("canvas"); c.width = Math.round(bm.width * k); c.height = Math.round(bm.height * k); c.getContext("2d").drawImage(bm, 0, 0, c.width, c.height);
+    const r = await pask("/photo", { data: c.toDataURL("image/jpeg", .93).split(",")[1] }); await openWork({ id: r.id, name: (file.name || "Photo").replace(/\.\w+$/, "").slice(0, 80), kind: "photo", lines: [] }, c); touch();
+  } catch (e) { $("works").replaceChildren(make("p", "This photo could not be opened. " + e.message, "soft")); }
+}
+async function drawHome() {
+  let list; try { list = await ask("/works"); } catch (e) { return $("works").replaceChildren(make("p", e.message, "soft")); } const draw = () => { const q = $("wsearch").value.trim().toLowerCase(), some = list.filter(w => !q || [w.name, w.english, w.words, w.who].join(" ").toLowerCase().includes(q));
+    $("works").replaceChildren(...some.map(w => { const d = make("div", undefined, "item"), t = make("span", w.photo ? "" : "Typed", "thumb"), g = make("button", undefined, "go"), x = make("button", "Delete", "link"); if (w.photo) t.style.backgroundImage = "url(/work/" + w.id + "_small.jpg)"; t.setAttribute("aria-hidden", true);
+      g.append(make("b", w.name), make("span", w.english || (w.lines ? "Not read yet" : "No lines marked yet"))); g.onclick = () => openSaved(w.id); const c = make("span", w.check ? w.check + " to check" : w.read ? "Nothing to check" : "", "soft"); if (w.check) { c.style.color = "var(--check)"; c.style.fontWeight = 600; }
+      x.setAttribute("aria-label", "Delete " + w.name); x.onclick = async () => { if (!confirm("Delete “" + w.name + "” from your work?")) return; if (work && work.id === w.id) { clearTimeout(saveTimer); saveTimer = 0; work = null; $("where").hidden = true; history.replaceState(null, "", "/"); } await ask("/work/delete", { id: w.id }); drawHome(); };
+      d.append(t, g, make("span", w.read + " of " + w.lines + (w.lines === 1 ? " line read" : " lines read"), "soft"), c, x); return d; }));
+    if (!some.length) { const p = make("p", list.length ? "Nothing found." : "Nothing yet. Add a photo or type some signs.", "soft"); p.style.padding = "14px 18px"; p.style.margin = 0; $("works").append(p); } }; $("wsearch").oninput = draw; draw();
+}
+
+// ---------------- one line: its signs, in order
+const SURE = { good: .8, check: .45 }, levelOf = b => b.mine ? "mine" : !b.top ? "doubt" : b.top[0][1] >= SURE.good ? "good" : b.top[0][1] >= SURE.check ? "check" : "doubt";
+function cuts(list, a, tight) { const s = list.map(b => { const lo = b.box[a], hi = b.box[a + 2], m = (hi - lo) * tight; return [lo + m, hi - m, b]; }).sort((x, y) => x[0] - y[0]), out = []; let end = -1e9; for (const [lo, hi, b] of s) { if (lo >= end) out.push([]); out[out.length - 1].push(b); end = Math.max(end, hi); } return out; }
+function inOrder(list, a, rtl, deep = 0) {
+  if (list.length < 2) return list; let g = cuts(list, a, .12); if (g.length === 1) { const o = cuts(list, 1 - a, .12); if (o.length > 1) { a = 1 - a; g = o; } else { g = cuts(list, a, .3); if (g.length === 1) { a = 1 - a; g = cuts(list, a, .3); } if (g.length === 1) return [...list].sort((p, q) => (p.box[1] + p.box[3] - q.box[1] - q.box[3]) + (rtl ? -1 : 1) * .5 * (p.box[0] + p.box[2] - q.box[0] - q.box[2])); } }
+  if (a === 0 && rtl) g.reverse(); return g.flatMap(x => inOrder(x, 1 - a, rtl, deep + 1));
+}
+function layoutOf(l) { if (l.layout !== "auto") return l.layout; const v = l.view; if (l.boxes.length < 2) return "rows"; const c = cuts(l.boxes, 0, .1).length, r = cuts(l.boxes, 1, .1).length, w = v[2] - v[0], h = v[3] - v[1]; return h > w * 1.3 ? "cols" : w > h * 1.3 ? "rows" : c > 1 && (r === 1 || c <= r) ? "cols" : "rows"; }
+// your own order is kept. A box drawn later goes after the sign that comes before it in the automatic order
+function orderOf(l) {
+  const own = inOrder(l.boxes, layoutOf(l) === "cols" ? 0 : 1, l.rtl); if (!l.order) return own; const out = l.order.filter(b => l.boxes.includes(b)); own.forEach((b, i) => { if (!out.includes(b)) out.splice(i ? out.indexOf(own[i - 1]) + 1 : 0, 0, b); }); return l.order = out;
+}
+const named = l => orderOf(l).filter(b => b.code), signsOf = l => photoLine(l) ? named(l).map(b => b.code) : l.signs;
+async function findLine(l) {
+  const n = now(l), t = ++n.turn, w = work; n.say = "Finding signs…"; drawAll();
+  try { const r = await pask("/photo/find", { id: w.id, region: l.view }); if (t !== n.turn) return; l.boxes = r.signs.map(s => ({ box: s.box, top: s.top, code: s.top[0][0] })); l.order = null; l.edited = false; l.looked = true; n.say = ""; if (w === work) { if (l === here()) P = null; drawAll(); touch(); } if (l.boxes.length) await readLine(l); else { l.result = null; n.say = "No signs found. Open the line and draw a box around each sign."; drawAll(); } } catch (e) { if (t === n.turn) { n.say = e.message; drawAll(); } }
+}
+async function readLine(l) {
+  const s = signsOf(l), n = now(l), t = ++n.turn, w = work; clearTimeout(n.timer); if (!s.length) { l.result = null; if (l === here()) { last = null; if (P && P.kind !== "sign") P = null; } n.say = ""; drawAll(); return; }
+  n.say = "Reading…"; drawText();
+  try { const r = await ask("/read", { signs: s }); if (t !== n.turn) return; l.result = r; l.edited = l.stale = false; n.say = r.unknown.length ? "The model does not know: " + r.unknown.join(", ") : ""; if (w === work && l === here()) { last = r; if (!P || P.kind === "word" || P.kind === "gap" && !r.gaps.length) firstPanel(); } }
+  catch (e) { if (t === n.turn) n.say = "Could not read this. " + e.message; } if (w === work) { drawAll(); touch(); }
+}
+function signsChanged(l) {                                                 // read again by itself, unless that would throw away your own words
+  touch(); const n = now(l); clearTimeout(n.timer); if (l.edited && l.result) { l.stale = true; drawText(); return; } n.timer = setTimeout(() => readLine(l), photoLine(l) ? 350 : 900);
+}
+function firstPanel() { P = null; if (!last || !last.cards.length) return; let best = 0; last.cards.forEach((c, i) => { if (c.level !== "good" && (last.cards[best].level === "good" || (c.wrong || 0) > (last.cards[best].wrong || 0))) best = i; }); P = { kind: "word", i: best }; }
+function go(i, stay) { at = i; whole = !!stay && work.kind === "photo"; const l = here(); last = l ? l.result : null; signs = l ? l.signs : []; place = signs.length; firstPanel(); if (l && !photoLine(l)) { $("search").value = ""; search(); } say(""); drawAll(); }
+function addLine(l) { work.lines.push(l); touch(); return work.lines.length - 1; }
+
+// ---------------- left side
+function drawAll() { if (!work) return; drawLeft(); drawText(); }
+function drawLeft() {
+  const l = here(), pic = work.kind === "photo", pill = (t, on, f, cls) => { const b = make("button", t, "pill" + (cls ? " " + cls : "")); b.setAttribute("aria-pressed", on); b.onclick = f; return b; };
+  $("ltabs").replaceChildren(...(pic ? [pill("Whole photo", whole, () => { whole = true; drawAll(); })] : []), ...work.lines.map((x, i) => pill("Line " + (i + 1), !whole && i === at, () => go(i))), pill(pic ? "+ Add a line" : "+ Add a line", false, () => { if (pic) { whole = true; drawAll(); psay("Draw a box around the next line."); } else go(addLine(newLine())); }, "add"), ...(pic ? [pill("Type a line", false, () => go(addLine(newLine())))] : []));
+  const shows = pic && (whole || photoLine(l)), one = !whole && photoLine(l); $("stagebox").hidden = !shows; $("typing").hidden = shows || !l; $("orderbox").hidden = !one || !l.boxes.length; $("pplain").hidden = !one; $("pplain").textContent = plain ? "Show labels" : "Hide labels"; $("menu").hidden = whole || !l; $("menu").open = false; $("pagain").hidden = !one; $("lup").disabled = at < 1; $("ldown").disabled = at >= work.lines.length - 1;
+  psay(whole ? (work.lines.length ? "Draw a box around the next line, or click a line to open it." : "Draw a box around each line you want to read, one after the other. Every line stays.") : one ? now(l).say || "Click a box to correct it. Draw a box around a missed sign." : "");
+  if (shows) { pcanvas(); pboxes(); } if (one && l.boxes.length) porder(); if (!$("typing").hidden) drawLine(l.result && l.result.unknown || []);
+}
+const viewNow = () => whole || !photoLine(here()) ? [0, 0, img.width, img.height] : here().view;
+function pcanvas() {
+  const v = viewNow(), c = $("pcan"), w = v[2] - v[0], h = v[3] - v[1], k = Math.max(.2, Math.min(3, 1600 / Math.max(w, h))), key = [work.id, v].join(); $("pstage").style.maxWidth = h > w ? Math.max(Math.min(300, innerWidth * .6), innerHeight * .8 * w / h) + "px" : ""; $("pstage").style.margin = "0 auto"; $("stagebox").classList.toggle("line", !whole); $("pstage").style.width = !whole && w > h ? Math.round(210 * w / h) + "px" : ""; $("pstage").style.minWidth = !whole && w > h ? "100%" : "";
+  if (c.dataset.key === key) return; c.dataset.key = key; c.width = w * k; c.height = h * k; c.getContext("2d").drawImage(img, v[0], v[1], w, h, 0, 0, c.width, c.height);
+}
+const setBox = (e, q, v) => Object.assign(e.style, { left: 100 * (q[0] - v[0]) / (v[2] - v[0]) + "%", top: 100 * (q[1] - v[1]) / (v[3] - v[1]) + "%", width: 100 * (q[2] - q[0]) / (v[2] - v[0]) + "%", height: 100 * (q[3] - q[1]) / (v[3] - v[1]) + "%" });
+const wordOf = k => last ? last.cards.findIndex(c => k >= c.from_sign && k < c.to_sign) : -1;
+const hot = k => P && (P.kind === "sign" ? P.i === k : P.kind === "word" && wordOf(k) === P.i);
+function pboxes() {
+  const v = viewNow(), over = $("pover"), l = here(); over.classList.toggle("plain", plain && !whole);
+  if (whole) return over.replaceChildren(...work.lines.map((x, i) => { if (!x.view) return ""; const e = make("button", undefined, "pbox region" + (x.result ? "" : " unread")); setBox(e, x.view, v); e.dataset.line = i; e.setAttribute("aria-label", "Open line " + (i + 1)); e.append(make("span", i + 1, "num")); e.onkeydown = k => { if (k.key === "Enter" || k.key === " ") go(i); }; return e; }).filter(Boolean));
+  const all = named(l), cols = layoutOf(l) === "cols", w = v[2] - v[0];
+  over.replaceChildren(...l.boxes.map((b, i) => {
+    const k = all.indexOf(b), on = P && P.kind === "sign" && k >= 0 && P.i === k, e = make("button", undefined, "pbox " + levelOf(b) + (hot(k) ? " hot" : "") + (on ? " on" : "")), q = b.box; setBox(e, q, v); e.dataset.i = i; e.setAttribute("aria-label", "Sign " + (k + 1) + ", " + (b.code || "not named yet"));
+    const t = make("span", undefined, "plab"); if (b.code) { const s = picture(b.code); delete s.dataset.code; t.append(make("b", k + 1), s, make("span", b.code + (levelOf(b) === "doubt" ? "?" : ""))); } else t.append(make("span", "…"));
+    if (cols && (q[0] - v[0]) / w > .12 && !l.boxes.some(o => o !== b && o.box[2] > q[0] - .2 * w && o.box[2] < q[0] + .03 * w && o.box[3] > q[1] && o.box[1] < q[3])) t.classList.add("side"); e.append(t); if (on) e.append(make("span", undefined, "hand"));
+    e.onkeydown = x => { if (x.key === "Enter" || x.key === " ") { x.preventDefault(); openPanel("sign", k); } else if (x.key === "Delete" || x.key === "Backspace") pdrop(b); }; return e; }));
+}
+async function pname(l, b) { b.top = null; if (!b.mine) b.code = null; if (l === here()) { drawLeft(); } try { const r = await pask("/photo/name", { id: work.id, box: b.box }); b.top = r.top; if (!b.mine) b.code = r.top[0][0]; } catch (e) { psay(e.message); return; } if (l !== here()) return; openPanel("sign", named(l).indexOf(b)); signsChanged(l); }
+function pdrop(b) { const l = here(); l.boxes.splice(l.boxes.indexOf(b), 1); P = null; drawAll(); signsChanged(l); }
+function pmove(b, to) { const l = here(), list = orderOf(l).filter(x => x !== b); to = Math.max(0, Math.min(list.length, to)); list.splice(to, 0, b); l.order = list; P = { kind: "sign", i: named(l).indexOf(b) }; drawAll(); signsChanged(l); }
+function porder() {
+  const l = here(), all = named(l), on = P && P.kind === "sign" ? P.i : -1; $("otitle").textContent = "Line " + (at + 1) + ", reading order"; $("players").value = l.layout; $("pflip").textContent = l.rtl ? "From the right ←" : "From the left →"; $("pearly").hidden = $("plate").hidden = on < 0; $("pearly").disabled = on < 1; $("plate").disabled = on === all.length - 1; $("pauto").hidden = !l.order;
+  $("porder").replaceChildren(...all.map((b, k) => { const e = make("button", undefined, levelOf(b) + (hot(k) ? " hot" : "")); e.setAttribute("aria-pressed", k === on); e.append(picture(b.code), make("small", k + 1)); e.setAttribute("aria-label", "Sign " + (k + 1) + ", " + b.code); e.onclick = () => openPanel("sign", k); return e; }));
+}
+function drawLine(strange = []) {
+  const box = $("line"); box.replaceChildren(); const focus = k => openPanel("sign", k);
+  for (let i = 0; i <= signs.length; i++) {
+    const g = make("button", "", "place" + (i === place ? " here" : "")); g.setAttribute("aria-label", "Type here"); g.onclick = () => { place = i; drawLine(strange); }; box.append(g); if (i === signs.length) break;
+    const b = make("button", undefined, "one"); b.setAttribute("aria-label", "Sign " + (i + 1) + ", " + signs[i]); b.append(picture(signs[i])); if (strange.includes(signs[i])) b.style.background = "#fdf3d8"; if (hot(i)) b.style.background = "#dfe9f3"; b.onclick = () => focus(i); box.append(b);
+  }
+  if (!signs.length) box.append(make("span", "Choose signs below, or paste them.", "soft")); $("back").disabled = $("clear").disabled = !signs.length;
+}
+function add(list) { if (!here() || photoLine(here())) { if (!work) { newText([newLine({ signs: [...list] })]).then(() => signsChanged(here())); return; } go(addLine(newLine())); } signs.splice(place, 0, ...list); place += list.length; here().answer = null; P = null; drawLine(); signsChanged(here()); }
+
+// ---------------- right side: the whole text
+const toCheck = l => !l.result || l.result.source !== "model" && !l.edited ? 0 : l.result.cards.filter(c => c.level !== "good").length;
+function openPanel(kind, i) { P = { kind, i: i || 0 }; const a = document.activeElement; if (a && a.closest("#text")) a.blur(); held = false; drawAll(); const s = $("stagebox"), e = $("pover").querySelector(".hot"); if (!s.hidden && e && s.scrollHeight > s.clientHeight + 4) { const r = e.getBoundingClientRect(), q = s.getBoundingClientRect(); if (r.top < q.top + 30 || r.bottom > q.bottom - 10) s.scrollTop += r.top - q.top - s.clientHeight / 3; } if (!s.hidden && e && s.scrollWidth > s.clientWidth + 4) { const r = e.getBoundingClientRect(), q = s.getBoundingClientRect(); if (r.left < q.left + 10 || r.right > q.right - 10) s.scrollLeft += r.left - q.left - s.clientWidth / 3; } }
+function drawText() {
+  const a = document.activeElement; if (a && a.closest && a.closest("#text") && /^(INPUT|TEXTAREA)$/.test(a.tagName) && a.value !== a.defaultValue) { held = true; return; }
+  held = false; const box = $("text"), done = work.lines.filter(l => l.result).length, top = make("div", undefined, "row"), copy = make("button", "Copy text", "link push"); top.append(make("h2", "Whole text"), make("span", work.lines.length ? done + " of " + work.lines.length + (work.lines.length === 1 ? " line read" : " lines read") : "", "soft"), copy); copy.hidden = !done;
+  copy.onclick = async () => { const t = work.lines.map((l, i) => l.result ? (i + 1) + ". " + l.result.english + "\n   " + l.result.cards.map(c => c.text).join(" ") : (i + 1) + ". (not read)").join("\n"); try { await navigator.clipboard.writeText(t); copy.textContent = "Copied"; } catch (e) { copy.textContent = "The browser did not allow copying"; } };
+  const open = [...box.querySelectorAll(".panel details[open]")].map(d => d.dataset.k), same = box.dataset.panel === JSON.stringify([work.id, at, P]); box.dataset.panel = JSON.stringify([work.id, at, P]);
+  box.replaceChildren(top, ...work.lines.map(drawOne)); if (!work.lines.length) { const d = make("div", undefined, "tline"); d.append(make("p", "The translation of every line will appear here.", "soft")); box.append(d); } if (same) open.forEach(k => { const d = k && box.querySelector('.panel details[data-k="' + k + '"]'); if (d) d.open = true; });
+}
+function drawOne(l, i) {
+  const on = i === at, n = now(l), r = l.result, d = make("div", undefined, "tline" + (on ? " on" : "")), h = make("div", undefined, "thead"), b = make("button", r ? r.english || "No English." : n.say || (signsOf(l).length ? "Not read yet" : photoLine(l) ? "No signs yet" : "Type the signs of this line"), "open"); if (/…$/.test(n.say) && !r) b.classList.add("busy"); if (!r) b.classList.add("soft");
+  b.setAttribute("aria-expanded", on); b.onclick = () => go(i, whole); h.append(make("span", i + 1, "dot"), b); if (!on && toCheck(l)) h.append(make("span", toCheck(l) + " to check", "left")); d.append(h); if (!on) return d;
+  const src = make("div", undefined, "src"); d.append(src); if (!r) { if (P && P.kind === "sign") d.append(drawPanel(l)); return d; }
+  const known = r.source.startsWith("scholar"), fix = make("button", "Correct it", "link"); fix.onclick = () => openPanel("english"); src.append(make("span", known ? "Translated by a " + r.source : r.source === "you" ? (l.edited ? "Draft by the model, from your reading" : "Your correction") : "Draft by the model, may be wrong"), fix); if (n.say) src.append(make("span", n.say, /…$/.test(n.say) ? "busy" : ""));
+  if (l.stale) { const s = make("button", "Read the changed signs", "link"); s.onclick = () => readLine(l); src.append(make("span", "You changed a sign. Reading again replaces the words you chose."), s); }
+  const line = make("div", undefined, "wline"); r.cards.forEach((c, k) => { const w = make("button", undefined, "w"), s = row(r.signs.slice(c.from_sign, c.to_sign)); s.querySelectorAll("[data-code]").forEach(x => delete x.dataset.code); w.append(s, make("b", c.text || "–"), make("small", nameAt(k) && !c.meanings.length ? kindOf(nameAt(k)) : brief(c))); if (c.yours) w.append(make("small", "Your reading", "flag yours")); else if (c.guess) w.append(make("small", "Has a guessed sign", "flag check")); else if (c.level !== "good") w.append(make("small", NAME[c.level], "flag " + c.level)); w.setAttribute("aria-pressed", !!P && (P.kind === "word" ? P.i === k : P.kind === "sign" && wordOf(P.i) === k)); w.onclick = () => openPanel("word", k); line.append(w); }); d.append(line);
+  const facts = make("div", undefined, "facts"), fact = (kind, name, value) => { const f = make("button"); f.append(make("span", name + " "), make("b", value)); f.setAttribute("aria-pressed", !!P && P.kind === kind); f.onclick = () => openPanel(kind); facts.append(f); }, who = [...new Map((r.names || []).map(x => [x.who, x])).values()], top = r.period ? Math.max(...r.period.chance) : 0;
+  if (l.answer) fact("answer", "Scholar’s answer", ""); if (r.gaps.length) fact("gap", "Damaged signs", r.gaps.length); if (who.length) fact("names", "Names", who.length); if (r.period) fact("period", "Period", top > .9 ? TIMES[r.period.chance.indexOf(top)][0] + " Kingdom".slice(0, r.period.chance.indexOf(top) < 3 ? 8 : 0) : "a hint"); if (r.parallels.length) fact("near", "Similar texts", r.parallels.length); if (facts.children.length) d.append(facts);
+  if (P) { const p = drawPanel(l); if (p) d.append(p); } return d;
+}
+const more = (k, title, fill) => { const d = make("details"), s = make("summary", title), b = make("div"); d.dataset.k = k; d.append(s, b); let did = false; d.ontoggle = () => { if (d.open && !did) { did = true; fill(b); } }; return d; };
+function drawPanel(l) {
+  const p = make("div", undefined, "panel"), r = l.result; if (P.kind === "sign") return signPanel(p, l); if (!r) return null;
+  if (P.kind === "word") return r.cards[P.i] ? wordPanel(p, l, r, r.cards[P.i], P.i) : null;
+  if (P.kind === "names") { p.append(make("h2", "Names in this line")); const seen = new Set(); r.names.filter(h => !seen.has(h.who) && seen.add(h.who)).forEach(h => { const q = make("p"); q.append(make("b", kindOf(h) + ": "), h.who + ". ", make("i", r.cards.slice(h.from, h.to).map(c => c.text).join(" "))); if (h.by === "signs") q.append(". The signs match this name, but the model read them differently."); p.append(q); }); }
+  else if (P.kind === "period") { const c = r.period.chance, top = Math.max(...c), t = TIMES[c.indexOf(top)]; p.append(make("h2", "When was it written?")); TIMES.forEach(([n, y], i) => { const d = make("div", undefined, "wide"), m = make("div", undefined, "meter"), b = make("i"); b.style.width = Math.max(1, 100 * c[i]) + "%"; b.style.background = "var(--act)"; m.append(b); d.append(make("span", n + ", " + y), make("b", Math.round(100 * c[i]) + "%")); p.append(d, m); }); p.append(make("p", top > .9 ? "Its spelling looks like the " + t[0] + " period. When it is this sure, it was right 81% of the time." : "Only a hint, from the spelling. When it is not above 90%, it was right less than half of the time.", "soft")); }
+  else if (P.kind === "near") { p.append(make("h2", "Similar texts")); const words = new Set(r.translit.split(" ")), mine = new Set(r.signs.slice(1).map((x, i) => r.signs[i] + " " + x)); r.parallels.forEach(k => { const on = new Set(); k.signs.forEach((x, i) => { if (mine.has(x + " " + k.signs[i + 1])) { on.add(i); on.add(i + 1); } }); p.append(sentence(k, (_, i) => on.has(i), words, [k.same === 1 ? "The same signs" : Math.floor(100 * k.same) + "% the same signs"])); }); }
+  else if (P.kind === "gap") { p.append(make("h2", "Damaged signs")); r.gaps.forEach(g => { const f = make("div", undefined, "five"); p.append(make("h3", "Sign " + (g.at + 1) + ": what it probably was"), f); g.choices.slice(0, 5).forEach((c, n) => f.append(signButton(c.sign, c.chance, n === 0, () => setSign(l, g.at, c.sign)))); }); p.append(make("p", "The right sign is first in 55% and in the first five in 71% of our tests.", "soft")); }
+  else if (P.kind === "answer" && l.answer) p.append(make("h2", "The scholar’s answer"), make("p", l.answer.english), make("p", l.answer.translit, "soft"));
+  else if (P.kind === "english") englishPanel(p, l, r); else return null; return p;
+}
+function wordPanel(p, l, r, c, i) {
+  const h = make("h2"), m = c.meanings[0], why = make("p"), n = nameAt(i); h.append(make("i", c.text || "–"), n && !c.meanings.length ? n.who : m ? meaning(m) : kb.gloss[c.text] || "no meaning found"); h.style.fontWeight = 400; p.append(h); const say1 = t => why.append(t + " ");
+  if (!c.yours && !c.scholar && c.wrong != null) { const d = make("div", undefined, "wide"), b = make("div", undefined, "meter"), f = make("i"); d.append(make("span", "Chance that this reading is wrong"), make("b", risk(c))); f.style.width = Math.max(1, 100 * c.wrong) + "%"; f.style.background = "var(--" + c.level + ")"; b.append(f); p.append(d, b); }
+  if (c.yours) say1("You chose this reading yourself."); if (c.scholar) say1("Scholars read this whole sentence, and this word is theirs."); if (c.guess) say1("One of its signs is damaged, and the app put in its best guess."); if (n) say1(kindOf(n) + ": " + n.who + "."); if (c.softer) say1("The detector alone says probably wrong. We show “Check this”, because it is a known royal name.");
+  if (c.seen) say1("Scholars read exactly these signs this way in " + c.seen.toLocaleString("en") + " of " + c.of.toLocaleString("en") + (c.of === 1 ? " place." : " places.")); else if (c.of) say1("Our texts have these signs " + c.of + (c.of === 1 ? " time" : " times") + ", but never read this way."); else say1(c.known ? "The word is known, but never written with exactly these signs in our texts." : "Our texts do not know this word. It may be a name, or a mistake."); p.append(why);
+  const o = make("div", undefined, "opts"), own = make("input"), use = make("button", "Use"); c.other.forEach(x => { const b = make("button"); b.append(make("i", x.text), " ", make("span", x.meanings.length ? short(x.meanings[0].text) : x.why, "soft")); b.title = x.why; b.onclick = () => choose(l, i, x.text); o.append(b); }); own.placeholder = "type your own"; own.setAttribute("aria-label", "Your own reading"); use.onclick = () => { const t = own.value.trim(); if (t) choose(l, i, t); }; own.onkeydown = e => { if (e.key === "Enter") use.click(); }; o.append(own, use); p.append(make("h3", "Change it to"), o);
+  if (c.meanings.length > 1) p.append(more("m", "All dictionary meanings", b => { const u = make("ul"); c.meanings.forEach(x => u.append(make("li", meaning(x)))); b.append(u); })); if (c.text) p.append(more("x", "Where scholars found this word", b => examples(b, r.signs.slice(c.from_sign, c.to_sign), c.text)));
+  if (!c.yours && !c.scholar && c.wrong != null) p.append(more("t", "How far can I trust this?", b => b.append(make("p", "In our test, words marked “" + NAME[c.level].toLowerCase() + "” were right " + kb.trust[c.level] + "% of the time. " + (c.share >= .98 ? "The model had no real doubt here. " : "The model itself is " + Math.round(100 * c.share) + "% sure. ") + "This checks the reading, not the English.")))); return p;
+}
+const signButton = (code, chance, on, f) => { const b = make("button"); b.setAttribute("aria-pressed", on); b.append(picture(code), make("span", code === "?" ? "broken" : code)); b.querySelector(".sign").removeAttribute("data-code"); if (chance != null) b.append(make("small", chance < .01 ? "under 1%" : Math.round(100 * chance) + "%")); b.title = code === "?" ? "Broken or unreadable" : info(code).looks || ""; b.onclick = f; return b; };
+function setSign(l, k, code) { if (photoLine(l)) { const b = named(l)[k]; if (!b) return; b.code = code; b.mine = true; } else { l.signs[k] = code; l.answer = null; } openPanel("sign", k); signsChanged(l); }
+function signPanel(p, l) {
+  const k = P.i, b = photoLine(l) ? named(l)[k] : null, code = b ? b.code : l.signs[k]; if (!code) return null; const top = make("div", undefined, "signtop"), t = make("div"), a = info(code);
+  if (b) { const c = make("canvas"), q = b.box, m = .12 * Math.max(q[2] - q[0], q[3] - q[1]), w = q[2] - q[0] + 2 * m, h = q[3] - q[1] + 2 * m, z = Math.min(260 / w, 220 / h); c.width = w * z; c.height = h * z; c.getContext("2d").drawImage(img, q[0] - m, q[1] - m, w, h, 0, 0, c.width, c.height); c.setAttribute("role", "img"); c.setAttribute("aria-label", "The sign cut out of your photo"); top.append(c); } else { const s = picture(code); delete s.dataset.code; top.append(s); }
+  t.append(make("h2", "Sign " + (k + 1) + ": " + (code === "?" ? "broken" : (a.looks || groupOf(code) || code))), make("div", code === "?" ? "The app guesses what it was." : code + ". " + (a.text || ""), "soft")); t.firstChild.style.margin = 0; top.append(t); p.append(top);
+  if (b && b.top) { const f = make("div", undefined, "five"), list = b.top.slice(0, 5); if (code !== "?" && !list.some(x => x[0] === code)) f.append(signButton(code, null, true, () => {})); list.forEach(x => f.append(signButton(x[0], x[1], x[0] === code, () => setSign(l, k, x[0])))); p.append(make("h3", "Most likely signs"), f); }
+  const r = make("div", undefined, "row"), i = make("input"), keys = make("div", undefined, "keys"), bad = make("button", "Broken sign"), del = make("button", b ? "Delete box" : "Delete sign"); i.placeholder = "Another sign: bird, water or G17"; i.size = 28; i.setAttribute("aria-label", "Find another sign"); keys.hidden = true; del.style.color = "var(--doubt)"; bad.hidden = code === "?";
+  i.oninput = () => { const q = i.value.trim().toLowerCase(); keys.hidden = !q; if (!q) return; const all = [...usable.values()], words = parts(q); const found = [...new Set([...(words.length === 1 && !/\d/.test(q) ? describedAs(words[0]).list : []), ...all.filter(s => s.toLowerCase().startsWith(q)), ...all.filter(s => (info(s).looks || "").toLowerCase().includes(q)).sort(byUse)])].filter(s => s !== "?").slice(0, 60); keys.replaceChildren(...found.map(s => { const e = make("button"); e.append(picture(s), make("span", s)); e.firstChild.removeAttribute("data-code"); e.title = info(s).looks || s; e.setAttribute("aria-label", s); e.onclick = () => setSign(l, k, s); return e; })); if (!found.length) keys.append(make("p", "No sign found.", "soft")); };
+  bad.onclick = () => setSign(l, k, "?"); del.onclick = () => { if (b) return pdrop(b); signs.splice(k, 1); if (place > k) place--; P = null; l.answer = null; drawAll(); signsChanged(l); }; r.append(i, bad, del); r.style.marginTop = "12px"; p.append(r, keys); if (code !== "?") p.append(more("s", "More about this sign", d => { describe(d, code, true); d.querySelectorAll("[data-code]").forEach(x => delete x.dataset.code); })); return p;
+}
+function englishPanel(p, l, r) {
+  const a = make("textarea"), b = make("textarea"), s = make("button", "Save my version", "main"), t = make("button", "Translate this reading"), note = make("span", "", "soft"), x = make("label", "Reading", "soft"), y = make("label", "English", "soft"), d = make("div", undefined, "row"); a.rows = b.rows = 2; a.id = "edit"; b.id = "editen"; x.htmlFor = "edit"; y.htmlFor = "editen"; a.textContent = r.cards.map(c => c.text).filter(Boolean).join(" ") || r.translit; b.textContent = r.english; note.setAttribute("role", "status"); d.append(s, t, note); d.style.marginTop = "10px"; p.append(make("h2", "Correct this line"), y, b, x, a, d);
+  s.onclick = async () => { s.disabled = true; try { await ask("/save", { signs: signsOf(l), translit: a.value, english: b.value, model: r.model }); a.defaultValue = a.value; b.defaultValue = b.value; l.edited = false; await readLine(l); drawMine(); } catch (e) { note.textContent = e.message; s.disabled = false; } };
+  t.onclick = () => { const v = a.value; a.defaultValue = a.value; b.defaultValue = b.value; again(l, v); }; if (r.source !== "model" && r.draft) p.append(make("p", "Our model alone says: “" + r.draft + "”", "soft")); p.append(make("p", "Your version is shown from now on whenever the same signs come back.", "soft")); p.lastChild.style.margin = "10px 0 0";
+}
+async function choose(l, i, text) {
+  const r = l.result, c = r.cards[i], old = c.text, a = document.activeElement; if (a) a.blur(); try { const x = await ask("/word", { text, signs: r.signs.slice(c.from_sign, c.to_sign) });
+    c.other = [{ text: old, why: "before your change", meanings: c.meanings.slice(0, 1) }, ...c.other.filter(o => o.text !== text && o.text !== old)]; Object.assign(c, x, { text, level: "good", yours: true, scholar: false, guess: false }); l.edited = true; drawAll(); await again(l, r.cards.map(y => y.text).filter(Boolean).join(" ")); } catch (e) { now(l).say = e.message; drawText(); }
+}
+async function again(l, translit) {
+  const n = now(l), t = ++n.turn, r = l.result; n.say = "Translating…"; drawText(); try { const x = await ask("/english", { translit, signs: r.signs }); if (t !== n.turn) return; const old = r.cards; r.names = x.names; r.cards = x.cards.map(c => old.find(o => o.text === c.text && o.from_sign === c.from_sign && o.to_sign === c.to_sign) || Object.assign(c, { level: "good", yours: true, wrong: null })); r.translit = translit; r.english = x.english; r.source = "you"; l.edited = true; n.say = ""; if (P && P.kind === "word" && !r.cards[P.i]) firstPanel(); } catch (e) { n.say = e.message; } drawAll(); touch();
+}
+async function drawMine() {
+  const list = await ask("/corrections"); $("minebox").hidden = !list.length; $("minetitle").textContent = "Your corrections (" + list.length + ")";
+  $("mine").replaceChildren(...list.slice(0, 50).map(c => { const d = make("div", undefined, "known"), s = make("button", c.translit, "link"), x = make("button", "Remove", "link"), l = make("div", undefined, "row"); s.onclick = () => load(c.signs); x.onclick = async () => { await ask("/forget", { signs: c.signs }); drawMine(); }; l.append(s, make("span", c.english, "soft"), x); d.append(l); return d; }));
+}
+
+// ---------------- sign list
+function drawSigns() {
+  const q = $("search2").value.trim().toLowerCase(), all = kb.groups.flatMap(g => g.signs), named = q && !/\d/.test(q) ? parts(q).flatMap(p => describedAs(p).list).filter(x => x !== "?") : [], list = q ? [...new Set([...named, ...all.filter(s => s.toLowerCase().startsWith(q) || new RegExp("\\b" + q.replace(/[^a-z0-9 ]/g, "")).test(info(s).looks.toLowerCase())).sort((a, b) => info(b).n - info(a).n)])].slice(0, 200) : listOf($("group2").value);
+  $("keys2").replaceChildren(...list.map(s => { const b = make("button"); b.append(picture(s), make("span", s)); b.setAttribute("aria-label", s + " " + info(s).looks); b.setAttribute("aria-pressed", s === chosen); b.onclick = () => show(s); return b; })); if (!list.length) $("keys2").append(make("p", "No sign found.", "soft"));
+}
+function show(s) { chosen = s; [...$("keys2").children].forEach(b => b.setAttribute && b.setAttribute("aria-pressed", b.textContent.endsWith(s) && (b.getAttribute("aria-label") || "").startsWith(s + " "))); describe($("about"), s, false); const b = make("button", "Add to my line"); b.style.marginTop = "12px"; b.onclick = () => { add([s]); tab("work"); }; $("about").append(b); if (innerWidth <= 860) $("about").scrollIntoView({ block: "nearest" }); }
+
+// ---------------- test
+function compare(a, correct) {
+  const b = correct.split(" "), t = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0)), ok = a.map(() => false);
+  for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) t[i][j] = a[i] === b[j] ? t[i + 1][j + 1] + 1 : Math.max(t[i + 1][j], t[i][j + 1]);
+  for (let i = 0, j = 0; i < a.length && j < b.length;) if (a[i] === b[j]) { ok[i++] = true; j++; } else if (t[i + 1][j] >= t[i][j + 1]) i++; else j++; return { ok, all: b.length };
+}
+async function runTest(count) {
+  testing = true; $("test10").disabled = $("testall").disabled = true; $("teststop").hidden = false; $("testlist").replaceChildren(); $("testbox").hidden = true; const sum = { right: 0, all: 0, wrong: 0, warned: 0, n: 0 };
+  try { let list = await ask("/autotest"); for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; } list = list.slice(0, count || list.length);
+    for (const q of list) { if (!testing) break; $("testnow").textContent = "Sentence " + (sum.n + 1) + " of " + list.length + "…";
+      const r = await ask("/read", { signs: q.signs, test: true }), c = compare(r.cards.map(x => x.text), q.reading), good = c.ok.filter(Boolean).length, bad = r.cards.filter((x, i) => !c.ok[i]); sum.n++; sum.right += good; sum.all += c.all; sum.wrong += bad.length; sum.warned += bad.filter(x => x.level !== "good").length;
+      const d = make("div", undefined, "known"), pair = make("div", undefined, "pair"), our = make("span"), open = make("button", "Open", "link"), more = make("details"), pair2 = make("div", undefined, "pair"), s = make("summary", good + " of " + c.all + " words read right"); s.style.fontWeight = 400; s.className = "soft"; r.cards.forEach((x, i) => our.append(make("span", x.text, c.ok[i] ? "" : "bad"), " "));
+      pair.append(make("span", "Ours"), make("span", r.english), make("span", "Scholar"), make("span", q.english)); pair2.append(make("span", "Ours"), our, make("span", "Scholar"), make("span", q.reading)); open.onclick = () => load(q.signs, { english: q.english, translit: q.reading }); more.append(s, pair2, open); d.append(row(q.signs), pair, more); $("testlist").append(d);
+      $("testbox").hidden = false; $("testsum").textContent = sum.right + " of " + sum.all + " words read right (" + Math.round(100 * sum.right / sum.all) + "%)"; $("testsum2").textContent = sum.wrong ? "The app had marked " + sum.warned + " of its " + sum.wrong + " wrong words as “check this” or “probably wrong”." : ""; }
+    $("testnow").textContent = testing ? "Finished." : "Stopped."; } catch (e) { $("testnow").textContent = e.message; } testing = false; $("test10").disabled = $("testall").disabled = false; $("teststop").hidden = true;
+}
+// ---------------- drawing on the photo, and dragging signs
+(() => {
+  const st = $("pstage"), spotOf = e => { const r = $("pcan").getBoundingClientRect(), v = viewNow(), f = (x, n) => Math.max(0, Math.min(1, x / n)); return [v[0] + f(e.clientX - r.left, r.width) * (v[2] - v[0]), v[1] + f(e.clientY - r.top, r.height) * (v[3] - v[1])]; }; let d = null;
+  st.onpointerdown = e => { if (!img || e.button) return; const q = e.target.closest(".pbox"), p = spotOf(e); e.preventDefault(); if (document.activeElement) document.activeElement.blur(); st.setPointerCapture(e.pointerId); d = whole ? { p, line: q ? +q.dataset.line : -1 } : q ? { b: here().boxes[+q.dataset.i], el: q, p, old: [...here().boxes[+q.dataset.i].box], size: !!e.target.closest(".hand") } : { p }; if (!d.b) { d.n = make("div", undefined, "pnew"); d.n.hidden = true; $("pover").append(d.n); } };
+  st.onpointermove = e => { if (!d) return; const p = spotOf(e), v = viewNow(); d.far = d.far || Math.hypot((p[0] - d.p[0]) / (v[2] - v[0]), (p[1] - d.p[1]) / (v[3] - v[1])) > .008; if (!d.far) return;
+    if (d.n) { d.q = [Math.min(p[0], d.p[0]), Math.min(p[1], d.p[1]), Math.max(p[0], d.p[0]), Math.max(p[1], d.p[1])]; d.n.hidden = false; setBox(d.n, d.q, v); }
+    else { const x = p[0] - d.p[0], y = p[1] - d.p[1]; d.b.box = d.size ? [d.old[0], d.old[1], Math.max(d.old[0] + 6, d.old[2] + x), Math.max(d.old[1] + 6, d.old[3] + y)] : [d.old[0] + x, d.old[1] + y, d.old[2] + x, d.old[3] + y]; setBox(d.el, d.b.box, v); } };
+  st.onpointerup = () => { const x = d; d = null; if (!x) return; if (x.n) x.n.remove(); if (x.b) { if (x.far) pname(here(), x.b); else if (x.b.code) openPanel("sign", named(here()).indexOf(x.b)); return; }
+    if (!x.far || !x.q) { if (whole && x.line >= 0) go(x.line); return; } if (x.q[2] - x.q[0] < 9 || x.q[3] - x.q[1] < 9) return;
+    if (whole) { const l = newLine({ view: x.q.map(Math.round) }), i = addLine(l); go(i, true); findLine(l); } else { const b = { box: x.q, top: null, code: null }, l = here(); l.boxes.push(b); pname(l, b); } };
+  st.onpointercancel = () => { if (d && d.n) d.n.remove(); d = null; };
+  const line = $("porder"); let g = null;
+  const spot = e => { let best = null; [...line.children].forEach((c, k) => { const r = c.getBoundingClientRect(), far = Math.hypot(e.clientX - Math.max(r.left, Math.min(r.right, e.clientX)), 3 * (e.clientY - Math.max(r.top, Math.min(r.bottom, e.clientY)))); if (!best || far < best.far) best = { far, k, c, after: e.clientX > r.left + r.width / 2 }; }); return best; };
+  const wipe = () => line.querySelectorAll(".before, .after, .drag").forEach(c => c.classList.remove("before", "after", "drag"));
+  line.onpointerdown = e => { const c = e.target.closest("#porder button"); if (c && !e.button) g = { c, k: [...line.children].indexOf(c), x: e.clientX, y: e.clientY, far: false }; };
+  addEventListener("pointermove", e => { if (!g || !g.far && Math.hypot(e.clientX - g.x, e.clientY - g.y) < 7) return; g.far = true; $("tip").hidden = true; clearTimeout(tip.wait); wipe(); g.c.classList.add("drag"); const s = spot(e); if (s) s.c.classList.add(s.after ? "after" : "before"); });
+  addEventListener("pointerup", e => { const x = g; g = null; if (!x || !x.far) return; wipe(); const s = spot(e), l = here(), all = named(l), b = all[x.k]; if (!s || !b) return; let to = s.k + (s.after ? 1 : 0); if (to > x.k) to--; line.addEventListener("click", k => { k.stopPropagation(); k.preventDefault(); }, { capture: true, once: true }); setTimeout(() => pmove(b, to), 0); });
+  addEventListener("pointercancel", () => { g = null; wipe(); });
+  const step = n => { const b = named(here())[P.i]; if (b) pmove(b, P.i + n); }; $("pearly").onclick = () => step(-1); $("plate").onclick = () => step(1);
+  const auto = f => () => { const l = here(); f(l); l.order = null; if (P && P.kind === "sign") P = null; drawAll(); signsChanged(l); }; $("pflip").onclick = auto(l => { l.rtl = !l.rtl; }); $("players").onchange = auto(l => { l.layout = $("players").value; }); $("pauto").onclick = auto(() => {});
+  $("pplain").onclick = () => { plain = !plain; try { localStorage.setItem("plain", plain ? "1" : "0"); } catch (e) { /* not remembered */ } drawLeft(); }; $("pagain").onclick = () => { const l = here(); if (!l.boxes.some(b => b.mine) || confirm("Find the signs again? This replaces the signs you chose in this line.")) findLine(l); };
+  const swap = n => () => { const a = work.lines, i = at + n; [a[at], a[i]] = [a[i], a[at]]; at = i; touch(); drawAll(); }; $("lup").onclick = swap(-1); $("ldown").onclick = swap(1);
+  $("ldel").onclick = () => { if (!confirm("Delete line " + (at + 1) + " with its signs and translation?")) return; now(here()).turn++; work.lines.splice(at, 1); touch(); if (work.lines.length) go(Math.min(at, work.lines.length - 1), whole); else { at = 0; last = null; P = null; whole = work.kind === "photo"; if (whole) drawAll(); else go(addLine(newLine())); } };
+})();
+
+// ---------------- buttons
+function tab(name) { if (name === "work" && !work) name = "home"; document.querySelectorAll("nav button").forEach(b => { const on = b.dataset.tab === name; b.setAttribute("aria-selected", on); $("tab-" + b.dataset.tab).hidden = !on; }); $("tip").hidden = true; if (name === "signs" && !chosen) show("G17"); if (name === "home") (saveTimer ? store() : Promise.resolve()).then(drawHome); if (name === "work") drawAll(); }
+document.querySelectorAll("nav button").forEach(b => { b.onclick = () => tab(b.dataset.tab); }); $("wname").oninput = () => { work.name = $("wname").value.trim() || "No name"; touch(); };
+$("pfile").onchange = e => { const f = e.target.files[0]; pload(f); e.target.value = ""; }; document.addEventListener("dragover", e => e.preventDefault()); document.addEventListener("drop", e => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f && f.type.startsWith("image/")) pload(f); }); $("ntyped").onclick = () => newText();
+$("search").oninput = search; $("search").onkeydown = e => { if (e.key !== "Enter") return; const parts = $("search").value.trim().split(/[\s\-:*|]+/).filter(Boolean), codes = parts.map(t => t === "?" ? "?" : usable.get(t.toLowerCase()));
+  if (parts.length && codes.every(Boolean)) { add(codes); $("search").value = ""; search(); } else if ($("found").querySelector(".go")) $("found").querySelector(".go").click(); else if (parts.length > 1) say("Not on the keyboard: " + parts.filter((p, i) => !codes[i]).join(", ")); else { const f = $("found").querySelector("button") || $("keys").querySelector("button"); if (f) f.click(); } };
+$("group").onchange = () => { $("search").value = ""; $("found").replaceChildren(); drawKeys(); }; $("group2").onchange = () => { $("search2").value = ""; drawSigns(); }; $("search2").oninput = drawSigns;
+$("gap").onclick = () => add(["?"]); $("back").onclick = () => { if (place > 0) { signs.splice(--place, 1); here().answer = null; P = null; drawLine(); signsChanged(here()); } }; $("clear").onclick = () => { signs.length = 0; place = 0; here().answer = null; P = null; drawLine(); signsChanged(here()); };
+$("tests").onchange = e => { const t = kb.tests[e.target.value]; e.target.value = ""; if (t) load(t.signs, t); }; $("test10").onclick = () => runTest(10); $("testall").onclick = () => runTest(0); $("teststop").onclick = () => { testing = false; };
+document.addEventListener("focusout", () => { if (held) setTimeout(() => { if (held && work) drawText(); }, 150); });
+document.addEventListener("paste", e => { if (!e.target.closest("input, textarea") && pasted(e.clipboardData.getData("text"))) e.preventDefault(); });
+for (const e of ["mouseover", "focusin"]) document.addEventListener(e, tip); addEventListener("scroll", () => { $("tip").hidden = true; }); document.addEventListener("keydown", e => { if (e.key === "Escape") { $("tip").hidden = true; $("menu").open = false; } }); document.addEventListener("click", e => { if (!e.target.closest("#menu")) $("menu").open = false; });
+addEventListener("visibilitychange", () => { if (document.hidden && saveTimer) store(); }); addEventListener("beforeunload", e => { if (saveTimer) { store(); e.preventDefault(); } });
+(async () => { try {
+  ask("/version").then(v => { $("old").hidden = v.version === VERSION; }, () => { $("old").hidden = false; });
+  kb = await ask("/keyboard"); names = await ask("/names").catch(() => ({})); for (const g of kb.groups) { g.signs = g.signs.filter(s => kb.picture[s]); for (const s of g.signs) usable.set(s.toLowerCase(), s); } for (const [code, p] of Object.entries(kb.picture)) if (!codeOf.has(p) || usable.has(code.toLowerCase())) codeOf.set(p, code);
+  const options = () => [["common", "Most used signs"], ["sounds", "Alphabet"], ...kb.groups.map(g => [g.code, g.name + " (" + g.signs.length + ")"])].map(([v, t]) => { const o = make("option", t); o.value = v; return o; }); $("group").append(...options()); $("group2").append(...options());
+  kb.tests.forEach((t, i) => { const o = make("option", (i + 1) + ". " + t.level + ", " + t.words + " words"); o.value = i; $("tests").append(o); }); drawKeys(); drawSigns(); drawMine(); const id = location.hash.slice(1); if (!(/^\d+$/.test(id) && await openSaved(id))) tab("home");
+} catch (e) { $("old").hidden = false; $("old").textContent = "The page could not be loaded. " + e.message; } })();
+</script>
+</body>
+</html>

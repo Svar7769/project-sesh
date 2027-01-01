@@ -1,0 +1,12 @@
+# never in git: the trained models, and anything you made in the app
+models/
+data/
+app/my_work/
+app/checked_photos/
+app/corrections.json
+*.pt
+*.safetensors
+# made by Python and uv
+__pycache__/
+.venv/
+.env

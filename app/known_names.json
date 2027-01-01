@@ -1,0 +1,3488 @@
+{
+"names": {
+"nfrtjrjmrtnmwt": {
+"kind": "queen",
+"who": "Nefertari, beloved of Mut: chief wife of Ramesses II",
+"sure": true
+},
+"nfrtjrjmrtmwt": {
+"kind": "queen",
+"who": "Nefertari, beloved of Mut: chief wife of Ramesses II",
+"sure": true
+},
+"nfrtjrj": {
+"kind": "queen",
+"who": "Nefertari. Best known as the chief wife of Ramesses II, but other women had this name too",
+"sure": false
+},
+"jꜥḥmsnfrtjrj": {
+"kind": "queen",
+"who": "Ahmose-Nefertari, wife of Ahmose I and mother of Amenhotep I",
+"sure": true
+},
+"nfrtjjtj": {
+"kind": "queen",
+"who": "Nefertiti, chief wife of Akhenaten",
+"sure": true
+},
+"nfrnfrwjtnnfrtjjtj": {
+"kind": "queen",
+"who": "Nefertiti, chief wife of Akhenaten",
+"sure": true
+},
+"ꜥnḫsnpꜣjtn": {
+"kind": "queen",
+"who": "Ankhesenpaaten, daughter of Akhenaten and wife of Tutankhamun",
+"sure": true
+},
+"mrtjtn": {
+"kind": "queen",
+"who": "Meritaten, daughter of Akhenaten",
+"sure": true
+},
+"mktjtn": {
+"kind": "queen",
+"who": "Meketaten, daughter of Akhenaten",
+"sure": true
+},
+"ꜣstnfrt": {
+"kind": "queen",
+"who": "Isetnofret, a wife of Ramesses II, but other women had this name too",
+"sure": false
+},
+"snwsrt": {
+"kind": "king",
+"who": "Senusret, the name of three kings and of other men",
+"sure": false
+},
+"ḏḥwtms": {
+"kind": "king",
+"who": "Thutmose, the name of four kings and of many other men",
+"sure": false
+},
+"nbtꜣwjrꜥ": {
+"kind": "king",
+"who": "Nebtawyre (throne name of Mentuhotep IV)",
+"sure": true
+},
+"ḫprkꜣrꜥ": {
+"kind": "king",
+"who": "Kheperkare (throne name of Senwosret I, e.g.)",
+"sure": true
+},
+"ꜥnḫmswt": {
+"kind": "king",
+"who": "Horus-, Nebty- and Gold Horus name of Senwosret I",
+"sure": true
+},
+"ḫꜥjkꜣwrꜥ": {
+"kind": "king",
+"who": "Khakaure (throne name of Senwosret III)",
+"sure": true
+},
+"nbwkꜣwrꜥ": {
+"kind": "king",
+"who": "Nebkaure (throne name of Amenemhat II)",
+"sure": true
+},
+"jmnmḥꜣt": {
+"kind": "king",
+"who": "Amenemhat (personal name of several kings)",
+"sure": false
+},
+"ḫꜥjnfrrꜥ": {
+"kind": "king",
+"who": "throne name of Neferefre",
+"sure": true
+},
+"sḫmẖt": {
+"kind": "king",
+"who": "Sekhemkhet (Horus name of Djoser-Teti)",
+"sure": true
+},
+"nṯrjẖt": {
+"kind": "king",
+"who": "Horus name of Djoser",
+"sure": true
+},
+"mḏdw": {
+"kind": "king",
+"who": "Horus name of Khufu",
+"sure": false
+},
+"ḫwjfwj": {
+"kind": "king",
+"who": "Khufu",
+"sure": true
+},
+"ẖnmwḫwjfwj": {
+"kind": "king",
+"who": "Khufu",
+"sure": true
+},
+"sꜣḥwrꜥ": {
+"kind": "king",
+"who": "Sahure",
+"sure": true
+},
+"mnḫꜥw": {
+"kind": "king",
+"who": "Horus name of Menkauhor",
+"sure": true
+},
+"mnkꜣwḥrw": {
+"kind": "king",
+"who": "Menkauhor",
+"sure": true
+},
+"ḏdḫꜥw": {
+"kind": "king",
+"who": "Horus name of Djedkare Isesi",
+"sure": true
+},
+"ḏdkꜣrꜥ": {
+"kind": "king",
+"who": "Djedkare Isesi",
+"sure": true
+},
+"mrjrꜥ": {
+"kind": "king",
+"who": "Meryre (Pepi I)",
+"sure": false
+},
+"mrjtꜣwj": {
+"kind": "king",
+"who": "Horus name of Pepy I",
+"sure": true
+},
+"ppj": {
+"kind": "king",
+"who": "Pepy",
+"sure": true
+},
+"nfrkꜣrꜥ": {
+"kind": "king",
+"who": "Neferkare (throne and personal name of several kings)",
+"sure": true
+},
+"mꜣꜥḫrwrꜥ": {
+"kind": "king",
+"who": "Maakherure (throne name of Amenemhat IV)",
+"sure": true
+},
+"mꜣꜥtkꜣrꜥ": {
+"kind": "king",
+"who": "Maatkare (throne name of Hatshepsut)",
+"sure": true
+},
+"mnḫprkꜣrꜥ": {
+"kind": "king",
+"who": "Menkheperkare (throne name of Thutmose III)",
+"sure": true
+},
+"mnḫprrꜥ": {
+"kind": "king",
+"who": "Menkheperre (throne name of Thutmose III)",
+"sure": false
+},
+"ḥknmmꜣꜥt": {
+"kind": "king",
+"who": "Horus-and Two Ladies names of Amenemhat II",
+"sure": true
+},
+"ꜥnḫjbtꜣwj": {
+"kind": "king",
+"who": "Horus name of Sobekhotep IV",
+"sure": true
+},
+"jṯjwꜥttꜣwj": {
+"kind": "king",
+"who": "Two Ladies name of Amenemhat III",
+"sure": true
+},
+"ꜥꜣbꜣw": {
+"kind": "king",
+"who": "Horus name of Amenemhat III",
+"sure": true
+},
+"mnḫprwrꜥ": {
+"kind": "king",
+"who": "Menkheperure (throne name of Thutmose IV)",
+"sure": true
+},
+"sḥtpjbrꜥ": {
+"kind": "king",
+"who": "Sehetepibre (throne name of Amenemhat I, of other kings)",
+"sure": false
+},
+"sꜣnḫtw": {
+"kind": "king",
+"who": "Sanakht (Horus name of a Third-Dyn. king)",
+"sure": true
+},
+"stjbnbtj": {
+"kind": "king",
+"who": "Two Ladies name of Neuserre",
+"sure": true
+},
+"ḥrwnbwnṯrj": {
+"kind": "king",
+"who": "Gold Horus name of Neuserre",
+"sure": true
+},
+"stjbtꜣwj": {
+"kind": "king",
+"who": "Horus name of Neuserre",
+"sure": true
+},
+"sšmwtꜣwj": {
+"kind": "king",
+"who": "Horus name of Senwosret II",
+"sure": true
+},
+"wḥmmswt": {
+"kind": "king",
+"who": "Horus- and Two Ladies name of Amenemhat I",
+"sure": false
+},
+"nṯrjḫꜥw": {
+"kind": "king",
+"who": "Horus name of Pepy II",
+"sure": true
+},
+"wꜣḥꜥnḫ": {
+"kind": "king",
+"who": "Horus name of Intef III",
+"sure": true
+},
+"nfrfrꜥ": {
+"kind": "king",
+"who": "Neferefre (throne name)",
+"sure": true
+},
+"nbḥꜣptrꜥ": {
+"kind": "king",
+"who": "Nebhepetre (throne name of Mentuhotep II)",
+"sure": true
+},
+"sꜥnḫkꜣrꜥ": {
+"kind": "king",
+"who": "Seankhkare (throne name of Mentuhotep III)",
+"sure": true
+},
+"ḫꜥḥrnstf": {
+"kind": "king",
+"who": "Horus name of Kamose",
+"sure": true
+},
+"wḥmmnw": {
+"kind": "king",
+"who": "Two Ladies name of Kamose",
+"sure": true
+},
+"sḫrtꜣwj": {
+"kind": "king",
+"who": "Horus name of Intef I, of Amenemhat VI",
+"sure": true
+},
+"wꜣḏḫprrꜥ": {
+"kind": "king",
+"who": "Wadjkheperre (throne name of Kamose)",
+"sure": true
+},
+"kꜣmsw": {
+"kind": "king",
+"who": "Kamose (personal name of the last king of Dynasty XVII)",
+"sure": true
+},
+"ḫprḫprw": {
+"kind": "king",
+"who": "Horus name of Amenemhat IV",
+"sure": true
+},
+"sḫmnṯrw": {
+"kind": "king",
+"who": "Gold Horus name of Amemenhat IV",
+"sure": true
+},
+"sḥꜣbtꜣwj": {
+"kind": "king",
+"who": "Two Ladies name of Amenemhat IV",
+"sure": true
+},
+"ḏsrkꜣrꜥ": {
+"kind": "king",
+"who": "Djeserkare (throne name of Amenhotep I)",
+"sure": true
+},
+"ḥꜣtšpswt": {
+"kind": "king",
+"who": "Hatshepsut",
+"sure": true
+},
+"nṯrtḫꜥw": {
+"kind": "king",
+"who": "Gold Horus name of Hatshepsut",
+"sure": true
+},
+"kꜣnḫtḫꜥmwꜣst": {
+"kind": "king",
+"who": "Horus name of Thutmose III, Ramesses IX, etc.",
+"sure": true
+},
+"wꜣḥnswjt": {
+"kind": "king",
+"who": "a Two Ladies name of Thutmose III",
+"sure": true
+},
+"ḏḥwtmswnfrḫprw": {
+"kind": "king",
+"who": "Thutmose-Neferkheperu (Thutmose III)",
+"sure": true
+},
+"wꜣḥnswjtmjrꜥmpt": {
+"kind": "king",
+"who": "a Two Ladies name of Thutmose III",
+"sure": true
+},
+"ḏsrḫꜥwsḫmpḥtj": {
+"kind": "king",
+"who": "Gold Horus name of Thutmose III",
+"sure": true
+},
+"stẖjmrnptḥ": {
+"kind": "king",
+"who": "Sety-mer-en-Ptah (personal name of Sety I, II)",
+"sure": true
+},
+"wsrḫprwrꜥmrjjmn": {
+"kind": "king",
+"who": "Userkheperure-meryamun (a throne name of Seti II)",
+"sure": true
+},
+"sḫꜥnrꜥmrjmn": {
+"kind": "king",
+"who": "earlier of the throne names of Siptah",
+"sure": true
+},
+"kꜣnḫtmrjrꜥ": {
+"kind": "king",
+"who": "Horus name of Thutmose III, Seti I, etc.",
+"sure": true
+},
+"ꜥꜣšfjtmtꜣwnbw": {
+"kind": "king",
+"who": "Two Ladies name of Thutmose III",
+"sure": true
+},
+"ꜥꜣḫpšḥwpḏt": {
+"kind": "king",
+"who": "Gold Horus name of Thutmose III",
+"sure": true
+},
+"mnḫprrꜥstpnrꜥ": {
+"kind": "king",
+"who": "Menkheperre-chosen-of-Re (throne name of Thutmose III)",
+"sure": true
+},
+"ꜥꜣḫprwrꜥ": {
+"kind": "king",
+"who": "Aakheperure (throne name of Amenhotep II)",
+"sure": true
+},
+"jmnḥtpwnṯrḥqꜣjwnw": {
+"kind": "king",
+"who": "Amenhotep-netjer-heka-Iunu (Amenhotep II)",
+"sure": true
+},
+"nbmꜣꜥtrꜥ": {
+"kind": "king",
+"who": "Nebmaatre (throne name of several kings)",
+"sure": true
+},
+"jmnḥtpwḥqꜣwꜣst": {
+"kind": "king",
+"who": "Amenhotep-heka-Waset",
+"sure": true
+},
+"nbmꜣꜥtrꜥtjtimn": {
+"kind": "king",
+"who": "Nebmaatre, image of Amun (throne name of Amenhotep III)",
+"sure": true
+},
+"mrjẖt": {
+"kind": "king",
+"who": "Two Ladies name of Pepy I",
+"sure": true
+},
+"rꜥmssw": {
+"kind": "king",
+"who": "Ramesses (personal name of several kings)",
+"sure": true
+},
+"kꜣnḫtwꜣḏnswjt": {
+"kind": "king",
+"who": "Horus name of Ramesses I",
+"sure": true
+},
+"ḫꜥmnswtmjjtm": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses I",
+"sure": true
+},
+"smnmꜣꜥtḫttꜣwj": {
+"kind": "king",
+"who": "Gold Horus name of Ramesses I",
+"sure": true
+},
+"kꜣnḫtḫꜥmwꜣstsꜥnḫtꜣwj": {
+"kind": "king",
+"who": "Horus name of Seti I",
+"sure": true
+},
+"wḥmmswtsḫmḫpšdrpḏwt9": {
+"kind": "king",
+"who": "Two Ladies name of Seti I",
+"sure": true
+},
+"wḥmḫꜥwwsrpḏwtmtꜣwnbw": {
+"kind": "king",
+"who": "Gold Horus name of Seti I",
+"sure": true
+},
+"rꜥmsswmrjjmn": {
+"kind": "king",
+"who": "Ramesses-mery-Imen (personal name of Ramesses I and other kings)",
+"sure": true
+},
+"kꜣnḫtmrmꜣꜥt": {
+"kind": "king",
+"who": "Horus name of Thutmose III, Ramesses II, etc.",
+"sure": true
+},
+"mkkmtwꜥfḫꜣswt": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses II",
+"sure": true
+},
+"wsrrnpwtꜥꜣnḫtw": {
+"kind": "king",
+"who": "Gold Horus name of Ramesses II",
+"sure": true
+},
+"bꜣnrꜥmrjmn": {
+"kind": "king",
+"who": "Baenre-meryamun (throne name of Merenptah)",
+"sure": true
+},
+"mrnptḥḥtpḥrmꜣꜥt": {
+"kind": "king",
+"who": "Merenptah-hetep-her-Maat",
+"sure": true
+},
+"wsrḫꜥwrꜥmrjmn": {
+"kind": "king",
+"who": "Userkhaure-meryamun (a throne name of Sethnakht)",
+"sure": true
+},
+"kꜣnḫtwrpḥtj": {
+"kind": "king",
+"who": "Horus name of several kings",
+"sure": true
+},
+"twtḫꜥwmjtꜣṯnn": {
+"kind": "king",
+"who": "Two Ladies name of Sethnakht",
+"sure": true
+},
+"ḥwpḏt9ꜥnmnswjt": {
+"kind": "king",
+"who": "Gold-Horus name of Sethnakht",
+"sure": true
+},
+"stẖnḫtmrrjmnmrrꜥ": {
+"kind": "king",
+"who": "Sethnakht, beloved-of-Amun, beloved-of-Re",
+"sure": true
+},
+"kꜣnḫtꜥꜣnswjt": {
+"kind": "king",
+"who": "Horus name of Ramesses II, III",
+"sure": true
+},
+"wrḥꜣbwsdmjtꜣṯnn": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses III",
+"sure": true
+},
+"wsrrnpwtmjjtm": {
+"kind": "king",
+"who": "Gold Horus name of Ramesses III, V, and VII",
+"sure": true
+},
+"rꜥmsswḥqꜣjwnw": {
+"kind": "king",
+"who": "Ramesses, ruler of Heliopolis (personal name of Ramesses III)",
+"sure": true
+},
+"wsrmꜣꜥtrꜥmrjmn": {
+"kind": "king",
+"who": "Usermaatre-meryamun (throne name of Ramesses III, of Shoshenq IV)",
+"sure": true
+},
+"kꜣnḫtꜥnḫmmꜣꜥtnbḥꜣbwsdmjjtjfptḥtꜣṯnn": {
+"kind": "king",
+"who": "Horus name of Ramesses IV",
+"sure": true
+},
+"ḥqꜣmꜣꜥtrꜥstpnrꜥ": {
+"kind": "king",
+"who": "throne name of Ramesses IV",
+"sure": true
+},
+"mkkmtwꜥfpḏt9": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses IV",
+"sure": true
+},
+"wsrrnpwtwrnḫtw": {
+"kind": "king",
+"who": "Gold Horus name of Ramesses IV",
+"sure": true
+},
+"rꜥmsswḥqꜣmꜣꜥtmrjmn": {
+"kind": "king",
+"who": "Ramesses-heka-Maat-mer-Imen (personal name of Ramesses IV)",
+"sure": true
+},
+"nbmꜣꜥtrꜥmrjmn": {
+"kind": "king",
+"who": "Nebmaatre, beloved of Amun (throne name of Ramesses VI)",
+"sure": true
+},
+"rꜥmsswjmnḥrḫpšfnṯrḥqꜣjwnw": {
+"kind": "king",
+"who": "Ramesses-Imen-her-chepeschef-netjer-heka-Iunu (personal name of Ramesses VI)",
+"sure": true
+},
+"ꜥꜣwsrrꜥ": {
+"kind": "king",
+"who": "Aauserre (a throne name of Apophis)",
+"sure": true
+},
+"kꜣmswnḫt": {
+"kind": "king",
+"who": "Kamose, the strong (personal name of the last king of Dynasty XVII)",
+"sure": true
+},
+"wꜣḏḫprrꜥnḫt": {
+"kind": "king",
+"who": "Wadjkheperre the strong (throne name of Kamose)",
+"sure": true
+},
+"sḫꜥmꜣꜥt": {
+"kind": "king",
+"who": "Two Ladies name of Senwosret II",
+"sure": true
+},
+"ḥtpnṯrw": {
+"kind": "king",
+"who": "Gold Horus name of Senwosret II",
+"sure": true
+},
+"nḫtnbtpnfr": {
+"kind": "king",
+"who": "Horus name of Intef III",
+"sure": true
+},
+"nṯrjḫprw": {
+"kind": "king",
+"who": "Horus name of Senusret III",
+"sure": true
+},
+"ḫꜥjsḫmrꜥ": {
+"kind": "king",
+"who": "throne name of Neferhotep I",
+"sure": true
+},
+"sḫmrꜥwꜣḏḫꜥw": {
+"kind": "king",
+"who": "throne name of Sobekemsaf I",
+"sure": true
+},
+"nfrsꜣḥrw": {
+"kind": "king",
+"who": "throne name of Pepy I",
+"sure": true
+},
+"ꜥnḫḫꜥw": {
+"kind": "king",
+"who": "Horus name of Merenre I",
+"sure": true
+},
+"mrnrꜥ": {
+"kind": "king",
+"who": "Merenre",
+"sure": true
+},
+"wsrjbḫꜥjfrꜥ": {
+"kind": "king",
+"who": "Userib-Khafre",
+"sure": true
+},
+"ḫꜥjfrꜥ": {
+"kind": "king",
+"who": "Khafre",
+"sure": true
+},
+"ḏdfrꜥ": {
+"kind": "king",
+"who": "Djedefre",
+"sure": false
+},
+"mnkꜣwrꜥ": {
+"kind": "king",
+"who": "Menkaure",
+"sure": true
+},
+"sḥtptꜣwj": {
+"kind": "king",
+"who": "Horus name of Teti, of Apophis",
+"sure": true
+},
+"ttj": {
+"kind": "king",
+"who": "Teti",
+"sure": false
+},
+"nbḫprwrꜥ": {
+"kind": "king",
+"who": "Nebkheperure (throne name of Tutankhamun)",
+"sure": true
+},
+"twtꜥnḫjmn": {
+"kind": "king",
+"who": "Tutankhamun",
+"sure": true
+},
+"mnmꜣꜥtrꜥ": {
+"kind": "king",
+"who": "Menmaatre (throne name of Seti I)",
+"sure": true
+},
+"mnmꜣꜥtrꜥḥqꜣwꜣst": {
+"kind": "king",
+"who": "Menmaatre-ruler-of-Thebes (throne name of Seti I)",
+"sure": true
+},
+"ḫꜥmwꜣst": {
+"kind": "king",
+"who": "Horus name of Thutmose III",
+"sure": true
+},
+"bꜣnrꜥmrnṯrw": {
+"kind": "king",
+"who": "Baenre-merynetjeru (throne name of Merenptah, of Nepherites I)",
+"sure": true
+},
+"ḫꜥjḫprrꜥ": {
+"kind": "king",
+"who": "Khakheperre (throne name of Senwoset II)",
+"sure": true
+},
+"wsrtkꜣw": {
+"kind": "king",
+"who": "Horus name of Hatshepsut",
+"sure": true
+},
+"ꜥꜣḫprkꜣrꜥ": {
+"kind": "king",
+"who": "Aakheperkare (throne name of Thutmose I)",
+"sure": true
+},
+"nfrrnpwt": {
+"kind": "king",
+"who": "Gold-Horus name of Thutmose I",
+"sure": true
+},
+"nbtnfrwmwt": {
+"kind": "king",
+"who": "throne name of Nitokris I",
+"sure": true
+},
+"njtjqrt": {
+"kind": "king",
+"who": "Nitokris I (divine adoratrice)",
+"sure": true
+},
+"wꜣḥjbrꜥ": {
+"kind": "king",
+"who": "Wahibre (throne name of Psammetichus I)",
+"sure": false
+},
+"njtjqrtmrtmwt": {
+"kind": "king",
+"who": "Nitokris, beloved of Mut (Nitokris I, divine adoratrice)",
+"sure": true
+},
+"psmṯk": {
+"kind": "king",
+"who": "Psammetichus",
+"sure": true
+},
+"nbꜥ": {
+"kind": "king",
+"who": "Two Ladies name of Psammetichus I",
+"sure": false
+},
+"ꜥꜣjb": {
+"kind": "king",
+"who": "Horus name of Psammetichus I",
+"sure": false
+},
+"špnwpt": {
+"kind": "wife",
+"who": "Shepenupet, God's Wife of Amun (two women had this name)",
+"sure": true
+},
+"njtjqrtmrtnṯr": {
+"kind": "king",
+"who": "Nitokris, beloved of the god",
+"sure": true
+},
+"jssj": {
+"kind": "king",
+"who": "Djedkare-Isesy",
+"sure": false
+},
+"wsrḫprwrꜥstpnrꜥ": {
+"kind": "king",
+"who": "Userkheperure-setepenre (a throne name of Seti II)",
+"sure": true
+},
+"wsrmꜣꜥtrꜥ": {
+"kind": "king",
+"who": "Usermaatre (throne name of several kings)",
+"sure": true
+},
+"mrnptḥ": {
+"kind": "king",
+"who": "Merneptah",
+"sure": false
+},
+"jmnḥrḫpšf": {
+"kind": "king",
+"who": "Horus name of Ramesses V",
+"sure": false
+},
+"jtjjmn": {
+"kind": "king",
+"who": "Itiamun (abbrev. personal name of Ramesses VII)",
+"sure": true
+},
+"wsrḫꜥwrꜥstpnrꜥ": {
+"kind": "king",
+"who": "Userkhaure-setepenre (a throne name of Sethnakht)",
+"sure": true
+},
+"mnmꜣꜥtrꜥstpnptḥ": {
+"kind": "king",
+"who": "Menmaatre-chosen-of-Ptah (throne name of Ramesses XI)",
+"sure": true
+},
+"rꜥmsswḫꜥmwꜣstmrrjmnnṯrḥqꜣjwnw": {
+"kind": "king",
+"who": "Ramesses-chai-em-Waset-merer-Imen-netjer-heka-Iunu (personal name of Ramesses XI)",
+"sure": true
+},
+"mnpḥtjrꜥ": {
+"kind": "king",
+"who": "Menpehtyre (throne name of Ramesses I)",
+"sure": true
+},
+"ḥqꜣmꜣꜥtrꜥstpnjmn": {
+"kind": "king",
+"who": "throne name of Ramesses IV",
+"sure": true
+},
+"nbpḥtjrꜥ": {
+"kind": "king",
+"who": "Nebpehtyre (throne name of Ahmose)",
+"sure": true
+},
+"ḏḥwtmswḫꜥjḫꜥw": {
+"kind": "king",
+"who": "Thutmose-Khaikhau (Thutmose IV)",
+"sure": true
+},
+"sꜣsbk": {
+"kind": "king",
+"who": "Za-Sobek (fictive royal name)",
+"sure": false
+},
+"wsrmꜣꜥtrꜥstpnrꜥ": {
+"kind": "king",
+"who": "Usermaatre-setepenre (throne name of Ramesses II, Shoshenq III, Pami)",
+"sure": true
+},
+"mrjḥꜥpjsꜥnḫtꜣnbmkꜣfrꜥnb": {
+"kind": "king",
+"who": "Horus name of Siptah",
+"sure": true
+},
+"sꜥꜣjwnw": {
+"kind": "king",
+"who": "Two Ladies name of Siptah",
+"sure": true
+},
+"ꜥḫnrꜥstpnrꜥ": {
+"kind": "king",
+"who": "Akhenre-setepenre (throne name of Siptah)",
+"sure": true
+},
+"mrnptḥsꜣptḥ": {
+"kind": "king",
+"who": "Merneptah-Siptah",
+"sure": true
+},
+"wsrmꜣꜥtrꜥsḫprnrꜥ": {
+"kind": "king",
+"who": "Usermaatre-sekheperenre (thone name of Ramesses V)",
+"sure": true
+},
+"snfrw": {
+"kind": "king",
+"who": "Sneferu",
+"sure": false
+},
+"ꜣrtḫšsš": {
+"kind": "king",
+"who": "Artaxerxes",
+"sure": true
+},
+"ḫšjrš": {
+"kind": "king",
+"who": "Xerxes",
+"sure": true
+},
+"wnjs": {
+"kind": "king",
+"who": "Unas",
+"sure": true
+},
+"ḥrwsꜣjtjf": {
+"kind": "king",
+"who": "Harsiyotef",
+"sure": true
+},
+"njstsn": {
+"kind": "king",
+"who": "Nastasen",
+"sure": true
+},
+"kꜣnḫtmrpsḏtḫꜥmnpjt": {
+"kind": "king",
+"who": "Horus name of Nastasen",
+"sure": true
+},
+"jsprt": {
+"kind": "king",
+"who": "Aspelta",
+"sure": true
+},
+"nbwḫprrꜥsꜣrꜥjnjjtjf": {
+"kind": "king",
+"who": "throne and personal name of Intef V",
+"sure": true
+},
+"kꜣnḫtqꜣšwtj": {
+"kind": "king",
+"who": "Horus name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"wsrnsjtmjptswt": {
+"kind": "king",
+"who": "Two Ladies name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"wṯsḫꜥwmjwnwšmꜥw": {
+"kind": "king",
+"who": "Golden Horus name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"nfrḫprwrꜥ": {
+"kind": "king",
+"who": "throne name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"nfrrnpwtsꜥnḫjbw": {
+"kind": "king",
+"who": "Golden Horus name of Thutmose I",
+"sure": true
+},
+"jmnḥtpwḥqꜣjwnw": {
+"kind": "king",
+"who": "Amenhotep-heka-Iunu",
+"sure": true
+},
+"wsrjb": {
+"kind": "king",
+"who": "Horus name of Khafre",
+"sure": true
+},
+"špsskꜣf": {
+"kind": "king",
+"who": "Shepseskaf",
+"sure": true
+},
+"kꜣnḫtmrmꜣꜥtnbḥꜣbwsdmjjtjfptḥtꜣṯnn": {
+"kind": "king",
+"who": "Horus name of Ramesses II",
+"sure": true
+},
+"mkkmtwꜥfḫꜣswtrꜥmsnṯrwgrgtꜣwj": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses II",
+"sure": true
+},
+"mrjkꜣrꜥ": {
+"kind": "king",
+"who": "Merikare",
+"sure": true
+},
+"wsrmnbtj": {
+"kind": "king",
+"who": "Two Ladies name of Khafre",
+"sure": true
+},
+"wsrḫꜥrꜥstpnrꜥmrjjmn": {
+"kind": "king",
+"who": "Userkhaire-setepenre-meryamun (a throne name of Seth-nakhtes)",
+"sure": true
+},
+"ꜥꜣjbjtjnbqnnḫtmjsꜣꜣst": {
+"kind": "king",
+"who": "Golden Horus name of Ptolemy XII",
+"sure": true
+},
+"ḥwnwnfrbnjmrwtṯsnbtjtrḫjtḥnꜥkꜣfdwꜣnfẖnmwšpsjršspnf": {
+"kind": "king",
+"who": "Horus name of Ptolemy XII",
+"sure": true
+},
+"ptwlmjsꜥnḫḏtmrꜣst": {
+"kind": "king",
+"who": "Ptolemy, living forever, beloved of Isis (Ptolemy IV, XII)",
+"sure": true
+},
+"jwꜥwnpꜣnṯrntjnḥmstpnptḥjrmꜣꜥtrꜥsḫmꜥnḫnjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy XII",
+"sure": true
+},
+"kjsrsmrptḥꜣst": {
+"kind": "king",
+"who": "personal name of Augustus",
+"sure": true
+},
+"kjsrsꜥnḫḏt": {
+"kind": "king",
+"who": "personal name of Augustus",
+"sure": true
+},
+"kjsrsꜥnḫḏtmrptḥꜣst": {
+"kind": "king",
+"who": "personal name of Augustus",
+"sure": true
+},
+"kjsrsꜥnḫḏtmrꜣst": {
+"kind": "king",
+"who": "personal name of Augustus",
+"sure": true
+},
+"kjsrs": {
+"kind": "king",
+"who": "Caesar",
+"sure": true
+},
+"wrpḥtjnbḥꜣbwsdmjptḥṯnnjtjmjrꜥ": {
+"kind": "king",
+"who": "Golden Horus name of Ptolemy VIII",
+"sure": true
+},
+"ḥwnwḏsrmsḫꜥfḥnꜥḥp": {
+"kind": "king",
+"who": "Horus name of Ptolemy VIII",
+"sure": true
+},
+"ḥwnwnsḫꜥjsswjtjf": {
+"kind": "king",
+"who": "Horus name of Ptolemy IV",
+"sure": true
+},
+"ptwlmjsꜥnḫḏtmrptḥ": {
+"kind": "king",
+"who": "Ptolemy, living forever, beloved of Ptah",
+"sure": true
+},
+"jwꜥwnnṯrwjsnwjstpnrꜥsḫmꜥnḫnjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy III",
+"sure": true
+},
+"jwꜥwnṯrwjmnḫwjstpnptḥwsrkꜣrꜥsḫmꜥnḫjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy IV",
+"sure": true
+},
+"ḏsrḫprwrꜥstpnrꜥ": {
+"kind": "king",
+"who": "throne name of Horemheb",
+"sure": true
+},
+"ḏsrḫprwrꜥ": {
+"kind": "king",
+"who": "throne name of Horemheb (short form)",
+"sure": true
+},
+"wsrḫpšsꜥnḫtꜣwj": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses IX",
+"sure": true
+},
+"wsrrnpwtmjꜥnḏtjwrnsjtdrpdt9": {
+"kind": "king",
+"who": "Golden Horus name of Ramesses IX",
+"sure": true
+},
+"nfrkꜣrꜥstpnrꜥ": {
+"kind": "king",
+"who": "throne name of Ramesses IX",
+"sure": true
+},
+"rꜥmsswḫꜥmwꜣstmrrjmn": {
+"kind": "king",
+"who": "Ramesses-chai-em-Waset-merer-Imen (personal name of Ramesses IX)",
+"sure": true
+},
+"wrḫpšhdḥfnw": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses XI",
+"sure": true
+},
+"wrpḥtjsꜥnḫtꜣwjjtjhrḥrmꜣꜥtsḥtptꜣwj": {
+"kind": "king",
+"who": "Golden Horus name of Ramesses XI",
+"sure": true
+},
+"nṯrjmswt": {
+"kind": "king",
+"who": "Two Ladies name of Senusret III",
+"sure": true
+},
+"nbkꜣ": {
+"kind": "king",
+"who": "Neb-ka",
+"sure": false
+},
+"ptwlmjsꜥnḫḏtmrptḥꜣst": {
+"kind": "king",
+"who": "Ptolemy, living forever, beloved of Ptah and Isis (Ptolemy XII)",
+"sure": true
+},
+"jwꜥwnnṯrmnḫnṯrtmrtmwtsnḏtjstpnptḥjrmꜣꜥtrꜥsḫmꜥnḫnjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy IX",
+"sure": true
+},
+"šsptꜣmrjḥqꜣfmḥꜥꜥnbḥꜣbwsdmjptḥtꜣṯnnjtjnṯrwnsjtjtjsmnhpwmjḏḥwtꜥꜣꜥꜣ": {
+"kind": "king",
+"who": "gold name of Ptolemy IX",
+"sure": true
+},
+"sḫꜥjnswmwtfḥrnstjtjfjṯjwꜥtꜣwjmmꜣꜥḫrw": {
+"kind": "king",
+"who": "a Two Ladies name of Ptolemy IX",
+"sure": true
+},
+"ḏsrmsḫꜥwḥnꜥḥpꜥnḫnṯrjḫprwḥtrmsḫntnsꜣꜣst": {
+"kind": "king",
+"who": "a Horus name of Ptolemy IX",
+"sure": true
+},
+"wrpḥtjnbḥꜣbsdmjjtjfptḥtꜣṯnnjtjnṯrwjtjmjrꜥ": {
+"kind": "king",
+"who": "Golden Horus name of Ptolemy VI",
+"sure": true
+},
+"ṯnmẖtḥtrḥpꜥnḫḥrmsḫnt": {
+"kind": "king",
+"who": "Horus name of Ptolemy VI",
+"sure": true
+},
+"swḏꜣbꜣqsḥḏgswprwsmnhpwmjḏḥwtꜥꜣꜥꜣnbḥꜣbwsdmjptḥtꜣṯnnjtjmjrꜥ": {
+"kind": "king",
+"who": "Golden Horus name of Ptolemy IV",
+"sure": true
+},
+"wrpḥtjmnḫjbḫrnṯrwnbwnḏtjnḥnmmt": {
+"kind": "king",
+"who": "Golden Horus name of Ptolemy IV",
+"sure": true
+},
+"ḥwnwqnsḫꜥjnswjtjf": {
+"kind": "king",
+"who": "Horus name of Ptolemy IV",
+"sure": true
+},
+"jwꜥwnnṯrwjprwjḫprptḥstpnjmnjrmꜣꜥtrꜥ": {
+"kind": "king",
+"who": "throne name of Ptolemy VI",
+"sure": true
+},
+"ptwlmjs": {
+"kind": "king",
+"who": "Ptolemy",
+"sure": true
+},
+"ḥwnwḥkntwmꜥnḫfḥrnstjtjfmꜥrspwḏsrmsḫfḥnꜥḥpꜥnḫ": {
+"kind": "king",
+"who": "Horus name of Ptolemy VIII",
+"sure": true
+},
+"ḏrtꜥnḫjmntjtrꜥ": {
+"kind": "king",
+"who": "throne name of Arqamanis (Ergamenes II)",
+"sure": true
+},
+"jrqjmnꜥnḫḏtmrꜣst": {
+"kind": "king",
+"who": "Arqamani (Ergamenes II)",
+"sure": true
+},
+"qlwptrt": {
+"kind": "king",
+"who": "Cleopatra",
+"sure": true
+},
+"jwꜥwnnṯrwjprwjstpnptḥjrmꜣꜥtrꜥsḫmꜥnḫnjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy VIII",
+"sure": true
+},
+"tbrjs": {
+"kind": "king",
+"who": "Tiberius",
+"sure": true
+},
+"nmtjmsꜣf": {
+"kind": "king",
+"who": "Nemti-em-za-ef",
+"sure": true
+},
+"mnmꜣꜥtrꜥjwꜥnrꜥ": {
+"kind": "king",
+"who": "throne name of Seti I",
+"sure": true
+},
+"kꜣnḫtsꜥnḫtꜣwj": {
+"kind": "king",
+"who": "Horus name of Seti I",
+"sure": true
+},
+"bꜣwnṯr": {
+"kind": "king",
+"who": "personal name of Hetepsechemuis",
+"sure": true
+},
+"mnpḥtjrꜥtjtrꜥ": {
+"kind": "king",
+"who": "throne name of Ramesses I",
+"sure": true
+},
+"sḫmpḥtjdrpḏwt9": {
+"kind": "king",
+"who": "Two Ladies name of Seti I",
+"sure": true
+},
+"wsrpḏwtmtꜣwnbw": {
+"kind": "king",
+"who": "Golden Horus name of Seti I",
+"sure": true
+},
+"mnmꜣꜥtrꜥḥqꜣmꜣꜥt": {
+"kind": "king",
+"who": "throne name of Seti I",
+"sure": true
+},
+"mnmꜣꜥtrꜥtjtrꜥ": {
+"kind": "king",
+"who": "throne name of Seti I",
+"sure": true
+},
+"stẖjmrnjmn": {
+"kind": "king",
+"who": "personal name of Seti I",
+"sure": true
+},
+"mnmꜣꜥtrꜥḥqꜣjwnw": {
+"kind": "king",
+"who": "throne name of Seti I",
+"sure": true
+},
+"sqnnrꜥ": {
+"kind": "king",
+"who": "Seqenenre",
+"sure": true
+},
+"twtꜥnḫjmnḥqꜣjwnwšmꜥw": {
+"kind": "king",
+"who": "personal name of Tutankhamun",
+"sure": true
+},
+"nfrḫprwrꜥwꜥnrꜥ": {
+"kind": "king",
+"who": "throne name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"ꜣḫnjtn": {
+"kind": "king",
+"who": "Akhenaten",
+"sure": true
+},
+"jmnḥtpwnṯrḥqꜣwꜣst": {
+"kind": "king",
+"who": "Amenhotep-netjer-heqa-Waset",
+"sure": true
+},
+"jmnḥtpwnṯrḥqꜣwꜣstꜥꜣmꜥḥꜥwf": {
+"kind": "king",
+"who": "personal name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"jwꜥwnnṯrwjmrwjjtjstpnptḥwsrkꜣrꜥsḫmꜥnḫnjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy V",
+"sure": true
+},
+"jwꜥwnnṯrwjprwjstpnptḥḫprjjrmꜣꜥtjmnrꜥ": {
+"kind": "king",
+"who": "throne name of Ptolemy VI",
+"sure": true
+},
+"jwꜥwnnṯrmnḫnṯrtmnḫtsꜣtrꜥstpnptḥjrmꜣꜥtrꜥsnnꜥnḫnjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy X",
+"sure": true
+},
+"mrnṯrmnḫnṯrtmnḫtsꜣtrꜥstpnptḥjrmꜣꜥtrꜥsnnꜥnḫnjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy X",
+"sure": true
+},
+"ptwlmjsḏdnfꜣlksntrsꜥnḫḏtmrptḥ": {
+"kind": "king",
+"who": "Ptolemy, den man Alexannennt, living forever, beloved of Ptah",
+"sure": true
+},
+"ssjsw": {
+"kind": "king",
+"who": "personal name of Ramesses II",
+"sure": true
+},
+"ssjswmrjmn": {
+"kind": "king",
+"who": "personal name of Ramesses II",
+"sure": true
+},
+"kꜣnḫtꜥnḫmmꜣꜥt": {
+"kind": "king",
+"who": "Horus name of Ramesses IV",
+"sure": true
+},
+"wrḥꜣbwsdꜥꜣnḫtw": {
+"kind": "king",
+"who": "Two Ladies name of Ramesses IV",
+"sure": true
+},
+"wsrrnpwtmtꜣwnbw": {
+"kind": "king",
+"who": "Golden Horus name of Ramesses IV",
+"sure": true
+},
+"wsrmꜣꜥtrꜥstpnjmn": {
+"kind": "king",
+"who": "throne name of Ramesses IV",
+"sure": true
+},
+"kꜣnḫtḥꜥmmꜣꜥt": {
+"kind": "king",
+"who": "Horus name of Merenptah",
+"sure": true
+},
+"smꜣtꜣwj": {
+"kind": "king",
+"who": "Horus name of Inys",
+"sure": false
+},
+"msḥmww": {
+"kind": "king",
+"who": "Two Ladies name of Inys",
+"sure": true
+},
+"sꜥšꜣqnw": {
+"kind": "king",
+"who": "Golden Horus name of Inys",
+"sure": true
+},
+"wrnswjtmꜣḫtjtn": {
+"kind": "king",
+"who": "Two Ladies name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"wṯsrnnjtn": {
+"kind": "king",
+"who": "Golden Horus name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"kꜣnḫtmrjjtn": {
+"kind": "king",
+"who": "Horus name of Amenhotep IV (Akhenaten)",
+"sure": true
+},
+"wsrmꜣꜥtrꜥstpnrꜥmrjmn": {
+"kind": "king",
+"who": "throne name of Ramesses VII",
+"sure": true
+},
+"rꜥmsswjtjjmnnṯrḥqꜣjwnw": {
+"kind": "king",
+"who": "Ramesses-iti-Imen-netjer-heka-Iunu",
+"sure": true
+},
+"bꜣnrꜥ": {
+"kind": "king",
+"who": "throne name of Merenptah",
+"sure": false
+},
+"mrjjmn": {
+"kind": "king",
+"who": "throne name of Merenptah",
+"sure": true
+},
+"ḥqꜣmꜣꜥtrꜥ": {
+"kind": "king",
+"who": "throne name of Ramesses IV",
+"sure": true
+},
+"rꜥmsswḥqꜣmꜣꜥt": {
+"kind": "king",
+"who": "Ramesses-heka-Maat",
+"sure": true
+},
+"rꜥmsswmꜣꜥtj": {
+"kind": "king",
+"who": "Ramesses-maati",
+"sure": true
+},
+"rꜥmsswjmnḥrḫpšfmrjmn": {
+"kind": "king",
+"who": "Ramesses-Imen-her-chepeschef-mer-Imen",
+"sure": true
+},
+"rꜥmsswjmnḥrḫpšf": {
+"kind": "king",
+"who": "Ramesses-Imen-her-chepeschef",
+"sure": true
+},
+"mꜣꜥḫrwmnbtꜣwj": {
+"kind": "king",
+"who": "Golden Horus name of Amenemhat II",
+"sure": true
+},
+"qꜣšwtj": {
+"kind": "king",
+"who": "Golden Horus name of Mentuhotep II",
+"sure": false
+},
+"njmꜣꜥtntrꜥ": {
+"kind": "king",
+"who": "throne name of Chendjers",
+"sure": true
+},
+"twtꜥnḫjtn": {
+"kind": "king",
+"who": "Tut-anch-Aton",
+"sure": true
+},
+"kꜣnḫttwtmswt": {
+"kind": "king",
+"who": "Horus name of Tutankhamun",
+"sure": true
+},
+"nfrhpwsgrḥtꜣwj": {
+"kind": "king",
+"who": "Two Ladies name of Tutankhamun",
+"sure": true
+},
+"wṯsḫꜥwsḥtpnṯrw": {
+"kind": "king",
+"who": "Golden Horus name of Tutankhamun",
+"sure": true
+},
+"ḥrwmḥꜣbmrnjmn": {
+"kind": "king",
+"who": "Horemheb-mer-en-Amun",
+"sure": true
+},
+"sꜣrꜥjnjjtjfꜥꜣ": {
+"kind": "king",
+"who": "Za-Re-Intef-aa",
+"sure": true
+},
+"nḫtnbf": {
+"kind": "king",
+"who": "Nektanebis",
+"sure": true
+},
+"nḫtḥrwḥbjtmrjnḥrt": {
+"kind": "king",
+"who": "Nectanebo-mer-Onuris",
+"sure": true
+},
+"drjwš": {
+"kind": "king",
+"who": "Darius",
+"sure": true
+},
+"qꜣjkꜣrꜥ": {
+"kind": "king",
+"who": "throne name of Ibis",
+"sure": true
+},
+"kꜣnḫttwtḫꜥw": {
+"kind": "king",
+"who": "Horus name of Thutmose IV",
+"sure": true
+},
+"ḏdnswjtmjjtmw": {
+"kind": "king",
+"who": "Two Ladies name of Thutmose IV",
+"sure": true
+},
+"wsrḫpšdrpḏwt9": {
+"kind": "king",
+"who": "Golden Horus name of Thutmose IV",
+"sure": true
+},
+"ꜣlksntrs": {
+"kind": "king",
+"who": "AlexanGroße",
+"sure": true
+},
+"jnjjtjfꜥꜣ": {
+"kind": "king",
+"who": "Intef-aa",
+"sure": true
+},
+"sꜥnḫjbtꜣwj": {
+"kind": "king",
+"who": "Horus name of Mentuhotep II",
+"sure": true
+},
+"kꜣnḫtmrmꜣꜥtnbꜥnḫwḏꜣsnbḥꜣbwsdmjjtjfptḥtꜣṯnn": {
+"kind": "king",
+"who": "Horus name of Ramesses II",
+"sure": true
+},
+"wsrkꜣrꜥmrjmn": {
+"kind": "king",
+"who": "throne name of Ptolemy II",
+"sure": true
+},
+"qlwptrtḏdtwnstrwpjn": {
+"kind": "king",
+"who": "Cleopatra Tryphaina",
+"sure": true
+},
+"kjsrsntjḫw": {
+"kind": "king",
+"who": "Kaisaros Sebastos",
+"sure": true
+},
+"tbrjskrwtjs": {
+"kind": "king",
+"who": "Tiberius Claudius",
+"sure": true
+},
+"wꜣḏḫꜥw": {
+"kind": "king",
+"who": "Horus name of Dedumoses",
+"sure": true
+},
+"šdtꜣwj": {
+"kind": "king",
+"who": "Two Ladies name of Dedumoses",
+"sure": true
+},
+"jnḥtp": {
+"kind": "king",
+"who": "Golden Horus name of Dedumoses",
+"sure": true
+},
+"ḏdḥtprꜥ": {
+"kind": "king",
+"who": "throne name of Dedumoses",
+"sure": true
+},
+"ḏḏwms": {
+"kind": "king",
+"who": "Dedumose",
+"sure": true
+},
+"swꜣḏtꜣwj": {
+"kind": "king",
+"who": "Horus name of Senaaibs",
+"sure": true
+},
+"mnḫꜥwrꜥ": {
+"kind": "king",
+"who": "throne name of Senaaibs",
+"sure": true
+},
+"sḫmrꜥšdtꜣwj": {
+"kind": "king",
+"who": "throne name of Sobekemsafs II",
+"sure": true
+},
+"mnmrwt": {
+"kind": "king",
+"who": "Golden Horus name of Neferhoteps I",
+"sure": true
+},
+"wpmꜣꜥt": {
+"kind": "king",
+"who": "Two Ladies name of Neferhoteps I",
+"sure": true
+},
+"sḫmrꜥswsrtꜣwj": {
+"kind": "king",
+"who": "throne name of Sobekhoteps VIII",
+"sure": false
+},
+"swꜣḏnrꜥ": {
+"kind": "king",
+"who": "throne name of Nebirieraus I",
+"sure": true
+},
+"nbjrjrꜣw": {
+"kind": "king",
+"who": "Nebirierau",
+"sure": true
+},
+"mrjḥtprꜥ": {
+"kind": "king",
+"who": "throne name of des Ini",
+"sure": true
+},
+"wsrrnpwt": {
+"kind": "king",
+"who": "Two Ladies name of Rahoteps",
+"sure": true
+},
+"sḫmrꜥwꜣḥḫꜥw": {
+"kind": "king",
+"who": "throne name of Rahoteps",
+"sure": true
+},
+"rꜥḥtp": {
+"kind": "king",
+"who": "Rahotep",
+"sure": true
+},
+"wsrbꜣw": {
+"kind": "king",
+"who": "Golden Horus name of Sobekhoteps IV",
+"sure": true
+},
+"sḫmrꜥḫwtꜣwj": {
+"kind": "king",
+"who": "throne name of Sobekhoteps II",
+"sure": true
+},
+"nṯrjḥḏt": {
+"kind": "king",
+"who": "Horus name of Mentuhotep II",
+"sure": true
+},
+"kꜣnḫtḫꜥmnpjt": {
+"kind": "king",
+"who": "Horus name of Piyes",
+"sure": true
+},
+"ḏsrḫꜥwsḫmpḥtjꜥnḫḥrnbnmꜣꜣfmjꜣḫtj": {
+"kind": "king",
+"who": "Golden Horus name of Piyes",
+"sure": true
+},
+"pꜣjfṯꜣwmꜥwjbꜣstjt": {
+"kind": "king",
+"who": "Peftjauemawibastet",
+"sure": true
+},
+"wsrkn": {
+"kind": "king",
+"who": "Osorkon IV",
+"sure": true
+},
+"sḫmḫprrꜥ": {
+"kind": "king",
+"who": "throne name of Osorkons I",
+"sure": true
+},
+"wḥmjbrꜥ": {
+"kind": "king",
+"who": "throne name of Nechos II",
+"sure": true
+},
+"pjmrjmn": {
+"kind": "king",
+"who": "personal name of Piyes",
+"sure": true
+},
+"ptwlmjsmrptḥmꜣꜥḫrw": {
+"kind": "king",
+"who": "Ptolemy, geliebt von Ptah, gerechtfertigt",
+"sure": true
+},
+"jrjtpꜥtwrtḥswtbrnjg": {
+"kind": "king",
+"who": "personal name of Berenikes III",
+"sure": true
+},
+"ptwlmjspꜣnṯrmrjtjf": {
+"kind": "king",
+"who": "Ptolemy Theos Philopator",
+"sure": true
+},
+"sjꜣjb": {
+"kind": "king",
+"who": "Horus name of Nechos II",
+"sure": true
+},
+"mrjnṯrw": {
+"kind": "king",
+"who": "Golden Horus name of Nechos II",
+"sure": true
+},
+"ꜥntnjns": {
+"kind": "king",
+"who": "Antoninus",
+"sure": true
+},
+"sḥꜣbrꜥ": {
+"kind": "king",
+"who": "Sehab-Re",
+"sure": true
+},
+"wꜣḥrnpwt": {
+"kind": "king",
+"who": "Golden Horus name of Amenhotep I",
+"sure": true
+},
+"wspsns": {
+"kind": "king",
+"who": "Vespasian",
+"sure": true
+},
+"trjns": {
+"kind": "king",
+"who": "Trajan",
+"sure": true
+},
+"tmtjns": {
+"kind": "king",
+"who": "Domitian",
+"sure": true
+},
+"krwtjs": {
+"kind": "king",
+"who": "Claudius",
+"sure": true
+},
+"nfrjbrꜥ": {
+"kind": "king",
+"who": "throne name of Psamtiks II",
+"sure": true
+},
+"phlpws": {
+"kind": "king",
+"who": "Philipp",
+"sure": true
+},
+"sbsts": {
+"kind": "king",
+"who": "Sebastos",
+"sure": true
+},
+"ḥꜥꜥjbrꜥ": {
+"kind": "king",
+"who": "throne name of Apries",
+"sure": true
+},
+"thrqꜣ": {
+"kind": "king",
+"who": "Taharqa",
+"sure": true
+},
+"ḫwjnfrtmrꜥ": {
+"kind": "king",
+"who": "throne name of Taharqas",
+"sure": true
+},
+"jrjmrjmn": {
+"kind": "king",
+"who": "Aryamani",
+"sure": true
+},
+"pꜣnḏmmrjmn": {
+"kind": "king",
+"who": "Pinodjem I",
+"sure": true
+},
+"qꜣḫꜥw": {
+"kind": "king",
+"who": "Horus name of Taharqas",
+"sure": true
+},
+"ḫwtꜣwj": {
+"kind": "king",
+"who": "Golden Horus name of Taharqas",
+"sure": true
+},
+"njswbꜣnbḏdt": {
+"kind": "king",
+"who": "Smendes",
+"sure": true
+},
+"sbꜣqtꜣwj": {
+"kind": "king",
+"who": "Horus name of Schabakos",
+"sure": true
+},
+"wꜣḏns": {
+"kind": "king",
+"who": "personal name of des Wenegnebti (Tlas)",
+"sure": true
+},
+"ḏsrmsḫꜥwḥnꜥḥpꜥnḫ": {
+"kind": "king",
+"who": "Horus name of Ptolemy XII",
+"sure": true
+},
+"wrpḥtjḫntjšnḥḥsmnhpwmjḏḥwtꜥꜣꜥꜣ": {
+"kind": "king",
+"who": "Two Ladies name of Ptolemy XII",
+"sure": true
+},
+"njmꜣꜥḫrwrꜥ": {
+"kind": "king",
+"who": "throne name of Amenemhat IV",
+"sure": true
+},
+"ẖnmjbrꜥ": {
+"kind": "king",
+"who": "throne name of Amasis",
+"sure": false
+},
+"jꜥḥmssꜣnjt": {
+"kind": "king",
+"who": "personal name of Amasis",
+"sure": true
+},
+"ḥwnwnḫtjṯmsḫm": {
+"kind": "king",
+"who": "Horusnname Domitians",
+"sure": true
+},
+"ḥrwsꜣꜣstmrnṯrwnbw": {
+"kind": "king",
+"who": "throne name of Domitians",
+"sure": true
+},
+"ꜣwtwkrtrkjsrs": {
+"kind": "king",
+"who": "Autokrator Caesar",
+"sure": true
+},
+"kjsrstmtjnssbsts": {
+"kind": "king",
+"who": "Caesar Domitian Sebastos",
+"sure": true
+},
+"tjtspꜣnṯr": {
+"kind": "king",
+"who": "Titus divus",
+"sure": true
+},
+"wspsnspꜣnṯr": {
+"kind": "king",
+"who": "Vespasian divus",
+"sure": true
+},
+"kjsrstmtjns": {
+"kind": "king",
+"who": "Caesar Domitian",
+"sure": true
+},
+"wrpḥtjjrꜣḫtnbḥꜣbwsdptḥtꜣṯnnjtjmjrꜥ": {
+"kind": "king",
+"who": "Golden Horus name of Domitians",
+"sure": true
+},
+"mrtꜣwjḥqꜣjdbw": {
+"kind": "king",
+"who": "Horus name of Domitians",
+"sure": true
+},
+"ḥknnṯrwrmṯwḥrf": {
+"kind": "king",
+"who": "Horus name of Domitians",
+"sure": true
+},
+"ꜣwtwkrtrkjsrstmtjnsmrꜣst": {
+"kind": "king",
+"who": "personal name of Domitians",
+"sure": true
+},
+"ḥwnwqn": {
+"kind": "king",
+"who": "Horus name of Domitians",
+"sure": true
+},
+"nfrjrkꜣrꜥ": {
+"kind": "king",
+"who": "Neferirkare (throne name of Neferirkare-Kakai)",
+"sure": true
+},
+"wsjr": {
+"kind": "god",
+"who": "Osiris, god of the dead",
+"sure": true
+},
+"jnp": {
+"kind": "god",
+"who": "Anubis, god of embalming and cemeteries",
+"sure": true
+},
+"ꜣst": {
+"kind": "god",
+"who": "Isis, wife of Osiris",
+"sure": true
+},
+"ḥrw": {
+"kind": "god",
+"who": "Horus, the falcon god",
+"sure": true
+},
+"stẖ": {
+"kind": "god",
+"who": "Seth, god of chaos and the desert",
+"sure": true
+},
+"stš": {
+"kind": "god",
+"who": "Seth, god of chaos and the desert",
+"sure": true
+},
+"nbtḥwt": {
+"kind": "god",
+"who": "Nephthys, sister of Isis",
+"sure": true
+},
+"rꜥ": {
+"kind": "god",
+"who": "Ra, the sun god",
+"sure": true
+},
+"jmn": {
+"kind": "god",
+"who": "Amun, chief god of Thebes",
+"sure": false
+},
+"jmnrꜥ": {
+"kind": "god",
+"who": "Amun-Ra, king of the gods",
+"sure": true
+},
+"ptḥ": {
+"kind": "god",
+"who": "Ptah, creator god of Memphis",
+"sure": true
+},
+"ḏḥwt": {
+"kind": "god",
+"who": "Thoth, god of writing and wisdom",
+"sure": true
+},
+"ḥwtḥrw": {
+"kind": "god",
+"who": "Hathor, goddess of love and joy",
+"sure": true
+},
+"ḥwtḥr": {
+"kind": "god",
+"who": "Hathor, goddess of love and joy",
+"sure": true
+},
+"ḫnsw": {
+"kind": "god",
+"who": "Khonsu, the moon god",
+"sure": false
+},
+"mnṯ": {
+"kind": "god",
+"who": "Montu, god of war",
+"sure": true
+},
+"sbk": {
+"kind": "god",
+"who": "Sobek, the crocodile god",
+"sure": true
+},
+"ẖnmw": {
+"kind": "god",
+"who": "Khnum, the ram god who shapes people",
+"sure": false
+},
+"mnw": {
+"kind": "god",
+"who": "Min, god of fertility",
+"sure": false
+},
+"nwt": {
+"kind": "god",
+"who": "Nut, the sky goddess",
+"sure": true
+},
+"gb": {
+"kind": "god",
+"who": "Geb, the earth god",
+"sure": true
+},
+"gbb": {
+"kind": "god",
+"who": "Geb, the earth god",
+"sure": true
+},
+"šw": {
+"kind": "god",
+"who": "Shu, god of the air",
+"sure": false
+},
+"tfnt": {
+"kind": "god",
+"who": "Tefnut, sister of Shu",
+"sure": true
+},
+"jtm": {
+"kind": "god",
+"who": "Atum, the first creator god",
+"sure": false
+},
+"jtmw": {
+"kind": "god",
+"who": "Atum, the first creator god",
+"sure": true
+},
+"jtn": {
+"kind": "god",
+"who": "Aten, the sun disc",
+"sure": false
+},
+"bꜣstt": {
+"kind": "god",
+"who": "Bastet, the cat goddess",
+"sure": true
+},
+"sḫmt": {
+"kind": "god",
+"who": "Sekhmet, the lioness goddess",
+"sure": false
+},
+"sšꜣt": {
+"kind": "god",
+"who": "Seshat, goddess of writing",
+"sure": true
+},
+"wpwꜣwt": {
+"kind": "god",
+"who": "Wepwawet, opener of the ways",
+"sure": true
+},
+"wpjwꜣwt": {
+"kind": "god",
+"who": "Wepwawet, opener of the ways",
+"sure": true
+},
+"ḫprj": {
+"kind": "god",
+"who": "Khepri, the morning sun",
+"sure": true
+},
+"ꜥꜣpp": {
+"kind": "god",
+"who": "Apophis, the serpent who fights the sun",
+"sure": true
+},
+"skr": {
+"kind": "god",
+"who": "Sokar, a god of the dead at Memphis",
+"sure": true
+},
+"nwn": {
+"kind": "god",
+"who": "Nun, the first water",
+"sure": false
+},
+"ḥꜥpj": {
+"kind": "god",
+"who": "Hapi, the Nile flood",
+"sure": false
+},
+"srqt": {
+"kind": "god",
+"who": "Serket, the scorpion goddess",
+"sure": true
+},
+"wꜣḏjt": {
+"kind": "god",
+"who": "Wadjet, the cobra goddess",
+"sure": true
+},
+"nḫbt": {
+"kind": "god",
+"who": "Nekhbet, the vulture goddess",
+"sure": false
+},
+"ḫntjjmntjw": {
+"kind": "god",
+"who": "Khentiamentiu, \"foremost of the Westerners\", a title of Osiris",
+"sure": true
+},
+"rꜥḥrwꜣḫtj": {
+"kind": "god",
+"who": "Ra-Horakhty, the sun god as a falcon",
+"sure": true
+},
+"rꜥḥrꜣḫtj": {
+"kind": "god",
+"who": "Ra-Horakhty, the sun god as a falcon",
+"sure": true
+},
+"ḥrwꜣḫtj": {
+"kind": "god",
+"who": "Horakhty, \"Horus of the horizon\"",
+"sure": true
+},
+"ꜥnqt": {
+"kind": "god",
+"who": "Anuket, goddess of the cataract",
+"sure": true
+},
+"nfrtm": {
+"kind": "god",
+"who": "Nefertem, god of the lotus",
+"sure": true
+},
+"jmstj": {
+"kind": "god",
+"who": "Imsety, a son of Horus",
+"sure": true
+},
+"dwꜣmwtf": {
+"kind": "god",
+"who": "Duamutef, a son of Horus",
+"sure": true
+},
+"qbḥsnwf": {
+"kind": "god",
+"who": "Qebehsenuef, a son of Horus",
+"sure": true
+},
+"psḏt": {
+"kind": "god",
+"who": "the Ennead, the group of nine gods",
+"sure": true
+},
+"ḥp": {
+"kind": "god",
+"who": "Apis",
+"sure": false
+},
+"ḥpj": {
+"kind": "god",
+"who": "Hapi (one of the four sons of Horus)",
+"sure": false
+},
+"ḥpwj": {
+"kind": "god",
+"who": "Hephep",
+"sure": false
+},
+"ḥmn": {
+"kind": "god",
+"who": "Hemen",
+"sure": false
+},
+"ḥḥw": {
+"kind": "god",
+"who": "Heh (one of the eight primeval gods of Hermopolis)",
+"sure": true
+},
+"ḥsꜣt": {
+"kind": "god",
+"who": "Hesat (cow goddess)",
+"sure": true
+},
+"ḥsmnw": {
+"kind": "god",
+"who": "\"purified one\" (sun god)",
+"sure": true
+},
+"ḥknwtt": {
+"kind": "god",
+"who": "Praiser (a serpent)",
+"sure": true
+},
+"ḥtmwt": {
+"kind": "god",
+"who": "Destroyer",
+"sure": true
+},
+"ḫꜣtjw": {
+"kind": "god",
+"who": "demons of deseases",
+"sure": true
+},
+"ḫmnjw": {
+"kind": "god",
+"who": "ogdoad (of Hermopolis)",
+"sure": true
+},
+"ḫntjẖtj": {
+"kind": "god",
+"who": "Khentekhtai",
+"sure": false
+},
+"ḫntjnjrtj": {
+"kind": "god",
+"who": "Khenti-irty",
+"sure": true
+},
+"ẖrtj": {
+"kind": "god",
+"who": "Kherti",
+"sure": false
+},
+"sꜣbšwt": {
+"kind": "god",
+"who": "many-colored of plumage (Horus of Edfu)",
+"sure": true
+},
+"spdw": {
+"kind": "god",
+"who": "Sopdu",
+"sure": true
+},
+"sfṯjw": {
+"kind": "god",
+"who": "butcher",
+"sure": true
+},
+"sm": {
+"kind": "god",
+"who": "Sem",
+"sure": false
+},
+"smsrw": {
+"kind": "god",
+"who": "Semseru (identified with Sopdu)",
+"sure": false
+},
+"sḫꜣtḥrw": {
+"kind": "god",
+"who": "Sekhat-Hor (a sacred cow)",
+"sure": true
+},
+"sḫnwr": {
+"kind": "god",
+"who": "Great-float-user",
+"sure": true
+},
+"sṯjt": {
+"kind": "god",
+"who": "Satet",
+"sure": false
+},
+"šmswḥrw": {
+"kind": "god",
+"who": "followers of Horus",
+"sure": true
+},
+"šsmw": {
+"kind": "god",
+"who": "Shesemu",
+"sure": true
+},
+"qbḥwt": {
+"kind": "god",
+"who": "Heavenly-serpent",
+"sure": true
+},
+"qrrtj": {
+"kind": "god",
+"who": "He-of-the-cavern",
+"sure": false
+},
+"tꜣṯnn": {
+"kind": "god",
+"who": "Tatenen",
+"sure": true
+},
+"tꜣjt": {
+"kind": "god",
+"who": "Tait",
+"sure": false
+},
+"dwꜣwr": {
+"kind": "god",
+"who": "Duawer",
+"sure": true
+},
+"ddwn": {
+"kind": "god",
+"who": "Dedwen",
+"sure": true
+},
+"ꜣhd": {
+"kind": "god",
+"who": "Exhausted-one",
+"sure": false
+},
+"ḏsrtp": {
+"kind": "god",
+"who": "He-with-upraised-head (a snake)",
+"sure": true
+},
+"jꜣtjw": {
+"kind": "god",
+"who": "Iatu (gods on standards)",
+"sure": false
+},
+"jꜣḥs": {
+"kind": "god",
+"who": "Iahes (a god of Upper Egypt)",
+"sure": true
+},
+"jꜣkbj": {
+"kind": "god",
+"who": "Mourner",
+"sure": false
+},
+"jwjsꜥꜣs": {
+"kind": "god",
+"who": "Iusaas (a Heliopolitan goddess)",
+"sure": true
+},
+"ꜣḫtjw": {
+"kind": "god",
+"who": "horizon-dwellers",
+"sure": false
+},
+"jmjḏrww": {
+"kind": "god",
+"who": "One within the borders",
+"sure": true
+},
+"jmjwhṯt": {
+"kind": "god",
+"who": "Those-in-a-state-of-exultation (baboons who \"praise\" the sun)",
+"sure": true
+},
+"jmnrn": {
+"kind": "god",
+"who": "Hidden-of-name",
+"sure": true
+},
+"jmnḥj": {
+"kind": "god",
+"who": "Butcher (a demon)",
+"sure": true
+},
+"jnḥrt": {
+"kind": "god",
+"who": "Onuris",
+"sure": true
+},
+"ꜣsb": {
+"kind": "god",
+"who": "Radiant-one",
+"sure": false
+},
+"ꜣsbt": {
+"kind": "god",
+"who": "Asbet (a serpent goddess)",
+"sure": true
+},
+"tbj": {
+"kind": "god",
+"who": "Tebi",
+"sure": false
+},
+"jḥmtj": {
+"kind": "god",
+"who": "Ihemti",
+"sure": true
+},
+"ꜣkr": {
+"kind": "god",
+"who": "Aker (the earth god)",
+"sure": true
+},
+"jḫtwtt": {
+"kind": "god",
+"who": "Ikhet-wetet (divine serpent)",
+"sure": true
+},
+"ꜣkrjw": {
+"kind": "god",
+"who": "Akeriu (serpents as earth gods)",
+"sure": true
+},
+"ꜣgbwwr": {
+"kind": "god",
+"who": "Great-flood",
+"sure": true
+},
+"jsrtjw": {
+"kind": "god",
+"who": "People-of-the-tamarisk",
+"sure": true
+},
+"jsds": {
+"kind": "god",
+"who": "Isdez",
+"sure": false
+},
+"jtjnṯr": {
+"kind": "god",
+"who": "God's-father (Osiris)",
+"sure": true
+},
+"ꜥftjw": {
+"kind": "god",
+"who": "Brewers",
+"sure": true
+},
+"ꜥnḏtj": {
+"kind": "god",
+"who": "Anedjti (god of Busiris)",
+"sure": false
+},
+"ptḥskr": {
+"kind": "god",
+"who": "Ptah-Sokar",
+"sure": true
+},
+"ptḥskrwsjr": {
+"kind": "god",
+"who": "Ptah-Sokar-Osiris",
+"sure": true
+},
+"jnḥrtšw": {
+"kind": "god",
+"who": "Onuris-Shu",
+"sure": true
+},
+"nggwr": {
+"kind": "god",
+"who": "Great-cackler",
+"sure": true
+},
+"sbkrꜥ": {
+"kind": "god",
+"who": "Sobek-Re",
+"sure": true
+},
+"mꜣjḥsꜣ": {
+"kind": "god",
+"who": "Mahes",
+"sure": false
+},
+"ḥrwjꜣbtj": {
+"kind": "god",
+"who": "Horus-of-the-east",
+"sure": true
+},
+"mnwḥrw": {
+"kind": "god",
+"who": "Min-Horus",
+"sure": true
+},
+"ḥrwwrrꜥ": {
+"kind": "god",
+"who": "Horwerre",
+"sure": false
+},
+"ꜥstrt": {
+"kind": "god",
+"who": "Astarte",
+"sure": true
+},
+"wbꜣwḫjḫ": {
+"kind": "god",
+"who": "Weba-wekhikh",
+"sure": true
+},
+"ḫntjṯnnt": {
+"kind": "god",
+"who": "Khenti-tjenenet",
+"sure": true
+},
+"ḏdšps": {
+"kind": "god",
+"who": "Djed-shepses",
+"sure": true
+},
+"wng": {
+"kind": "god",
+"who": "Weneg",
+"sure": true
+},
+"wngjt": {
+"kind": "god",
+"who": "Wenegyt",
+"sure": true
+},
+"wrnḫt": {
+"kind": "god",
+"who": "Great-of-might (a demon)",
+"sure": false
+},
+"wrskꜣt": {
+"kind": "god",
+"who": "Wer-sekat",
+"sure": true
+},
+"nww": {
+"kind": "god",
+"who": "Nun",
+"sure": false
+},
+"šptjb": {
+"kind": "god",
+"who": "with angry heart (enemies)",
+"sure": true
+},
+"wꜣsḥrt": {
+"kind": "god",
+"who": "Was-support-of-heaven (one of those who supports the heavenly cow)",
+"sure": true
+},
+"jmnḥꜥ": {
+"kind": "god",
+"who": "He-who-conceals-the-body",
+"sure": true
+},
+"ḫprr": {
+"kind": "god",
+"who": "Kheperer/Khepry",
+"sure": false
+},
+"dwꜣtj": {
+"kind": "god",
+"who": "one who belongs to the nether world",
+"sure": false
+},
+"bꜣjmn": {
+"kind": "god",
+"who": "Ba-who-conceals",
+"sure": true
+},
+"bꜣwjwnw": {
+"kind": "god",
+"who": "Bas-of-Heliopolis",
+"sure": true
+},
+"bꜣwnḫn": {
+"kind": "god",
+"who": "Bas-of-Hierakonpolis",
+"sure": true
+},
+"bꜣwḫmnw": {
+"kind": "god",
+"who": "Bas-of-Hermopolis",
+"sure": true
+},
+"ḥw": {
+"kind": "god",
+"who": "Hu (lit. Utterance)",
+"sure": false
+},
+"ḥrwdwꜣtj": {
+"kind": "god",
+"who": "Horus-of-the-nether-world",
+"sure": true
+},
+"wsjrḫntjjmntjw": {
+"kind": "god",
+"who": "Osiris-Khentiamentiu (Osiris-foremost-of-the-westerners)",
+"sure": true
+},
+"ꜥẖnjrt": {
+"kind": "god",
+"who": "Shut-eyed (serpent in the nether world)",
+"sure": true
+},
+"ḥrwjfj": {
+"kind": "god",
+"who": "His-two-faces",
+"sure": true
+},
+"wꜣmmtj": {
+"kind": "god",
+"who": "Wamemty (serpent of Apophis)",
+"sure": true
+},
+"wnwtj": {
+"kind": "god",
+"who": "He-who-belongs-to-the-hour",
+"sure": true
+},
+"kꜣjꜣḫw": {
+"kind": "god",
+"who": "shining bull",
+"sure": true
+},
+"wtt": {
+"kind": "god",
+"who": "Fetterer",
+"sure": false
+},
+"ꜥmꜥꜣ": {
+"kind": "god",
+"who": "He-who-knows-the-door",
+"sure": false
+},
+"ḏbꜥwtj": {
+"kind": "god",
+"who": "one of the seal",
+"sure": true
+},
+"ꜣwꜥ": {
+"kind": "god",
+"who": "He-with-outstretched-arm",
+"sure": true
+},
+"rꜥwsjr": {
+"kind": "god",
+"who": "Re-Osiris",
+"sure": true
+},
+"bꜣpf": {
+"kind": "god",
+"who": "That-ba",
+"sure": true
+},
+"wbꜣtꜣ": {
+"kind": "god",
+"who": "He-who-opens-the-earth",
+"sure": true
+},
+"ḥrwḥknw": {
+"kind": "god",
+"who": "Horus-who-praises",
+"sure": true
+},
+"kꜣmꜣꜥt": {
+"kind": "god",
+"who": "Bull-of-truth",
+"sure": true
+},
+"nfrtḫꜥw": {
+"kind": "god",
+"who": "Perfect-of-appearances",
+"sure": true
+},
+"jmntnfrt": {
+"kind": "god",
+"who": "Beautiful-west",
+"sure": true
+},
+"wsjrwnnnfr": {
+"kind": "god",
+"who": "Oriris-Wenennefer",
+"sure": true
+},
+"nbjḥr": {
+"kind": "god",
+"who": "Flame-face",
+"sure": true
+},
+"wsjrḫntjjmnt": {
+"kind": "god",
+"who": "Osiris-who-is-in-the-forefront-of-the-nether-world",
+"sure": true
+},
+"tjtrꜥ": {
+"kind": "god",
+"who": "image of Re",
+"sure": true
+},
+"wjꜣnrꜥ": {
+"kind": "god",
+"who": "Bark-of-Re",
+"sure": true
+},
+"wrḏw": {
+"kind": "god",
+"who": "Weary-one",
+"sure": false
+},
+"mdsḥr": {
+"kind": "god",
+"who": "Violent-of-face",
+"sure": true
+},
+"nbdwꜣt": {
+"kind": "god",
+"who": "lord of the nether world",
+"sure": true
+},
+"jrtjꜣḫw": {
+"kind": "god",
+"who": "She-who-creates-light",
+"sure": true
+},
+"wḥꜥtsḏb": {
+"kind": "god",
+"who": "She-who-unleashes-evil",
+"sure": true
+},
+"nbrḫjt": {
+"kind": "god",
+"who": "lord of humankind",
+"sure": true
+},
+"nbtj": {
+"kind": "god",
+"who": "He-who-belongs-to-the-basket",
+"sure": true
+},
+"ꜥnḫtḥr": {
+"kind": "god",
+"who": "Alive-in-respect-to-the-face",
+"sure": true
+},
+"nbtwꜣwꜣt": {
+"kind": "god",
+"who": "Mistress-of-fire",
+"sure": true
+},
+"jmnwr": {
+"kind": "god",
+"who": "Very-hidden-one",
+"sure": true
+},
+"nbtḏt": {
+"kind": "god",
+"who": "Mistress-of-eternity",
+"sure": true
+},
+"jmnwsjr": {
+"kind": "god",
+"who": "He-who-hides-Osiris",
+"sure": true
+},
+"wdnsḫmf": {
+"kind": "god",
+"who": "He-whose-power-is-strong",
+"sure": true
+},
+"bꜣt": {
+"kind": "god",
+"who": "Bat",
+"sure": false
+},
+"bꜣbꜣwj": {
+"kind": "god",
+"who": "Bebon (a demon)",
+"sure": true
+},
+"bꜣstjt": {
+"kind": "god",
+"who": "Bastet",
+"sure": true
+},
+"bꜣstj": {
+"kind": "god",
+"who": "Basti",
+"sure": true
+},
+"bꜥr": {
+"kind": "god",
+"who": "Baal",
+"sure": true
+},
+"ḥrjšf": {
+"kind": "god",
+"who": "Harsaphes",
+"sure": true
+},
+"mswḥrw": {
+"kind": "god",
+"who": "children of Horus",
+"sure": true
+},
+"ḥrwwr": {
+"kind": "god",
+"who": "Haroeris (Horus the elder)",
+"sure": false
+},
+"ḥwtkꜣwnbtrḏr": {
+"kind": "god",
+"who": "Mansion-of-kas, Mistress-of-all (one of the seven celestial cows)",
+"sure": true
+},
+"ꜣḫbjttsꜥḥtnṯr": {
+"kind": "god",
+"who": "She-of-Chemmis-who-envelops-the-god-in-bandages (one of the 7 heavenly cows)",
+"sure": true
+},
+"wrmrwtsdšrtšnj": {
+"kind": "god",
+"who": "She-the-love-of-whom-is-great, red-haired-one (heavenly cow)",
+"sure": true
+},
+"sdꜣwr": {
+"kind": "god",
+"who": "Great heron",
+"sure": true
+},
+"ḥrwnḏjtf": {
+"kind": "god",
+"who": "Harnedjyotef (the god)",
+"sure": true
+},
+"jḫssf": {
+"kind": "god",
+"who": "Ikhesesef",
+"sure": true
+},
+"bnw": {
+"kind": "god",
+"who": "Phoenix (benu-bird)",
+"sure": false
+},
+"bntj": {
+"kind": "god",
+"who": "Benti (baboon as a son of the sun god)",
+"sure": true
+},
+"bdšt": {
+"kind": "god",
+"who": "Weary-one",
+"sure": false
+},
+"pꜣrꜥ": {
+"kind": "god",
+"who": "sun god",
+"sure": true
+},
+"pꜣḫt": {
+"kind": "god",
+"who": "Pakhet",
+"sure": true
+},
+"jmnḥtpw": {
+"kind": "king",
+"who": "Amenhotep, the name of four kings and of many other men",
+"sure": false
+},
+"stḫ": {
+"kind": "god",
+"who": "Seth",
+"sure": true
+},
+"ḥḏḥtp": {
+"kind": "god",
+"who": "Hedj-hetep",
+"sure": true
+},
+"ḏsrttp": {
+"kind": "god",
+"who": "She-with-upraised-head (a snake)",
+"sure": true
+},
+"mꜣꜣḥꜣf": {
+"kind": "god",
+"who": "He-who-looks-backwards (heavenly ferryman)",
+"sure": true
+},
+"mꜣtjt": {
+"kind": "god",
+"who": "Matit (goddess of the 12th nome of Upper Egypt)",
+"sure": true
+},
+"mnqt": {
+"kind": "god",
+"who": "beer goddess",
+"sure": true
+},
+"mrwr": {
+"kind": "god",
+"who": "Mnevis",
+"sure": false
+},
+"mḥjtwrt": {
+"kind": "god",
+"who": "Great-flood (personification)",
+"sure": true
+},
+"msḫnt": {
+"kind": "god",
+"who": "Meskhenet (goddess associated with birth)",
+"sure": false
+},
+"mkꜣtj": {
+"kind": "god",
+"who": "He-upon-the-bier",
+"sure": true
+},
+"nbsgr": {
+"kind": "god",
+"who": "lord of silence (Osiris)",
+"sure": true
+},
+"npr": {
+"kind": "god",
+"who": "Neper (grain god)",
+"sure": false
+},
+"nmtjw": {
+"kind": "god",
+"who": "executioner",
+"sure": false
+},
+"ḥrwnḫnj": {
+"kind": "god",
+"who": "Horus-of-Nekhen (Hierakonpolis)",
+"sure": true
+},
+"bꜣnbḏdt": {
+"kind": "god",
+"who": "Ba-neb-Djedet (ram of Mendes)",
+"sure": true
+},
+"nmtj": {
+"kind": "god",
+"who": "Nemty",
+"sure": true
+},
+"bꜣtꜣ": {
+"kind": "god",
+"who": "Bata",
+"sure": false
+},
+"mswbdšt": {
+"kind": "god",
+"who": "children of the Weary-one",
+"sure": true
+},
+"bḥdtj": {
+"kind": "god",
+"who": "Behdety (winged sun disk)",
+"sure": true
+},
+"wnnnfr": {
+"kind": "god",
+"who": "Wenennefer",
+"sure": true
+},
+"ṯmꜣꜥ": {
+"kind": "god",
+"who": "Strong-of-arm",
+"sure": true
+},
+"dwnꜥnwj": {
+"kind": "god",
+"who": "Dewen-anwi",
+"sure": true
+},
+"pꜣrꜥḥrwꜣḫtj": {
+"kind": "god",
+"who": "Re-Harakhty",
+"sure": true
+},
+"ꜥḥꜥnwrḏnf": {
+"kind": "god",
+"who": "He Who Stands and Does Not Become Weary",
+"sure": true
+},
+"jmnnmnst": {
+"kind": "god",
+"who": "Amun of Menset",
+"sure": true
+},
+"jmnnswttꜣwj": {
+"kind": "god",
+"who": "Amun of the thrones of the two lands",
+"sure": true
+},
+"ptḥnrꜥmsswmrjjmn": {
+"kind": "god",
+"who": "Ptah of Ramses II.",
+"sure": true
+},
+"jmnrꜥḥrwꜣḫtj": {
+"kind": "god",
+"who": "Amun-Re-Horakhty",
+"sure": true
+},
+"ḥnktjw": {
+"kind": "god",
+"who": "those with braided hair (pl.)",
+"sure": false
+},
+"ḥrwnbꜣk": {
+"kind": "god",
+"who": "Horus-of-Kuban",
+"sure": true
+},
+"ḥrwmjꜥm": {
+"kind": "god",
+"who": "Horus-of-Aniba",
+"sure": true
+},
+"jmnṯꜣmt": {
+"kind": "god",
+"who": "Amun of Djeme",
+"sure": true
+},
+"wsjrskr": {
+"kind": "god",
+"who": "Osiris-Sokar",
+"sure": true
+},
+"nḥꜣḥr": {
+"kind": "god",
+"who": "fierce of face (Apophis",
+"sure": true
+},
+"rpwt": {
+"kind": "god",
+"who": "Repit (a goddess)",
+"sure": false
+},
+"rmrm": {
+"kind": "god",
+"who": "Chastizer",
+"sure": true
+},
+"rnnwtt": {
+"kind": "god",
+"who": "Renenutet",
+"sure": false
+},
+"rswḏꜣ": {
+"kind": "god",
+"who": "one who awakes uninjured (Amun)",
+"sure": true
+},
+"hdnwt": {
+"kind": "god",
+"who": "Hednut",
+"sure": true
+},
+"mnṯḥtpw": {
+"kind": "king",
+"who": "Mentuhotep, the name of several kings and of many other men",
+"sure": false
+},
+"mnṯḥtp": {
+"kind": "king",
+"who": "Mentuhotep, the name of several kings and of many other men",
+"sure": false
+},
+"jmnḥtp": {
+"kind": "king",
+"who": "Amenhotep, the name of four kings and of many other men",
+"sure": false
+},
+"ḏḥwtmsw": {
+"kind": "king",
+"who": "Thutmose, the name of four kings and of many other men",
+"sure": false
+},
+"tjj": {
+"kind": "queen",
+"who": "Tiye. Best known as the chief wife of Amenhotep III, but other women had this name too",
+"sure": false
+},
+"ḥrwsmꜣtꜣwj": {
+"kind": "god",
+"who": "Harsomtus, “Horus who unites the Two Lands”. Also the Horus name of King Mentuhotep II",
+"sure": false
+},
+"jmnjrdjs": {
+"kind": "wife",
+"who": "Amenirdis, God's Wife of Amun in the 25th Dynasty (two women had this name)",
+"sure": true
+},
+"ꜥnḫnsnfrjbrꜥ": {
+"kind": "wife",
+"who": "Ankhnesneferibre, God's Wife of Amun in the 26th Dynasty",
+"sure": true
+},
+"jꜥḥmssꜣnt": {
+"kind": "king",
+"who": "Ahmose-sa-Neith (Ahmose II, also called Amasis)",
+"sure": true
+}
+},
+"signs": {
+"M17 X1 N35 N5 G25 Aa1 N17": "ꜣḫnjtn",
+"M17 X1 N35 N5 G25 Aa1 N35 Y1": "ꜣḫnjtn",
+"M17 X1 N35 N5 G25 Aa1 N35": "ꜣḫnjtn",
+"N5 V30 Aa11 U1 X1 D36 H6": "nbmꜣꜥtrꜥ",
+"E1 D40 M17 X1 N35 N5 U6": "kꜣnḫtmrjjtn",
+"G36 D21 M23 M17 M17 X1 Z2 Aa15 N27 M17 X1 N35 N122": "wrnswjtmꜣḫtjtn",
+"G43 V13 S29 U39I D21 N35 V10 N35 M17 X1 N35 N5": "wṯsrnnjtn",
+"M17 X1 N35 N5 N122 G25 Aa1 N35": "ꜣḫnjtn",
+"M17 Y5 N35 R8 S38 R19": "jmnḥtpwnṯrḥqꜣwꜣst",
+"M17 X1 N35 N5 G25 N5 N35": "ꜣḫnjtn",
+"N5 F35 L1 N5 Z2 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"N5 F35 L1 Z2 N5 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 Y5 N35 R4 R8 S38 S40": "jmnḥtpwnṯrḥqꜣwꜣst",
+"E1 D40 N29 A28 S78A": "kꜣnḫtqꜣšwtj",
+"N5 F35 L1 N5 Z4A T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 X1 N35 N122 G25 Aa1 N35": "ꜣḫnjtn",
+"M17 X1 N35 N5 Aa1 G25": "ꜣḫnjtn",
+"F35 L1 N5 Z2 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"U39 D21 N35 V10 N35 M17 X1 N35 N5": "wṯsrnnjtn",
+"M17 X1 N35 N5 G25 N35": "ꜣḫnjtn",
+"M17 X1 N35 N5 Aa1 G25 N35": "ꜣḫnjtn",
+"E1 D40 M17 X1 N35 N5 N36": "kꜣnḫtmrjjtn",
+"G36 M23 M17 M17 Aa15 N27 M17 X1 N35 N5": "wrnswjtmꜣḫtjtn",
+"U39 D21 N35 N18 Z1 N35 M17 X1 N35 N5": "wṯsrnnjtn",
+"X1 N35 N5 M17 G25 Aa1 N35": "ꜣḫnjtn",
+"E1 D40 X1 G43 X1 A21 F31 S29 Z7 A17 X1 Z2": "kꜣnḫttwtmswt",
+"M7 N28 Z2 O34 R4 X1 Q3 R8A": "wṯsḫꜥwsḥtpnṯrw",
+"G36 D21 M23 M17 M17 Aa15 N27 X1 M17 X1 N35 N5": "wrnswjtmꜣḫtjtn",
+"G36 D21 M23 M17 M17 X1 Z2 Aa15 N27 M17 X1 N35 N5": "wrnswjtmꜣḫtjtn",
+"M17 Y5 N35 R4 X1 Q3 Z7 R8 S38 N29 R19": "jmnḥtpwnṯrḥqꜣwꜣst",
+"E1 D40 N29 A28 H100": "kꜣnḫtqꜣšwtj",
+"C1 F35 L1 N5 Z2 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 X1 N35 G25 Aa1 N35": "ꜣḫnjtn",
+"G36 D21 M23 X1 M17 M17 Aa15 N27 X1 O1 M17 X1 N35 N5": "wrnswjtmꜣḫtjtn",
+"G36 D21 M23 X1 M17 M17 Aa15 N27 M17 X1 N35 N5": "wrnswjtmꜣḫtjtn",
+"Q1 X1 F34 N17 N17": "stjbtꜣwj",
+"V4 Aa18 D21 V31 N35": "wsrkn",
+"N5 F35 X1 U15 Aa1 G43": "ḫwjnfrtmrꜥ",
+"N5 F35 X1 U15 G43 Aa1": "ḫwjnfrtmrꜥ",
+"N5 F12 H6 U21 N5 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"V29 M23 X1 M17 M17 W19 G17 N5 Q3 X1 N1": "wꜣḥnswjtmjrꜥmpt",
+"M17 Y5 N35 G17 F4 X1": "jmnmḥꜣt",
+"V28 V31 N35 G17 U4 X1": "ḥknmmꜣꜥt",
+"F12 S29 D21 X1 O34 N35": "snwsrt",
+"N5 S29 R4 X1 Q3 F34 Z1 G7": "sḥtpjbrꜥ",
+"M17 Y5 N35 G17 F4 X1 Z1 G7": "jmnmḥꜣt",
+"F12 S29 D21 D36 O34 N35 G7": "snwsrt",
+"F12 H6 N5 Z1 U21 N5 Q3 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"F12 H6 N5 Z1 U21 W24 N5 Z1": "wsrmꜣꜥtrꜥstpnrꜥ",
+"F12 H6 N5 Z1 U21 N5 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 S29 N29 N35 N35 Y1 A24 G7": "sqnnrꜥ",
+"N5 S42 F30 D46 N17 N17": "sḫmrꜥšdtꜣwj",
+"V28 V31A N35 G17 A40": "ḥknmmꜣꜥt",
+"M17 Y5 N35 G17 F4 X1 Z1": "jmnmḥꜣt",
+"N5 S29 R4 X1 Q3 F34": "sḥtpjbrꜥ",
+"V29 V28 S34 N35 Aa1": "wꜣḥꜥnḫ",
+"S29 N28 D36 Aa11 X1": "sḫꜥmꜣꜥt",
+"F12 S29 D21 X1 O34 N35 G7": "snwsrt",
+"G39 Z1 S29 D58 V31A I3": "sꜣsbk",
+"S29 F35 I9 D21 Z7": "snfrw",
+"N5 S29 R4 X1 Q3 F34 Z1": "sḥtpjbrꜥ",
+"M17 M40 S29 S29 M17": "jssj",
+"V28 V31 N35 G17 Aa11 X1": "ḥknmmꜣꜥt",
+"V28 V31 N35 G17 U1 Aa12": "ḥknmmꜣꜥt",
+"F12 S29 D21 X1 O34 N35 B56": "snwsrt",
+"N5 L1 D28 Z1 G7": "ḫprkꜣrꜥ",
+"N5 S29 R4 Q3 X1 F34": "sḥtpjbrꜥ",
+"N5 Y5 N35 L1 Ff301": "mnḫprrꜥ",
+"N5 Y5 N35 L1 G7": "mnḫprrꜥ",
+"N35 M3 Aa1 X1 V30 D2 F35": "nḫtnbtpnfr",
+"V28 V31A N35 G17 U1 Aa11 X1": "ḥknmmꜣꜥt",
+"F25 F31 S29 G43 X1": "wḥmmswt",
+"N5 V30 H6 Y1 Z2": "nbmꜣꜥtrꜥ",
+"N5 V30 U5 D36 X1 H6": "nbmꜣꜥtrꜥ",
+"N5 F35 L1 N5 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"N5 Z1 U6 M17 M17 A51": "mrjrꜥ",
+"F35 X1 M18 V13 Z4 B39": "nfrtjjtj",
+"M17 X1 N35 N5 G17 D36 V31 X1 B1": "mktjtn",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4A M18 U33 B1K": "nfrnfrwjtnnfrtjjtj",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4A M18 U33 B1F": "nfrnfrwjtnnfrtjjtj",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 T2 M18 U33 B1K": "nfrnfrwjtnnfrtjjtj",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z1 Z1 M18 U33 B1": "nfrnfrwjtnnfrtjjtj",
+"M17 X1 N35 N5 Aa15 D36 V30 X1 B1": "mktjtn",
+"N5 L1 F35 N5 Z2 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4 M18 U33 B39": "nfrnfrwjtnnfrtjjtj",
+"N36 D21 N5 Z1 A42": "mrjrꜥ",
+"F35 F35 F35 F35 X1 N35 N5 M17 F35 X1 M18 U33 Z4 B7C": "nfrnfrwjtnnfrtjjtj",
+"S34 S29 N35 G40 M17 X1 N35 N5": "ꜥnḫsnpꜣjtn",
+"F35 X1 Z4 M18 U33 B39": "nfrtjjtj",
+"M17 X1 N35 N5 I12 Aa15 D36 V31 X1": "mktjtn",
+"M17 Y5 N35 R4 R8 S38 R19 M17 X1 N35 N5 G25 N35": "ꜣḫnjtn",
+"N5 L1 N5 Z2 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 X1 N35 N5 F35 F35 F35 F35 M18 X1 Z1 Z1 F35 B1K": "nfrnfrwjtnnfrtjjtj",
+"Aa15 D36 V31 M17 X1 N35 N5": "mktjtn",
+"F35 X1 M18 U33 Z1 B7C": "nfrtjjtj",
+"N5 F35 L1 Z2 N5 Z1 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4A M18 U33 B39": "nfrnfrwjtnnfrtjjtj",
+"Aa15 V31 X1 M17 X1 N35 N5": "mktjtn",
+"X1 N35 N5 M17 F35 F35 F35 F35 F35 X1 Z4A M18 U33 B39": "nfrnfrwjtnnfrtjjtj",
+"X1 N35 N5 M17 F35 F35 F35 F35 F35 X1 Z4A U33 B39": "nfrnfrwjtnnfrtjjtj",
+"F35 F35 F35 F35 X1 N35 N5 M17 F35 M18 X1 U33 Z4A B1G": "nfrnfrwjtnnfrtjjtj",
+"M17 Y5 N35 G17 F4 X1 Z1 A1": "jmnmḥꜣt",
+"F35 D21 X1 M18 U33 Z4 B39": "nfrtjjtj",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z1 Z1 M18 U33 B1F": "nfrnfrwjtnnfrtjjtj",
+"X1 N35 N5 M17 F35 F35 F35 F35 F35 X1 Z4 M18 U33 B1": "nfrnfrwjtnnfrtjjtj",
+"M17 X1 N35 N5 Aa15 D36 V31 X1": "mktjtn",
+"M17 X1 N35 N5 F35 F35 F35 F35 M18 X1 Z4 F35 B1": "nfrnfrwjtnnfrtjjtj",
+"S34 S29 N35 G40 M17 X1 N35 N5 B1": "ꜥnḫsnpꜣjtn",
+"F35 X1 M18 V13 Z4A B39": "nfrtjjtj",
+"M17 X1 N35 N5 Aa15 D36 V31 X1 B1": "mktjtn",
+"F35 F35 F35 F35 M17 X1 N35 N5 F35 M18 U33 Z1 Z1 B1": "nfrnfrwjtnnfrtjjtj",
+"Aa15 D36 V31 X1 M17 X1 N35 N122": "mktjtn",
+"N5 F35 L1 Z2 N5 T21 Z1 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4A M18 U33 A40": "nfrnfrwjtnnfrtjjtj",
+"N5 V30 L1 Z1 Z4A": "nbḫprwrꜥ",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4A M17 U33 B1K": "nfrnfrwjtnnfrtjjtj",
+"S34 S29 G40 M17 X1 N35 N5": "ꜥnḫsnpꜣjtn",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4A U33 B1K": "nfrnfrwjtnnfrtjjtj",
+"M17 X1 N35 N5 F35 F35 F35 F35 F35 X1 Z4A M18 U33 B1": "nfrnfrwjtnnfrtjjtj",
+"S34 S29 N35 G40 M17 X1 N35 N5 X1 B1": "ꜥnḫsnpꜣjtn",
+"Aa15 D36 V31 X1 M17 X1 N35 N5": "mktjtn",
+"M17 X1 N35 N5 F35 F35 F35 M18 Z4 F35 U33 B1": "nfrnfrwjtnnfrtjjtj",
+"X1 N35 N5 M17 F35 F35 F35 F35 F35 X1 Z4A M18 U33 B1K": "nfrnfrwjtnnfrtjjtj",
+"F35 F35 F35 F35 M17 X1 N35 N5 F35 X1 M18 U33 B1": "nfrnfrwjtnnfrtjjtj",
+"F35 F35 F35 F35 F35 M17 X1 N35 N5 F35 X1 M18 U33 B1": "nfrnfrwjtnnfrtjjtj",
+"G17 X1 D36 V31 B1 M17 X1 N35 N5": "mktjtn",
+"M17 X1 N35 N5 F35 F35 F35 F35 X1 Z4A M18 U33 B1K": "nfrnfrwjtnnfrtjjtj",
+"M17 X1 N35 N5 F35 F35 F35 M18 X1 Z1 Z1 F35 U33 B1": "nfrnfrwjtnnfrtjjtj",
+"F35 F35 F35 F35 F35 M17 X1 N35 N5 M18 U33 Z4A B39A": "nfrnfrwjtnnfrtjjtj",
+"D21 D36 N5 Z1 U7 A51": "mrjrꜥ",
+"N5 F35 L1 Z1 Z2 N5 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"M17 X1 N35 N5 Aa15 D36 V31 X1 A40": "mktjtn",
+"M17 X1 N35 N5 F35A F35A F35A F35A F35A X1 Z4A M18 B1F U33": "nfrnfrwjtnnfrtjjtj",
+"N5 F35 L1 N5 Z1 T21 N35": "nfrḫprwrꜥwꜥnrꜥ",
+"F35 F35 F35 F35 M17 X1 N35 N5 F35 X1 U33 A40": "nfrnfrwjtnnfrtjjtj",
+"F35 F35 F35 F35 M17 X1 N35 N5 F35 X1 M18 U33 C10": "nfrnfrwjtnnfrtjjtj",
+"Aa15 D36 V31 X1 M17 X1 N35 N5 A40": "mktjtn",
+"T32 N16 N16 N21 N21": "sšmwtꜣwj",
+"S42 Z1 G7 R8 R8 R8 G7 Z3A": "sḫmnṯrw",
+"U6 D21 A2 R8 R8 R8 G7 Z3A": "mrjnṯrw",
+"G29 Z1 G7 N35 N5 G7": "bꜣnrꜥ",
+"N5 S12 D28 D28 D28": "nbwkꜣwrꜥ",
+"N5 N28 D28 D28 D28": "ḫꜥjkꜣwrꜥ",
+"S29 T31 G43 N17 N17": "sšmwtꜣwj",
+"N5 Z1 S12 D28 D28 D28": "nbwkꜣwrꜥ",
+"M17 Y5 N35 F4 X1 Z1 A1": "jmnmḥꜣt",
+"M17 Y5 N35 F4 X1 Z1": "jmnmḥꜣt",
+"F25 F31 G43 X1 Z3": "wḥmmswt",
+"S34 F31 G43 X1 Z3": "ꜥnḫmswt",
+"S29 T32 G43 N17 N17": "sšmwtꜣwj",
+"F12 S29 D21 X1 O34 N35 A1": "snwsrt",
+"F12 D21 X1 O34 N35 A1": "snwsrt",
+"F12 S29 D21 O34 N35": "snwsrt",
+"N5 L1 D28 Z1 Z2": "ḫprkꜣrꜥ",
+"Q3 Q3 M17 M17 Z4 A51": "ppj",
+"N5 S12 N33A D28 D28 D28": "nbwkꜣwrꜥ",
+"N5 Y5 N35 N28 D36 Z2": "mnḫꜥwrꜥ",
+"N5 U6 M17 M17 A2 A1": "mrjrꜥ",
+"N5 U6 M17 M17 A2": "mrjrꜥ",
+"M17 Y5 N35 H38 F4 Z1 X1": "jmnmḥꜣt",
+"M17 Y5 N35 H38 F4 X1 Z1": "jmnmḥꜣt",
+"S29 S34 F34 N17 N16": "sꜥnḫjbtꜣwj",
+"Q3 Q3 M17 M17 X1 A51": "ppj",
+"N5 U6 M17 M17 A1": "mrjrꜥ",
+"V11A E34 N35 M17 S29 V11B": "wnjs",
+"V11A Q3 Q3 M17 M17 V11B": "ppj",
+"V11A N5 F35 D28 V11B": "nfrkꜣrꜥ",
+"V11A X1 X1 M17 V11B": "ttj",
+"V11A G7A G17 V17 I9 V11B": "nmtjmsꜣf",
+"V11A N5 U6 D21 N35 V11B": "mrnrꜥ",
+"O6A R8 D21 F32 O33A": "nṯrjẖt",
+"V11A F12 S29 D21 X1 O34 N35 V11B": "snwsrt",
+"O6A S29 S42 F32 O33A": "sḫmẖt",
+"O6A V18 N35 M3 O33A": "sꜣnḫtw",
+"V11A S29 F35 I9 D21 G43 V11B": "snfrw",
+"V11A N5 Y5 N35 N28 D36 Z2 V11B": "mnḫꜥwrꜥ",
+"O6A S29 M13 N17 N17 O33A": "swꜣḏtꜣwj",
+"V11A N5 S42 S29 F12 S29 N17 N17 V11B": "sḫmrꜥswsrtꜣwj",
+"V11A N5 N28 D28 D28 D28 V11B": "ḫꜥjkꜣwrꜥ",
+"O6A V18 N35 Aa1 O33A": "sꜣnḫtw",
+"V11A M17 O34 O34 M17 V11B": "jssj",
+"V11A N5 L1 Z2 V30 V11B": "nbḫprwrꜥ",
+"V11A M17 Y5 N35 G43 X1 X1 S34 V11B": "twtꜥnḫjmn",
+"V11A N5 F12 L1 Z2 N5 U21 N35 V11B G7": "wsrḫprwrꜥstpnrꜥ",
+"V11A C1 F31 O34 O34 S38 O28 V11B": "rꜥmsswḥqꜣjwnw",
+"V11A N5 Y5 N35 L1 V11B": "mnḫprrꜥ",
+"V11A N5 F35 L1 N5 Z2 T21 N35 V11B": "nfrḫprwrꜥwꜥnrꜥ",
+"V11A N5 F12 C10 V11B": "wsrmꜣꜥtrꜥ",
+"V11A M17 Y5 N35 G43 X1 X1 S34 S38 O28 M23 V11B": "twtꜥnḫjmnḥqꜣjwnwšmꜥw",
+"N5 D45 D21 X1 Y1 D28 Z1": "ḏsrkꜣrꜥ",
+"X1 X2 X4 Z2 M17 M17 B1": "ttj",
+"N5 F12 S29 C10 N5 U21 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 F12 C10A U21 N5 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"U6 C12A C2A F31 S29 M23": "rꜥmsswmrjjmn",
+"Q3 O34 G17 V14 V31 G7": "psmṯk",
+"N5 F12 U4 D36 X1 H6A Y1 Z2 N5 U21 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 Y5 F9 F9 N5 D17 X1": "mnpḥtjrꜥtjtrꜥ",
+"C2 F31 S29 S29 S38 O28": "rꜥmsswḥqꜣjwnw",
+"C2 F31 O34 O34 S38 O28": "rꜥmsswḥqꜣjwnw",
+"U6 C12 C2 F31 S29 M23": "rꜥmsswmrjjmn",
+"U33 M17 X1 X2 X4 Z2 A1": "ttj",
+"N28 D36 G17 R19 X1 O49 A1": "ḫꜥmwꜣst",
+"N5 R4 X1 Q3 Z7 Y1 A1": "rꜥḥtp",
+"F35 M17 D21 Z4 B1": "nfrtjrj",
+"N5 V30 Aa11 X1 C10A": "nbmꜣꜥtrꜥ",
+"M17 Y5 N35 N36 C2 F31 O34 O34": "rꜥmsswmrjjmn",
+"C2A F31 S29 S38 O28": "rꜥmsswḥqꜣjwnw",
+"G26 X1 Z4 F31 S29 Z5 A1": "ḏḥwtms",
+"N5 F31 S29 M23 Z7 A1": "rꜥmssw",
+"N28 D36 G17 R19 M17 A1": "ḫꜥmwꜣst",
+"N5 Y5 N35 U5 D36 H6": "mnmꜣꜥtrꜥ",
+"C2 F31 S29 M23 S38 O28": "rꜥmsswḥqꜣjwnw",
+"N5 F12 H6 S29 L1 N35 N5 G7": "wsrmꜣꜥtrꜥsḫprnrꜥ",
+"N5 F12 C10 M17 Y5 N35 U21 N35": "wsrmꜣꜥtrꜥstpnjmn",
+"N28 D36 Y1 G17 R19 X1 O49 A1": "ḫꜥmwꜣst",
+"N5 Z1 R4 X1 Q3 Z7 Y1 A1": "rꜥḥtp",
+"N5 F12 H6 U21 N5 N35 Ff1": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 D43 L1 Z2 N5 U21 N35": "ḏsrḫprwrꜥstpnrꜥ",
+"N5 V29 F34 Z1 G7": "wꜣḥjbrꜥ",
+"N5 F12 H6 U21 N5 N35 G7": "wsrmꜣꜥtrꜥstpnrꜥ",
+"M17 Y5 N35 N36 C2A F31 S29 M23": "rꜥmsswmrjjmn",
+"N5 F12 U5 D36 X1 H6 U21 N5 N35 G7": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N29 G1 A28 Y1 S9 A1": "qꜣšwtj",
+"G26 X1 Z4 F31 S29 A1": "ḏḥwtms",
+"N28 D36 Z7 G17 R19 Ff1 Ff1 A1": "ḫꜥmwꜣst",
+"C2A F31 O34 O34 S38 O28": "rꜥmsswḥqꜣjwnw",
+"N5 F31 S29 M23 Z7 U6 M17 Y5 N35 G7": "rꜥmsswmrjjmn",
+"Q3 Q3 M17 M17 Z4 A50": "ppj",
+"N5 U7 D21 M17 A2": "mrjrꜥ",
+"N5 U6 D21 M17 M17 A2 A1": "mrjrꜥ",
+"C2 C12 N36 F31 S29 M23": "rꜥmsswmrjjmn",
+"N5 F12 U21 N5 N35 Ff1 Ff1": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 U7 D21 M17 M17 Z7 A2 A1": "mrjrꜥ",
+"N5 S38 H6 U21 N35 M17 Y5 N35 G7": "ḥqꜣmꜣꜥtrꜥstpnjmn",
+"N5 F31 S29 S29 H6 H6 U6 M17 Y5 N35 G7 G7": "rꜥmsswmrjjmn",
+"G26 Ff1 Z4 F31 S29 Z5 A1": "ḏḥwtms",
+"N5 F12 S29 U5 D36 X1 H6A Y1 Z2 N5 U21 N35 G7": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 Y5 N35 F22 X1 Z4 G7": "mnpḥtjrꜥ",
+"N5 D45 D21 X1 Y1 L1 Z3A N5 U21 N35 G7": "ḏsrḫprwrꜥstpnrꜥ",
+"N5 Y5 N35 L1 Z3A G7": "mnḫprwrꜥ",
+"N5 O29v L1 Z3A G7": "ꜥꜣḫprwrꜥ",
+"N5 O29 L1 D28 Z1 G7": "ꜥꜣḫprkꜣrꜥ",
+"N5 D45 D21 X1 Y1 D28 Z1 G7": "ḏsrkꜣrꜥ",
+"N5 V30 F22 X1 Z4 Z5 Z5 G7": "nbpḥtjrꜥ",
+"N5 F31 S29 M23 M17 Y5 N35 U7": "rꜥmsswmrjjmn",
+"C2A F31 S29 M23 S38 O28": "rꜥmsswḥqꜣjwnw",
+"N5 U7 M17 M17 A2": "mrjrꜥ",
+"N28 D36 Y1 G17 R19 Ff1 Ff1 A1": "ḫꜥmwꜣst",
+"N5 U7 M17 M17 Ff1 Ff1": "mrjrꜥ",
+"N5 F12 S29 H6 L1 N35 N5 G7": "wsrmꜣꜥtrꜥsḫprnrꜥ",
+"N28 D36 Y1 G17 R19": "ḫꜥmwꜣst",
+"N5 F12 H6 U21 N5 N35 Ff1 Ff1": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 F12 S29 U5 D36 X1 H6A N5 U21 N35 G7": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N28 D36 Y1 G17 R19 X1 O49 D1 Z1 A1": "ḫꜥmwꜣst",
+"N5 F12 U5 D36 X1 H6 N5 U21 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 F31 S29 M23 Z7 U6 M17 Y5 N35 G7 R8 S38 N29 G7 O28 Z1": "rꜥmsswḥqꜣjwnw",
+"E1 D40 O29 M23 X1 M17 M17 Z2": "kꜣnḫtꜥꜣnswjt",
+"N5 F12 C10 U21 N5 N35 G7 G7": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N29 G1 A28 Y1 S9 X1 Z4 A1": "qꜣšwtj",
+"N28 D36 Z7 G17 R19 X1 O49 A1": "ḫꜥmwꜣst",
+"M17 Y5 N35 G7 F23 I9 G7": "jmnḥrḫpšf",
+"V4 Aa17 D21 V31 N35 A40B": "wsrkn",
+"N5 F31 S29 M23 Z7": "rꜥmssw",
+"N5 O29 L1 Z1 Z1 Z1": "ꜥꜣḫprwrꜥ",
+"N28 D36 Ff1 G17 R19 X1 O49 A1": "ḫꜥmwꜣst",
+"N5 F31 S29 M23 Z7 U6 M17 Y5 N35": "rꜥmsswmrjjmn",
+"N29 G1 A28 S9 X1 Z4 M17 A1": "qꜣšwtj",
+"N5 F12 L1 Z2 U21 N5 N35 G7": "wsrḫprwrꜥstpnrꜥ",
+"U7 D21 M17 M17 N5 A1": "mrjrꜥ",
+"N5 F31 S29 M23 G43": "rꜥmssw",
+"M17 Y5 N35 G17 F4 X1 A1": "jmnmḥꜣt",
+"N5 D44 D21 L1 Z2 N5 U21 N35": "ḏsrḫprwrꜥstpnrꜥ",
+"N28 D36 Z7 Y1 G17 R19 M17 A1": "ḫꜥmwꜣst",
+"U6 D21 D36 N5 Z1 A1": "mrjrꜥ",
+"N12 F31 S29 F35 M17 X1 D21 Z4A": "jꜥḥmsnfrtjrj",
+"G26 X1 Z4 F31 S29 Z7 Z5 A1": "ḏḥwtms",
+"N28 D36 Y1 G17 R19 Ff1 A1": "ḫꜥmwꜣst",
+"N28 D36 Y1 R19 X1 O49 A1": "ḫꜥmwꜣst",
+"N5 F12 C10 U21 N5 N35 G7": "wsrmꜣꜥtrꜥstpnrꜥ",
+"Q1 X1 H8 F35 D21 X1": "ꜣstnfrt",
+"N5 F12 H6 S29 L1 D21 Ff1 G7": "wsrmꜣꜥtrꜥsḫprnrꜥ",
+"Q3 O34 G17 V13 V31": "psmṯk",
+"N5 D21 D36 R4 X1 Q3 Z7 A1": "rꜥḥtp",
+"N28 D36 Ff1 Ff1 G17 S40 Ff1 O49 A1": "ḫꜥmwꜣst",
+"E1 D40 O29 M23 M17 M17 X1 Z2A": "kꜣnḫtꜥꜣnswjt",
+"M17 Y5 N35 N36 N5 Z1 F31 S29 M23": "rꜥmsswmrjjmn",
+"N5 U7 D21 A2 A1": "mrjrꜥ",
+"N5 Y5 N35 H6 U21 N35 Q3 X1 V28 G7": "mnmꜣꜥtrꜥstpnptḥ",
+"N5 F12 H6 U21 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"C2A F31 O34 O34 S38 N29 O28": "rꜥmsswḥqꜣjwnw",
+"N5 F12 U5 D36 X1 H6 G7": "wsrmꜣꜥtrꜥ",
+"N28 D36 Y1 G17 R19 X1 O49": "ḫꜥmwꜣst",
+"U7 N35 Q3 X1 V28 A1": "mrnptḥ",
+"F35 I9 D21 M17 X1 D21 Z4 B1": "nfrtjrj",
+"N5 V30 H6 Ff1 Ff1 Ff1": "nbmꜣꜥtrꜥ",
+"N29 G1 A28 Y1 S9 X1 Z4": "qꜣšwtj",
+"N16 Z1 N23 X1 X2 X4 Z2 M17 M17 T14 A1": "ttj",
+"C2 C12 N36 F31 S29 S29": "rꜥmsswmrjjmn",
+"N12 F31 F35 X1 D21 Z4A": "jꜥḥmsnfrtjrj",
+"M17 Y5 N35 N36 C2A F31 S29 O34": "rꜥmsswmrjjmn",
+"U7 D21 N5 Z1 A1": "mrjrꜥ",
+"N28 D36 Ff1 G17 R19 X1 O49": "ḫꜥmwꜣst",
+"N28 D36 Z7 Y1 S40 X1 O49 A1": "ḫꜥmwꜣst",
+"N28 D36 G17 R19 Ff1 Ff1 A1": "ḫꜥmwꜣst",
+"N5 F31 S29 S29 U6 M17 Y5 N35 G7 G7": "rꜥmsswmrjjmn",
+"N5 U7 D21 M17 M17 A1": "mrjrꜥ",
+"M17 Y5 N35 G7 F23 I9": "jmnḥrḫpšf",
+"N16 Z1 N23 U33 Z4 M17 M17 T14 A1": "ttj",
+"N5 F31 S29 S29 S38 O28": "rꜥmsswḥqꜣjwnw",
+"N28 D36 Y1 G17 R19 A1": "ḫꜥmwꜣst",
+"N28 D36 Y1 G17 S40 Ff1": "ḫꜥmwꜣst",
+"N5 F12 L1 Z2 U21 N5 N35": "wsrḫprwrꜥstpnrꜥ",
+"N5 S38 H6 U21 N35 M17 Y5 N35 G7 Ff1 Ff1": "ḥqꜣmꜣꜥtrꜥstpnjmn",
+"Q3 O34 G17 V14 V31A": "psmṯk",
+"U7 D21 M17 M17 A2 M17 Y5 N35 G7": "mrjjmn",
+"N5 S42 F30 N16 N16 N23 N23 G7 G7": "sḫmrꜥšdtꜣwj",
+"N5 F31 S29 S29 S38 N29 O28 G7": "rꜥmsswḥqꜣjwnw",
+"N5 Y5 L1 N5 U21 N35": "mnḫprrꜥstpnrꜥ",
+"O29 Y1 L1 D28 Ff1": "ꜥꜣḫprkꜣrꜥ",
+"N28 D36 Y1 R19 A1": "ḫꜥmwꜣst",
+"M17 Y5 N35 N36 C2 F31 S29 M23": "rꜥmsswmrjjmn",
+"Q3 O34 G17 V13 V31 G7": "psmṯk",
+"N29 G1 A28 S9 X1 Z4 A1": "qꜣšwtj",
+"V30 U5 D36 X1 H6 N5": "nbmꜣꜥtrꜥ",
+"N5 F12 H6 U21 N5 X1 N35 Ff1": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N16 Z1 N23 X1 U30 G1 M17 M17 A1": "ttj",
+"Aa13 D36 V31 X1 M17 X1 N35 N5": "mktjtn",
+"N28 D36 Y1 Aa13 R19 X1 O49": "ḫꜥmwꜣst",
+"N5 F12 H6 M17 Y5 N35 G7": "wsrmꜣꜥtrꜥstpnjmn",
+"N5 D45 D21 D28 Z1 G7": "ḏsrkꜣrꜥ",
+"N5 Y5 L1 L1 L1": "mnḫprwrꜥ",
+"G26 F31 S29 Z7 Z5 A1": "ḏḥwtms",
+"N5 F31 S29 S29 S38 N29 G7 O28 G7": "rꜥmsswḥqꜣjwnw",
+"N5 Z1 F31 S29 M23": "rꜥmssw",
+"N5 F35 D28 Z1 N5 U21 N35": "nfrkꜣrꜥstpnrꜥ",
+"N5 F12 U5 D36 X1 H6": "wsrmꜣꜥtrꜥ",
+"N5 U7 M17 M17 Z7 A2 A1": "mrjrꜥ",
+"N5 F12 U5 D36 X1 H6 Y1 Z2 S29 L1 N35 N5 G7 G7": "wsrmꜣꜥtrꜥsḫprnrꜥ",
+"N12 F35 X1 M17 M6": "jꜥḥmsnfrtjrj",
+"N5 F31 S29 M23 Z7 M17 Y5 N35 U7 G7": "rꜥmsswmrjjmn",
+"N5 R7 G29 Z1 G7 N35": "bꜣnrꜥ",
+"N5 S38 H6 U21 M17 Y5 N35 G7": "ḥqꜣmꜣꜥtrꜥstpnjmn",
+"D21 D36 N5 R4 X1 Q3 Z7 Y1 A1": "rꜥḥtp",
+"Q3 O34 G17 V14 V31A G7": "psmṯk",
+"X1 U30 N18 Z2 U33 M17 M17 A1": "ttj",
+"N5 F35 D28 N5 U21 N35": "nfrkꜣrꜥstpnrꜥ",
+"N28 D36 G17 S40 X1 Z5 A1": "ḫꜥmwꜣst",
+"N5 S29 S29 X1 M23 Z7 U6 M17 Y5 N35 G7 G7": "rꜥmsswmrjjmn",
+"N5 F31 S29 M23 Z7 M17 Y5 N35 U7 G7 G7": "rꜥmsswmrjjmn",
+"N5 U7 D21 M17 M17 Z7 A2": "mrjrꜥ",
+"N28 D36 Ff1 G17 R19": "ḫꜥmwꜣst",
+"N16 Z1 N23 X1 Z7 X1 Z5 A1": "ttj",
+"N5 F12 L1 Z2 N35 U21 N5 N35 G7": "wsrḫprwrꜥstpnrꜥ",
+"N5 F35 D28 N5 U21 N35 G7 G7": "nfrkꜣrꜥstpnrꜥ",
+"N5 F12 C10 U21 N5 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"G41 G1 T11B N35 W24 Z7 Y1 G17 V14 V31 W9": "psmṯk",
+"N5 R4 X1 Q3 Z7": "rꜥḥtp",
+"N5 Y5 N35 L1 Z2": "mnḫprrꜥ",
+"N5 Y5 N35 L1 A1": "mnḫprrꜥ",
+"N5 Y5 N35 L1 Z2 G7 Ff1": "mnḫprrꜥ",
+"N5 Y5 N35 F22 X1 Ff1 Ff1 Ff1 Ff1 G7": "mnpḥtjrꜥ",
+"N28 D36 Y1 S40 X1 O49 A1": "ḫꜥmwꜣst",
+"Q1 X1 H8 F35 I9 D21 B1": "ꜣstnfrt",
+"N5 S38 C10D U21 N35": "ḥqꜣmꜣꜥtrꜥstpnjmn",
+"N28 D36 Y1 G17 R19 X1 O49 G7": "ḫꜥmwꜣst",
+"N5 R4 X1 Q3 Y1 A1": "rꜥḥtp",
+"Y5 N35 U32 Y1 F22 X1 Z4 N5 Ff1": "mnpḥtjrꜥ",
+"F12 S29 D21 X1 O34 A1 N35 A1": "snwsrt",
+"N5 F31 S29 M23 U7 M17 Y5 N35": "rꜥmsswmrjjmn",
+"N5 F35 D28 N5 U21 N35 Ff1 Ff1": "nfrkꜣrꜥstpnrꜥ",
+"N5 F12 C10 U21 N35 Ff1 Ff1": "wsrmꜣꜥtrꜥstpnrꜥ",
+"N5 D45 D21 D28 Ff1": "ḏsrkꜣrꜥ",
+"N28 D36 Z1 G17 S40 X1 O49 A1": "ḫꜥmwꜣst",
+"N28 D36 G17 S40 Ff1 Ff1 O49 A1": "ḫꜥmwꜣst",
+"C1 F31 S29 C12 U6": "rꜥmsswmrjjmn",
+"D21 D36 N5 R4 X1 Q3 Y1 A1": "rꜥḥtp",
+"D21 D36 N5 Z1 F31 S29 A52": "rꜥmssw",
+"Aa13 D36 V31 X1 M17 X1 N35 N5 B1": "mktjtn",
+"N12 F31 S29 F35 X1 D21 Z4": "jꜥḥmsnfrtjrj",
+"N5 S38 H6 U21 N35 M17 Y5 N35 G7 Ff1": "ḥqꜣmꜣꜥtrꜥstpnjmn",
+"N5 F31 S29 M23 Z7 U7 M17 Y5 N35": "rꜥmsswmrjjmn",
+"N5 F31 S29 M23 Z7 U7 M17 Y5 N35 Ff1 Ff1": "rꜥmsswmrjjmn",
+"C59 C12I N36 F31 S29 S29": "rꜥmsswmrjjmn",
+"N5 F31 S29 M23 S38 O28": "rꜥmsswḥqꜣjwnw",
+"N28 D36 Y1 G17 R19 X1 A1": "ḫꜥmwꜣst",
+"U33 M17 X1 X2 X4 Z2 B1": "ttj",
+"N5 F12 L1 Z2 U21 N35 N5": "wsrḫprwrꜥstpnrꜥ",
+"N5 F12 L1 Z2 N5 U21 N35 U7 D21 M17 M17 A2 M17 Y5 N35 G7 G7": "wsrḫprwrꜥstpnrꜥ",
+"N29 Ff1 A28 S9 X1 Z4 M17 A1": "qꜣšwtj",
+"N5 F12 S29 U5 D36 X1 H6 U21 N5 N35": "wsrmꜣꜥtrꜥstpnrꜥ",
+"F35 I9 D21 M17 D21 Z4 B1": "nfrtjrj",
+"X1 U30 N18 Z2 M17 M17 A1": "ttj",
+"E1 D40 O29 D36 Y1 M23 X1 M17 M17 Z2": "kꜣnḫtꜥꜣnswjt",
+"N28 D36 G17 R19 X1 O49": "ḫꜥmwꜣst",
+"N5 F12 L1 Z2 U6 M17 Y5 N35": "wsrḫprwrꜥmrjjmn",
+"X1 X1 M17 Z5 A1": "ttj",
+"N5 F31 S29 M23 Z7 H6 H6 G7": "rꜥmssw",
+"N28 D36 G17 R19 X1 N24": "ḫꜥmwꜣst",
+"N5 S38 H6 U21 N35 M17 Y5 N35": "ḥqꜣmꜣꜥtrꜥstpnjmn",
+"F35 I9 D21 X1 M18 M17 Z4A D54 U33 M17 B1": "nfrtjjtj",
+"N5 S29 N29 N35 N35 Z9 A24 G7": "sqnnrꜥ",
+"U7 D21 A2 N5 A1": "mrjrꜥ",
+"N5 V30 F9 X1 X1": "nbpḥtjrꜥ",
+"N28 Aa13 R19 Ff1 Ff1 A1": "ḫꜥmwꜣst",
+"N5 F35 D28 N5 U21 N35 G7": "nfrkꜣrꜥstpnrꜥ",
+"N5 S42 Z1 G7 F30 D46 Y1 A24 N16 N16 N23 N23 Ff1": "sḫmrꜥšdtꜣwj",
+"N5 Y5 N35 L1 G7 G7": "mnḫprrꜥ",
+"N5 S42 Z1 G7 F30 D46 N16 N16 N23 N23 G7": "sḫmrꜥšdtꜣwj",
+"G39 Z1 S29 D58 V31 I3": "sꜣsbk",
+"N5 D44 L1 N5 Z2 U21 N35": "ḏsrḫprwrꜥstpnrꜥ",
+"N5 D44 L1 Z3 U21 N35 N5": "ḏsrḫprwrꜥstpnrꜥ",
+"E1 D40 X1 G43 X1 N28 D36 Z7 Z2": "kꜣnḫttwtḫꜥw",
+"N5 U7 A2 G7 A1": "mrjrꜥ",
+"F35 X1 M17 D21 Z4": "nfrtjrj",
+"F35 X1 M17 D21 Z4A": "nfrtjrj",
+"F35 M17 X1 D21 Z4": "nfrtjrj",
+"F35 M17 X1 D21 Z4A": "nfrtjrj",
+"F35 X1 M17 M17 D21": "nfrtjrj",
+"G14 X1 F35 M17 X1 D21 Z4 N35 N36 X1": "nfrtjrjmrtnmwt",
+"F35 X1 M17 D21 Z4 N36 X1 N35 G14 X1": "nfrtjrjmrtnmwt",
+"F35 M17 X1 D21 Z4 G14 X1 N36 N35 X1": "nfrtjrjmrtnmwt",
+"G14 X1 F35 X1 M17 D21 Z4 N36 X1 N35": "nfrtjrjmrtnmwt",
+"G14 X1 F35 M17 X1 D21 Z4A N35 N36 X1": "nfrtjrjmrtnmwt",
+"F35 X1 M17 D21 Z4A N36 X1 N35 G14 X1": "nfrtjrjmrtnmwt",
+"F35 M17 X1 D21 Z4A G14 X1 N36 N35 X1": "nfrtjrjmrtnmwt",
+"G14 X1 F35 X1 M17 D21 Z4A N36 X1 N35": "nfrtjrjmrtnmwt",
+"M17 Y5 N35 D4 X8 S29": "jmnjrdjs",
+"M17 Y5 N35 D21 X8 S29": "jmnjrdjs",
+"N11 F31 R24 G39": "jꜥḥmssꜣnjt",
+"N11 F31 R25 G39": "jꜥḥmssꜣnjt",
+"N12 F31 R24 G39": "jꜥḥmssꜣnjt",
+"N12 F31 R25 G39": "jꜥḥmssꜣnjt"
+}
+}
